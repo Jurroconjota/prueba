@@ -37,3 +37,18 @@ Vídeos de referencia: concierto `85ec1635-3818-49fa-8d26-0c8b7c4a2c8c`, caminan
 ## Estado (18:35 UTC)
 
 Las 15 tandas están generadas y revisadas (hojas en `hojas/`). Todas con los planos pedidos y cortes al compás. Las de la segunda oleada traen franjas negras finas arriba y abajo: el montaje las recorta. Scripts de postproducción en `../montaje/scripts/` (desenfoque de cara por fotograma, mosaico del cartel, montaje con etalonaje y grano, recorte vertical).
+
+## Repeticiones tras la revisión del montaje v1 (18:55 UTC)
+
+Referencias de cara añadidas: recorte del cartel `793de650-9ef0-47ea-bde1-c1fde8431dca`, foto de prensa `082bd620-eeb2-44c7-9bb8-fde6bcb8d7da`. Ahora la cara va nítida y reconocible.
+
+| Qué | Duración | Job |
+|---|---|---|
+| 01a nueva (lee el libro, cámara lenta) | 16 s | ba351abd-408f-45c5-bcb6-0fffe8d77417 |
+| 03 nueva (misma ropa, alumnos se levantan, cara de orgullo) | 21 s | 0d2a8f39-2cf5-4303-8d32-ae2ddeb56fe2 |
+| 02 parche cuaderno | 3 s | 4be5db7b-253c-4713-b1dd-1b373bc20ad8 |
+| 06 parche ladrón (dinero en la funda) | 4 s | dfb75cde-b1de-4e05-8bc0-72fd8aaabcc9 |
+| 04 parche urbano | 9 s | 5e611882-9c47-4fcf-97bd-b5ed645a74e6 |
+| 09a parche andén con hilo en el suelo | 3 s | 213f71c5-6120-46ef-af5e-d33097966ced |
+| 10a parche hilo (8–17 s) | 9 s | b66a0312-e06f-46a0-a716-a8cecb6423c9 |
+| 10b parche hilo (aérea, multitud, suelo) | 8 s | cc112816-b442-4d74-bb9c-4b1f400bc310 |
