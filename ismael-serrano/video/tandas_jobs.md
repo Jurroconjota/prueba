@@ -4,8 +4,32 @@ Referencias comunes: hoja de personaje `8ff009b0-3933-4c01-aae7-e815851100b8`, f
 
 | Tanda | Duración | Job de Higgsfield | Estado |
 |---|---|---|---|
-| 01a | 16 s | 84ca8175-4970-47f1-b61e-86bc3ba2a41b | lanzada |
-| 02 | 22 s | d27d2490-1182-4f5a-a851-dbaf24db1653 | lanzada |
-| 03 | 21 s | 72a51ed0-c617-4fcc-bc02-9cb920f8634a | lanzada |
-| 06 | 16 s | 6a91684b-8cb0-43b9-8e9f-df27afc7849b | lanzada |
-| 08a | 12 s | a18dee73-723d-4c8b-b316-b57619aea08e | lanzada |
+| 01a | 16 s | 84ca8175-4970-47f1-b61e-86bc3ba2a41b | hecha, revisada |
+| 02 | 22 s | d27d2490-1182-4f5a-a851-dbaf24db1653 | hecha, revisada |
+| 03 | 21 s | 72a51ed0-c617-4fcc-bc02-9cb920f8634a | hecha, revisada |
+| 06 | 16 s | 6a91684b-8cb0-43b9-8e9f-df27afc7849b | hecha, revisada |
+| 08a | 12 s | a18dee73-723d-4c8b-b316-b57619aea08e | hecha, revisada |
+
+## Segunda oleada (lanzada 17:35 UTC, con los dos vídeos de referencia)
+
+Vídeos de referencia: concierto `85ec1635-3818-49fa-8d26-0c8b7c4a2c8c`, caminando `25795e78-1680-4d93-9498-81d748c19a28`. El prompt indica que son solo guía de movimiento y complexión; ropa, barba, decorado y luz salen del texto. Comprobado en la prueba `908b56e4-ec6b-4dc8-8cc0-882fa8c3d1a7` (hojas/prueba_referencia_video.jpg).
+
+| Tanda | Duración | Job de Higgsfield |
+|---|---|---|
+| 01b | 17 s | 9aac2e36-63e3-4e1b-8e1e-51da98d638a5 |
+| 04 | 21 s | 7d93b0e7-de78-4ff7-b837-9c6d880f0b8c |
+| 05 | 15 s | 1fbb60bf-d025-4e9f-8de0-37c3051d890b |
+| 07a | 16 s | f8788434-3ea1-4e0b-80bd-eee3a11b1389 |
+| 07b | 23 s | 4fc7df96-9496-4f54-a5d3-40f526d5dc6a |
+| 08b | 12 s | 2f179332-8c0a-4807-b5f4-086644ac648a |
+| 09a | 24 s | 958f2b5e-943f-40e8-b9f0-145d86b75079 |
+| 09b | 16 s | 041ab735-5418-4183-a177-5ef18b324feb |
+| 10a | 17 s | 40552d9f-58fc-4f91-afce-c4cb6e3dc535 |
+| 10b | 17 s | 86d063ba-accd-4c98-a168-76e4f601e6aa |
+
+## Notas de revisión de la primera oleada
+
+- Cortes en su sitio en las cinco. 02 y 08a tienen cortes entre planos oscuros que el detector no ve, pero están.
+- Cara demasiado nítida: 06 (relojero, administrativo, ministro), 03 (planos 1 y 10), 02 (plano 2). Se corrige con desenfoque en postproducción.
+- Vertical: en detalles de manos (01a planos 2, 3 y 5; 03 plano 2) hay que desplazar el recorte hacia la derecha.
+- Los carteles dentro de la ficción se generan en blanco y se componen después con el arte original.
