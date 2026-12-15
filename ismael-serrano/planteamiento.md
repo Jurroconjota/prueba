@@ -135,17 +135,27 @@ El personaje es **siempre Ismael Serrano**, pero el foco nunca cae sobre él: el
 
 Si prefieres la otra vía (Serrano reconocible), hace falta que me subas tú los clips de vídeo: desde este entorno no puedo descargar de YouTube. Además, un rostro real generado con IA y presentado como rodaje real requiere su autorización expresa y, en la UE, el aviso de contenido sintético; con «Enfocar» ese problema no existe.
 
-### 3.6 Modelos
+### 3.6 Método de producción (lo que han demostrado las pruebas)
 
-Probados los dos sobre el mismo plano. **Nano Banana 3** da un resultado más fotográfico y menos ilustrado que GPT Image 2.6 en estas escenas; propongo NB3 para keyframes y GPT Image 2.6 solo para planos con rótulos o texto.
+1. **Keyframe nítido con referencia real.** Nano Banana 3 con una foto actual de Ismael como referencia: así la complexión, el pelo y la barba son los suyos. Sin referencia sale un hombre genérico.
+2. **Luz y color en el prompt.** Dos colores complementarios, una fuente práctica en plano, contraluz y exposición baja.
+3. **Desenfoque en postproducción, no en el modelo.** Pedirle al modelo que desenfoque no funciona (se resiste a emborronar una cara). Se aplica desenfoque óptico con máscara o mapa de profundidad sobre el plano ya generado, igual que en un etalonaje real, y la intensidad se decide plano a plano. En vídeo se hace igual sobre el clip.
+4. **GPT Image 2.6** queda solo para planos con rótulos o texto; en estas escenas da un resultado más ilustrado que NB3.
+
+La referencia usada en las pruebas es una foto de prensa (Diario de Avisos, octubre de 2026). Para producción hay que sustituirla por material propio del artista: fotos y, sobre todo, vídeo actual, que desde este entorno no puedo descargar de YouTube.
 
 ---
 
-## 4. Pruebas de look
+## 4. Pruebas de look (en orden)
 
-- `pruebas/prueba-look-v2.jpg` — look limpio y actual, todo en foco (antes de tu nota sobre el desenfoque).
-- `pruebas/prueba-look-v3.jpg` — primer intento de «Enfocar». Descartado: desenfoque insuficiente (se llega a ver una cara) y luz plana.
-- `pruebas/prueba-look-v4.jpg` — «Enfocar» con luz y color de las referencias premiadas: dos colores por escena, contraluz, figura en silueta borrosa.
+| Archivo | Qué prueba | Veredicto |
+|---|---|---|
+| `pruebas/prueba-look-v2.jpg` | Look limpio y actual, todo en foco | Creíble pero plano |
+| `pruebas/prueba-look-v3.jpg` | Primer intento de foco selectivo | Descartado: luz plana, se ve una cara |
+| `pruebas/prueba-look-v4.jpg` | Foco selectivo con luz y color de referencias premiadas | Look bueno; la figura no parece Ismael |
+| `pruebas/prueba-look-v5.jpg` | Lo mismo con foto real de referencia | Parecido conseguido; demasiado nítido |
+| `pruebas/prueba-look-v6.jpg` | Desenfoque pedido al modelo | No funciona |
+| `pruebas/prueba-look-v7-desenfoque.jpg` | Desenfoque óptico en postproducción, fuerte (izquierda) y muy fuerte (derecha) | **Dirección propuesta** |
 
 ## 5. Fuentes
 
