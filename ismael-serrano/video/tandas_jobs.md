@@ -52,3 +52,17 @@ Referencias de cara añadidas: recorte del cartel `793de650-9ef0-47ea-bde1-c1fde
 | 09a parche andén con hilo en el suelo | 3 s | 213f71c5-6120-46ef-af5e-d33097966ced |
 | 10a parche hilo (8–17 s) | 9 s | b66a0312-e06f-46a0-a716-a8cecb6423c9 |
 | 10b parche hilo (aérea, multitud, suelo) | 8 s | cc112816-b442-4d74-bb9c-4b1f400bc310 |
+
+## Primeros planos en Seedance 2.5 (1080p, sin audio)
+| Plano | Sustituye | Trabajo |
+|---|---|---|
+| Aula, orgullo (5 s) | 03 @16,8–21 | 75d2e2aa-0bd7-4154-8156-2e6949f53440 |
+| Cena, mano a la guitarra (4 s) | 07a @4–6,9 | e7c09db4-f0db-40be-9b49-ab153ed68c46 |
+| Avión, hilo en la muñeca (4 s) | 09a @12–14 | 50d53401-b5d8-4f43-aad5-7e074412bc54 |
+| Canta de perfil (4 s) | 09b @10–12 | cb00ff4d-10a8-4a51-81c7-3b0168de104d |
+| Calle al amanecer (4 s) | 10a @10–14 | 4433430e-6ede-435f-bb21-4470916891e2 |
+| DJ frontal (4 s) | 04 @12–16 | 25ee93fc-f4b5-47b9-a834-24d3c7772251 |
+| Teatro, canta (4 s) | 08b @6–7,9 | 571b8a8e-0341-433e-b1b1-3b298351321b |
+| Casting, monólogo (4 s) | 05 @4–6 | 09b19315-4870-480d-8a5a-e40a9f1a5014 |
+| Barman (4 s) | 05 @6–8 | 7748d5db-8991-489e-a679-545c3141e59e |
+| Lectura inicial (7 s) | 01a @0–6,7 | 9561228e-e4d7-4991-8688-8f397b93762a |
