@@ -66,3 +66,10 @@ Referencias de cara añadidas: recorte del cartel `793de650-9ef0-47ea-bde1-c1fde
 | Casting, monólogo (4 s) | 05 @4–6 | 09b19315-4870-480d-8a5a-e40a9f1a5014 |
 | Barman (4 s) | 05 @6–8 | 7748d5db-8991-489e-a679-545c3141e59e |
 | Lectura inicial (7 s) | 01a @0–6,7 | 9561228e-e4d7-4991-8688-8f397b93762a |
+
+## Correcciones tras revisión v3 (15 dic)
+Retomas Wan (ids abreviados): 10da1e7b, 2b69fc73, 36555c69, 48f59f30, e77a7a7d, 6f60f573, 201e562a, 99feb029, f7577769.
+Seedance: e25ca2e5, e8aed0b3, 1cad6106, eccaab2c, f94b654f.
+Imágenes GPT: ebb40257 (letra «Papá cuéntame otra vez»), 4708c8d3 (cuaderno «La canción de nuestra vida», solo título legible).
+Material real de Drive (CONTENIDO ISMAEL SERRANO): partitura «Hay algo en mí» (3 DIC.png) usada tal cual en 3:27; fotos de archivo de FOTOS Y VIDEOS en `referencias/archivo_drive/` (r2 usada en 2:30).
+Cartel horizontal: `cartel/cartel_horizontal_v1.jpg`, recompuesto con `montaje/scripts/mosaico_h.py` a partir del cartel oficial (mosaico de fotos reales).
