@@ -12,6 +12,8 @@ Sustituye a la escaleta de 25 planos. Duración: 4:25 (264,6 s), la de la voz en
 - **Color.** Dos colores por universo y una fuente de luz dentro del plano. El rojo no aparece hasta «brilla incandescente».
 - **Recursos de montaje.** Corte por coincidencia del mismo gesto entre universos (la mano que va a la guitarra), barridos entre oficios, dobles exposiciones en cámara, rampas de velocidad al entrar en un plano héroe, destellos de la fuente de luz como transición.
 - **Desenfoque.** El de Ismael se refuerza en postproducción, fotograma a fotograma.
+- **Tomas épicas de él.** Tres familias que se repiten por toda la película: perfil a contraluz (silueta recortada por un haz de luz, humo), detalle de manos (mástil, cuerdas, clavijero, boli, asa de la funda) y caminando (de espaldas o lateral, plano largo con la guitarra). Van marcadas con ◆.
+- **Cartel de la gira.** Aparece dentro de la ficción tres veces antes del cierre: en la marquesina luminosa de un teatro, pegado en una pared de calle por la que él pasa, y en el camerino. Se compone en postproducción con el arte original para que el texto sea exacto.
 
 ## Tandas de generación
 
@@ -48,7 +50,7 @@ Entre paréntesis, la duración de cada plano en segundos.
 6. Ismael se detiene ante la bombilla; su silueta se desdobla en doble exposición (1)
 7. ★ Plano alto: la misma silueta repetida en fila hasta el fondo, cada una con un color de luz (4)
 8. Detalle de sus botas dando un paso; el paso se desdobla en dos direcciones (1)
-9. Perfil desenfocado, contraluz ámbar: levanta la cabeza (2)
+9. ◆ Perfil a contraluz ámbar, recortado por el haz de la bombilla y el humo: levanta la cabeza (2)
 
 ### 01b · Las decisiones
 1. Andén de noche, de espaldas: dos trenes abren puertas a cada lado; duda (2)
@@ -151,7 +153,7 @@ Cada oficio son dos planos de un segundo: el objeto en foco con él desenfocado 
 1. Negro. Filamento de bombilla que se enciende, macro (2)
 2. ★ Entre bambalinas: su silueta nítida de espaldas ante la bombilla de guardia; rampa de velocidad y el foco, por fin, sobre él (4)
 3. Detalle nítido: la mano en el mástil, un hilo rojo atado al clavijero (2)
-4. Lateral: camina hacia el escenario, telón rojo que se abre (2)
+4. ◆ Lateral a cámara lenta: camina hacia el escenario, perfil nítido a contraluz, telón rojo que se abre (2)
 5. ★ De espaldas ante el teatro lleno (2)
 
 ### 08b · Un espacio de encuentro
@@ -159,13 +161,13 @@ Cada oficio son dos planos de un segundo: el objeto en foco con él desenfocado 
 2. Dos manos que se enlazan en el patio de butacas (2)
 3. Una mujer mayor canta con los ojos húmedos (1)
 4. Un padre con su hija a hombros (1)
-5. Nuca de él, las luces del público como estrellas (2)
+5. ◆ Perfil épico en contrapicado: canta al micrófono, haz de luz cenital y humo, las luces del público como estrellas (2)
 6. Edificio en ruinas al amanecer: una flor entre los cascotes (2)
 7. Alguien levanta la vista hacia la luz (2)
 
 ### 09a · Treinta años y el hilo rojo
 1. Andén al amanecer: el hilo sale de la funda de la guitarra (2)
-2. De espaldas, sube al tren; el hilo le sigue (2)
+2. ◆ Lateral con teleobjetivo: camina por el andén con la funda al hombro, el hilo le sigue (2)
 3. El hilo entre las mesas de un café (1)
 4. Sobre las tablas de un escenario (1)
 5. Por las butacas de un teatro vacío (1)
@@ -175,17 +177,17 @@ Cada oficio son dos planos de un segundo: el objeto en foco con él desenfocado 
 9. Cuaderno de versos: el hilo hace de marcapáginas (2)
 10. Partitura, el hilo cruza el pentagrama (1)
 11. Su mano escribe, primer plano del trazo (1)
-12. Camerino: guitarras en fila, el hilo pasa de una a otra (2)
+12. Camerino: guitarras en fila y el cartel de la gira pegado junto al espejo; el hilo pasa de una guitarra a otra (2)
 13. Carretera de noche desde la furgoneta, de espaldas (2)
-14. Montaje a medio compás de fachadas de teatros con las luces encendidas (2)
+14. Marquesina luminosa de un teatro con el cartel de la gira; él pasa por debajo de espaldas, pequeño (2)
 
 ### 09b · Sigue cantando
 1. Portada de un primer disco en una estantería, el hilo sale de ella (2)
 2. Prueba de sonido: de espaldas, sala vacía (2)
-3. Detalle de su mano rasgueando, hilo en el clavijero (1)
+3. ◆ Macro de su mano rasgueando, las cuerdas vibran a contraluz, hilo en el clavijero (1)
 4. ★ En concierto, de espaldas al micrófono, haz de luz y humo (4)
 5. Público con el puño en alto, a contraluz (1)
-6. Lateral a contraluz: canta, silueta nítida (2)
+6. ◆ Perfil a contraluz, plano corto: canta con los ojos cerrados, silueta nítida y borde de luz en pelo y barba (2)
 7. Sus pies marcan el compás sobre las tablas (1)
 8. General desde el anfiteatro: él pequeño, todo el teatro en pie (3)
 
@@ -194,7 +196,7 @@ Cada oficio son dos planos de un segundo: el objeto en foco con él desenfocado 
 2. Televisor en un escaparate con imágenes borrosas de guerra, él pasa de espaldas (2)
 3. Una pancarta caída bajo la lluvia (1)
 4. Su mano arruga un papel y lo suelta (1)
-5. Calle vacía de madrugada, de espaldas, guitarra al hombro (2)
+5. ◆ Calle vacía de madrugada: camina de espaldas con la guitarra al hombro junto a una pared con el cartel de la gira repetido en fila (2)
 6. El hilo rojo aparece en el suelo a su lado (2)
 7. Se agacha y lo recoge, detalle (2)
 8. Levanta la vista: amanece al fondo de la calle (2)
@@ -208,4 +210,4 @@ Cada oficio son dos planos de un segundo: el objeto en foco con él desenfocado 
 5. ★ Dos manos, el hilo atado entre los dos meñiques (4)
 6. De espaldas, él y el público fundidos en contraluz de amanecer (2)
 7. El hilo sale de cuadro hacia nosotros (1)
-8. Negro. Cierre: nombre y gira, el hilo subraya el título (3)
+8. Cierre: el cartel de la gira a pantalla completa, el hilo rojo entra y subraya el título (3)
