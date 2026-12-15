@@ -5,8 +5,8 @@ POSTER='/home/user/prueba/ismael-serrano/cartel/cartel_gira.jpg'
 ORD=[('01a',16),('01b',17),('02',22),('03',21),('04',21),('05',15),('06',16),('07a',16),('07b',23),('08a',12),('08b',12),('09a',24),('09b',16),('10a',17),('10b',17)]
 # per-clip vertical crop x offsets: {tanda:[(t0,t1,dx_pixels_at_1920)]}
 OFF=json.load(open(f'{S}/offsets.json')) if os.path.exists(f'{S}/offsets.json') else {}
-GRADE="eq=brightness=-0.045:enable='lt(t,6.7)+between(t,13,16)',eq=saturation=0.76:gamma=0.98,colorbalance=rs=-0.045:gs=0.0:bs=0.055:rm=0.02:gm=0.0:bm=-0.02:rh=0.035:gh=0.01:bh=-0.05,curves=all='0/0.042 0.12/0.095 0.3/0.27 0.5/0.5 0.72/0.76 0.9/0.9 1/0.95'"
-FIN="vignette=PI/7"
+GRADE="curves=all='0/0 0.35/0.3 0.6/0.5 0.8/0.66 1/0.8':enable='lt(t,6.7)',eq=brightness=-0.03:enable='between(t,13,16)',eq=saturation=0.81,colorbalance=rs=-0.012:gs=0.0:bs=0.018:rm=0.012:gm=0.004:bm=-0.012:rh=0.018:gh=0.006:bh=-0.028,curves=all='0/0.055 0.14/0.15 0.5/0.508 0.8/0.783 1/0.935'"
+FIN="vignette=PI/9"
 def bars(p):
     import re,collections
     r=subprocess.run(['ffmpeg','-i',p,'-vf','fps=2,cropdetect=limit=20:round=2:reset=1','-f','null','-'],capture_output=True,text=True).stderr
