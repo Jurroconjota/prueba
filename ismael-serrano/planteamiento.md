@@ -146,6 +146,16 @@ La referencia usada en las pruebas es una foto de prensa (Diario de Avisos, octu
 
 ---
 
+### 3.7 Hojas de personaje (carpeta `personaje/`)
+
+- `hoja-01-giro.jpg` — cuerpo entero: frente, tres cuartos, perfil, espalda y sentado con guitarra.
+- `hoja-02-vestuario-universos.jpg` — astrónomo, profesor, pop, urbano, camarero y actor, ministro.
+- `hoja-03-vestuario-oficios.jpg` — relojero, bibliotecario, astronauta, administrativo, ladrón de bancos, cantautor.
+
+Son referencias internas de trabajo para dar al modelo, generadas a partir de una sola foto de prensa; no son material para publicar. Con vídeo y fotos propias del artista ganarán en fidelidad.
+
+---
+
 ## 4. Pruebas de look (en orden)
 
 | Archivo | Qué prueba | Veredicto |
