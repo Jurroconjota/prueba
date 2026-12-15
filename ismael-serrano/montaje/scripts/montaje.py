@@ -16,7 +16,7 @@ def bars(p):
     h=max(x[1] for x in hs); ys=[x[3] for x in hs if x[1]==h]; y=min(ys)
     return (h,y) if h<1070 else None
 def src(t):
-    for d in ('fin','vid'):
+    for d in ('comp',):
         p=f'{S}/{d}/t{t}.mp4'
         if os.path.exists(p): return p
     return None
@@ -29,7 +29,7 @@ def build(mode,out,only=None):
             ins+=['-f','lavfi','-t',str(d),'-i','color=c=black:s=1920x1080:r=24']; fc.append(f'[{n}:v]setsar=1,format=yuv420p[c{n}]')
         else:
             ins+=['-i',p]
-            b=bars(p)
+            b=None
             if b: print(t,'bars',b)
             f=f'[{n}:v]trim=0:{d},setpts=PTS-STARTPTS,fps=24,'+(f'crop=iw:{b[0]}:0:{b[1]},crop=ih*16/9:ih,' if b else '')+'scale=1920:1080,setsar=1'
             if mode=='v':
@@ -43,15 +43,15 @@ def build(mode,out,only=None):
     if not only:
         ins+=['-i',f'{S}/mos_c.mp4','-i',f'{S}/mos_a.mp4']
         ph=1080 if mode=='h' else 1506
-        T0=259.4
+        T0=258.4
         fc.append(f"[{n}:v]scale=-2:{ph}:flags=lanczos,format=gbrp[mc];[{n+1}:v]scale=-2:{ph}:flags=lanczos,format=gray[ma];[mc][ma]alphamerge,setpts=PTS-STARTPTS+{T0}/TB[p]")
 
         fc.append(f"color=c=0x0b1830:s={'1920x1080' if mode=='h' else '1080x1920'}:r=24:d=265,format=yuva420p,fade=t=in:st={T0+1.2}:d=1.8:alpha=1[nv];[g][nv]overlay=eof_action=pass[gb]")
         fc.append(f"[gb][p]overlay=(W-w)/2:(H-h)/2:eof_action=repeat,fade=t=out:st=264.1:d=0.45[o]"); last='[o]'
         n+=1
-        ins+=['-i',AUD]; amap=['-map',f'{n+1}:a','-c:a','aac','-b:a','256k','-t','264.57']
+        ins+=['-i',AUD,'-i',f'{S}/sfx.wav']; fc.append(f'[{n+1}:a][{n+2}:a]amix=inputs=2:normalize=0:duration=first[am]'); amap=['-map','[am]','-c:a','aac','-b:a','256k','-t','264.57']
     else: amap=['-an']
-    cmd=['ffmpeg','-v','error','-y']+ins+['-filter_complex',';'.join(fc),'-map',last]+amap+['-c:v','libx264','-crf','19','-preset','medium','-pix_fmt','yuv420p','-movflags','+faststart',out]
+    cmd=['ffmpeg','-v','error','-y']+ins+['-filter_complex',';'.join(fc),'-map',last]+amap+['-c:v','libx264','-crf','21','-preset','medium','-pix_fmt','yuv420p','-movflags','+faststart',out]
     r=subprocess.run(cmd,capture_output=True,text=True); print(r.stderr[-1500:]) if r.returncode else None; assert r.returncode==0
 if __name__=='__main__':
     build(sys.argv[1],sys.argv[2],sys.argv[3].split(',') if len(sys.argv)>3 else None)

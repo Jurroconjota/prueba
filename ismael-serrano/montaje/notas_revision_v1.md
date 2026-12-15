@@ -10,3 +10,8 @@
 8. **Efectos de sonido:** añadir pista de efectos integrada.
 9. **Urbano:** las cadenas cuelgan por la espalda (mal puestas); el fader de la mesa se mueve en una dirección que no es. Rehacer.
 10. **Efectos de sonido en todo el vídeo** (pasos, ambiente, etc.), generados e integrados bajo la voz.
+11. **Corte por coincidencia de la guitarra:** la guitarra solo flota con el astronauta. En el resto está quieta y centrada, y es la mano la que va hacia ella; como mucho, un zoom.
+12. **Atraco:** abre la funda de guitarra y dentro hay una metralleta.
+13. **Público creíble:** la gente no puede actuar toda a la vez. Se levanta uno, luego otro; si salen, con cierta coreografía pero imperfecta, asíncrona.
+14. **Hilos rojos nunca cortados:** siempre salen fuera del encuadre por los dos extremos.
+15. **Astronauta:** primero el astronauta y después la púa flotando (estaba al revés).
