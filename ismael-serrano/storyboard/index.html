@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Storyboard Ese cuento tan bonito</title>
+<meta name="claude:search" content="Storyboard de un spot para una gira musical, contado como un cuento por capítulos. Cada viñeta muestra un keyframe fotográfico con su frase de locución, el tipo de plano y lo que queda en foco. Página oscura de lectura vertical, con cartelas de capítulo y el rojo reservado para los últimos capítulos.">
+<style>
+:root{
+  /* Un solo mundo visual: noche. El rojo solo existe a partir del capitulo septimo, como en la pelicula. */
+  --night:#0f1420; --panel:#171e2e; --line:#2a3348; --paper:#ece7dc; --mute:#9aa3b5; --amber:#e2b062; --thread:#e23b2e;
+  --display:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,"Times New Roman",serif; --body:system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{background:var(--night)}
+body{margin:0;background:var(--night);color:var(--paper);font-family:var(--body);font-size:16px;line-height:1.5}
+main{max-width:1240px;margin:0 auto;padding:40px 20px 80px;display:flex;flex-direction:column;gap:56px}
+.top{display:grid;gap:14px;max-width:70ch}
+.top .eyebrow,.card .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin:0}
+h1{font-family:var(--display);font-weight:600;font-size:clamp(34px,5.2vw,58px);line-height:1.04;margin:0;text-wrap:balance}
+.top p{margin:0;color:var(--mute)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin:6px 0 0;padding:0;list-style:none;font-size:14px;color:var(--paper)}
+.legend li{display:flex;gap:8px;align-items:baseline}
+.legend b{font-weight:600;color:var(--amber)}
+.chapter{display:flex;flex-direction:column;gap:22px}
+.card{border-top:1px solid var(--line);padding-top:22px;display:grid;gap:6px;max-width:70ch}
+.card h2{font-family:var(--display);font-style:italic;font-weight:400;font-size:clamp(28px,3.6vw,42px);line-height:1.1;margin:0;text-wrap:balance}
+.card .note{margin:4px 0 0;color:var(--mute);font-size:15px}
+.red .card{border-top-color:var(--thread)}
+.red .card .eyebrow{color:var(--thread)}
+.frames{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 22px}
+figure{margin:0;display:flex;flex-direction:column;gap:12px;min-width:0}
+figure img,.pending{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:3px;background:var(--panel)}
+.pending{display:grid;place-items:center;color:var(--mute);font-size:14px;border:1px dashed var(--line)}
+figcaption{display:grid;grid-template-columns:auto 1fr;column-gap:14px;row-gap:6px;align-items:start}
+.num{font-family:var(--display);font-size:22px;line-height:1.2;color:var(--amber);font-variant-numeric:tabular-nums;min-width:2.2ch}
+.red .num{color:var(--thread)}
+.vo{margin:0;font-family:var(--display);font-size:18px;line-height:1.38;text-wrap:pretty}
+.meta{grid-column:2;margin:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13.5px;color:var(--mute)}
+.foot{border-top:1px solid var(--line);padding-top:22px;color:var(--mute);font-size:14px;max-width:70ch;display:grid;gap:8px}
+.foot p{margin:0}
+@media (max-width:760px){.frames{grid-template-columns:minmax(0,1fr)} main{padding:28px 16px 60px;gap:44px}}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+  <p class="eyebrow">Storyboard · versión 1</p>
+  <h1>Ese cuento tan bonito</h1>
+  <p>Spot de los 30 años de carrera de Ismael Serrano, montado como un cuento: una cartela abre cada capítulo y cada universo es una página. 28 keyframes, en el orden de la locución.</p>
+  <ul class="legend">
+    <li><b>Foco</b> En los universos alternativos el foco está en un objeto y él queda desenfocado.</li>
+    <li><b>Color</b> Dos colores por universo.</li>
+    <li><b>Rojo</b> Solo a partir del capítulo séptimo.</li>
+  </ul>
+</header>
+<section class="chapter"><header class="card"><p class="eyebrow">Érase una vez</p><h2>1957</h2><p class="note">Cartela de apertura sobre negro. La voz empieza antes que la imagen.</p></header><div class="frames">
+<figure id="k01"><div class="pending">Keyframe en generación</div><figcaption><span class="num">01</span><p class="vo">En 1957 el físico Hugh Everett formuló la teoría de la existencia de infinitos universos paralelos.</p><p class="meta"><span>Detalle, 100 mm</span><span>En foco: Tiza que bifurca una línea en la pizarra</span></p></figcaption></figure>
+<figure id="k02"><img src="img/kf_02.jpg" alt="Keyframe 02: Gota que se divide en dos sobre el cristal" loading="lazy" width="1600" height="900"><figcaption><span class="num">02</span><p class="vo">Con cada decisión que tomamos el tiempo se ramifica y crea un universo con una historia diferente.</p><p class="meta"><span>Macro</span><span>En foco: Gota que se divide en dos sobre el cristal</span></p></figcaption></figure>
+</div></section>
+<section class="chapter"><header class="card"><p class="eyebrow">Capítulo primero</p><h2>El astrónomo</h2><p class="note">Paso de página. Azul cobalto y ámbar.</p></header><div class="frames">
+<figure id="k03"><img src="img/kf_03.jpg" alt="Keyframe 03: El título enmarcado y la mano de la madre" loading="lazy" width="1600" height="900"><figcaption><span class="num">03</span><p class="vo">Existiría un universo en el que Ismael Serrano termina la carrera de Ciencias Físicas, para alegría de su madre…</p><p class="meta"><span>Medio, 85 mm</span><span>En foco: El título enmarcado y la mano de la madre</span></p></figcaption></figure>
+<figure id="k04"><img src="img/kf_04.jpg" alt="Keyframe 04: Taza y cuaderno; él junto al telescopio" loading="lazy" width="1600" height="900"><figcaption><span class="num">04</span><p class="vo">…y se convierte en un afamado astrónomo capaz de desentrañar los misterios que duermen en el centro de las galaxias.</p><p class="meta"><span>General, 75 mm</span><span>En foco: Taza y cuaderno; él junto al telescopio</span></p></figcaption></figure>
+<figure id="k05"><img src="img/kf_05.jpg" alt="Keyframe 05: La medalla en el cajón, entre púas" loading="lazy" width="1600" height="900"><figcaption><span class="num">05</span><p class="vo">Un Serrano, quizá, premio Nobel por su revolucionaria teoría sobre los viajes en el tiempo.</p><p class="meta"><span>Detalle cenital</span><span>En foco: La medalla en el cajón, entre púas</span></p></figcaption></figure>
+</div></section>
+<section class="chapter"><header class="card"><p class="eyebrow">Capítulo segundo</p><h2>El profesor</h2><p class="note">Paso de página. Verde menta y oro de tarde.</p></header><div class="frames">
+<figure id="k06"><img src="img/kf_06.jpg" alt="Keyframe 06: Rotulador y libro de poesía; él llega al aula" loading="lazy" width="1600" height="900"><figcaption><span class="num">06</span><p class="vo">En otro universo Serrano habría terminado sus estudios, pero se habría dedicado a la docencia.</p><p class="meta"><span>Medio, 85 mm</span><span>En foco: Rotulador y libro de poesía; él llega al aula</span></p></figcaption></figure>
+<figure id="k07"><img src="img/kf_07.jpg" alt="Keyframe 07: El móvil del alumno que graba" loading="lazy" width="1600" height="900"><figcaption><span class="num">07</span><p class="vo">Imaginemos un Serrano subido al pupitre (oh capitán, mi capitán) recitando a Walt Whitman en plena clase de matemáticas.</p><p class="meta"><span>General, 75 mm</span><span>En foco: El móvil del alumno que graba</span></p></figcaption></figure>
+</div></section>
+<section class="chapter"><header class="card"><p class="eyebrow">Capítulo tercero</p><h2>La estrella</h2><p class="note">Paso de página. Rosa y cian; después ámbar y violeta.</p></header><div class="frames">
+<figure id="k08"><img src="img/kf_08.jpg" alt="Keyframe 08: Micrófono cromado y confeti" loading="lazy" width="1600" height="900"><figcaption><span class="num">08</span><p class="vo">En otro universo Serrano habría optado por la música, pero convirtiéndose en figura pop, de canto almibarado…</p><p class="meta"><span>General, 75 mm</span><span>En foco: Micrófono cromado y confeti</span></p></figcaption></figure>
+<figure id="k09"><img src="img/kf_09.jpg" alt="Keyframe 09: El vaso que tiembla sobre el altavoz" loading="lazy" width="1600" height="900"><figcaption><span class="num">09</span><p class="vo">Quién sabe, quizá le dio por lo urbano y toda la gente perrea a su ritmo en ese otro universo.</p><p class="meta"><span>Medio, 85 mm</span><span>En foco: El vaso que tiembla sobre el altavoz</span></p></figcaption></figure>
+</div></section>
+<section class="chapter"><header class="card"><p class="eyebrow">Capítulo cuarto</p><h2>El actor</h2><p class="note">Paso de página. Amarillo pálido y marino; después verde petróleo y magenta.</p></header><div class="frames">
+<figure id="k10"><img src="img/kf_10.jpg" alt="Keyframe 10: La silla vacía con el número de turno" loading="lazy" width="1600" height="900"><figcaption><span class="num">10</span><p class="vo">En otra línea temporal Serrano decide dedicarse a la interpretación y malvive presentándose a todos los castings posibles…</p><p class="meta"><span>Medio, 85 mm</span><span>En foco: La silla vacía con el número de turno</span></p></figcaption></figure>
+<figure id="k11"><img src="img/kf_11.jpg" alt="Keyframe 11: El limón sobre la barra" loading="lazy" width="1600" height="900"><figcaption><span class="num">11</span><p class="vo">…mientras sirve copas en un bar y recita Ser o no ser mirándose al espejo.</p><p class="meta"><span>Medio, 85 mm</span><span>En foco: El limón sobre la barra</span></p></figcaption></figure>
+</div></section>
+<section class="chapter"><header class="card"><p class="eyebrow">Capítulo quinto</p><h2>Y otros tantos</h2><p class="note">Seis planos breves, uno por oficio, encadenados por barrido lateral: el cuento pasa las páginas deprisa.</p></header><div class="frames">
+<figure id="k12a"><img src="img/kf_12a.jpg" alt="Keyframe 12a: Lupa y maquinaria" loading="lazy" width="1600" height="900"><figcaption><span class="num">12a</span><p class="vo">En otro Serrano es relojero…</p><p class="meta"><span>Medio, 100 mm</span><span>En foco: Lupa y maquinaria</span></p></figcaption></figure>
+<figure id="k12b"><img src="img/kf_12b.jpg" alt="Keyframe 12b: Carro de libros devueltos" loading="lazy" width="1600" height="900"><figcaption><span class="num">12b</span><p class="vo">…en otro bibliotecario…</p><p class="meta"><span>Medio, 85 mm</span><span>En foco: Carro de libros devueltos</span></p></figcaption></figure>
+<figure id="k12c"><img src="img/kf_12c.jpg" alt="Keyframe 12c: La púa que flota" loading="lazy" width="1600" height="900"><figcaption><span class="num">12c</span><p class="vo">…en otro astronauta…</p><p class="meta"><span>Medio, 85 mm</span><span>En foco: La púa que flota</span></p></figcaption></figure>
+<figure id="k12d"><img src="img/kf_12d.jpg" alt="Keyframe 12d: Sello de caucho y expedientes" loading="lazy" width="1600" height="900"><figcaption><span class="num">12d</span><p class="vo">…en otro oficial administrativo…</p><p class="meta"><span>Medio, 85 mm</span><span>En foco: Sello de caucho y expedientes</span></p></figcaption></figure>
+<figure id="k12e"><img src="img/kf_12e.jpg" alt="Keyframe 12e: Los micrófonos de prensa" loading="lazy" width="1600" height="900"><figcaption><span class="num">12e</span><p class="vo">…en un universo remoto, ministro…</p><p class="meta"><span>Medio, 100 mm</span><span>En foco: Los micrófonos de prensa</span></p></figcaption></figure>
+<figure id="k12f"><div class="pending">Keyframe en generación</div><figcaption><span class="num">12f</span><p class="vo">…en otro, ladrón de bancos.</p><p class="meta"><span>Medio a ras de suelo, 85 mm</span><span>En foco: La funda de guitarra en el suelo del banco</span></p></figcaption></figure>
+</div></section>
+<section class="chapter"><header class="card"><p class="eyebrow">Capítulo sexto</p><h2>Pero en todos cantaría</h2><p class="note">El ritmo se frena. La guitarra, que ha estado al fondo de cada universo, pasa a primer término.</p></header><div class="frames">
+<figure id="k13"><img src="img/kf_13.jpg" alt="Keyframe 13: El clavijero; él alarga la mano" loading="lazy" width="1600" height="900"><figcaption><span class="num">13</span><p class="vo">Pero en todos cantaría. En la guitarreada con amigos pediría en algún momento la guitarra…</p><p class="meta"><span>Medio, 100 mm</span><span>En foco: El clavijero; él alarga la mano</span></p></figcaption></figure>
+<figure id="k14"><img src="img/kf_14.jpg" alt="Keyframe 14: El clavijero; él ya toca" loading="lazy" width="1600" height="900"><figcaption><span class="num">14</span><p class="vo">…y entonaría algo de Serrat o de Aute, y en un arrebato de vanidad interpretaría alguna canción suya…</p><p class="meta"><span>Medio, 100 mm</span><span>En foco: El clavijero; él ya toca</span></p></figcaption></figure>
+<figure id="k15"><img src="img/kf_15.jpg" alt="Keyframe 15: Radiocasete y cuaderno; el chico de espaldas" loading="lazy" width="1600" height="900"><figcaption><span class="num">15</span><p class="vo">…aquel Papá cuéntame otra vez que nunca vio la luz, que solo cantó en aquella habitación solitaria.</p><p class="meta"><span>General, 85 mm</span><span>En foco: Radiocasete y cuaderno; el chico de espaldas</span></p></figcaption></figure>
+<figure id="k16"><div class="pending">Keyframe en generación</div><figcaption><span class="num">16</span><p class="vo">En todos esos mundos la música sería su refugio.</p><p class="meta"><span>General, 50 mm</span><span>En foco: La guitarra sola</span></p></figcaption></figure>
+</div></section>
+<section class="chapter red"><header class="card"><p class="eyebrow">Capítulo séptimo</p><h2>La que brilla incandescente</h2><p class="note">Cambio de formato: el cuadro se abre de 1.37 a 1.85. Entra el rojo. La figura, por fin, está en foco.</p></header><div class="frames">
+<figure id="k17"><img src="img/kf_17.jpg" alt="Keyframe 17: La bombilla de guardia y su silueta" loading="lazy" width="1600" height="900"><figcaption><span class="num">17</span><p class="vo">Pero entre las infinitas posibilidades hay una que brilla incandescente.</p><p class="meta"><span>General, 40 mm</span><span>En foco: La bombilla de guardia y su silueta</span></p></figcaption></figure>
+<figure id="k18"><img src="img/kf_18.jpg" alt="Keyframe 18: Él de espaldas ante el teatro lleno" loading="lazy" width="1600" height="900"><figcaption><span class="num">18</span><p class="vo">En uno de esos universos Serrano hizo un oficio de cantar. Entendió que la música es un espacio de encuentro…</p><p class="meta"><span>General, 32 mm, travelling adelante</span><span>En foco: Él de espaldas ante el teatro lleno</span></p></figcaption></figure>
+<figure id="k19"><img src="img/kf_19.jpg" alt="Keyframe 19: Dos manos enlazadas en el patio de butacas" loading="lazy" width="1600" height="900"><figcaption><span class="num">19</span><p class="vo">…que una canción nos ayuda a levantar la mirada, a encontrar algo de belleza entre el escombro.</p><p class="meta"><span>Medio, 85 mm</span><span>En foco: Dos manos enlazadas en el patio de butacas</span></p></figcaption></figure>
+</div></section>
+<section class="chapter red"><header class="card"><p class="eyebrow">Capítulo octavo</p><h2>El hilo rojo</h2><p class="note">El hilo aparece aquí por primera vez y ya no se va.</p></header><div class="frames">
+<figure id="k20"><img src="img/kf_20.jpg" alt="Keyframe 20: El hilo sale de la funda en el andén" loading="lazy" width="1600" height="900"><figcaption><span class="num">20</span><p class="vo">En uno de esos universos, contra todo pronóstico, Serrano cumple 30 años de carrera y emprende un largo viaje.</p><p class="meta"><span>General, 40 mm</span><span>En foco: El hilo sale de la funda en el andén</span></p></figcaption></figure>
+<figure id="k21a"><img src="img/kf_21a.jpg" alt="Keyframe 21a: El hilo entre las mesas del café" loading="lazy" width="1600" height="900"><figcaption><span class="num">21a</span><p class="vo">El hilo rojo ha recorrido escenarios, cafés, teatros…</p><p class="meta"><span>A ras de suelo, 50 mm</span><span>En foco: El hilo entre las mesas del café</span></p></figcaption></figure>
+<figure id="k21b"><img src="img/kf_21b.jpg" alt="Keyframe 21b: El hilo sobre los adoquines" loading="lazy" width="1600" height="900"><figcaption><span class="num">21b</span><p class="vo">…plazas. Y ha desenredado su madeja por decenas de países.</p><p class="meta"><span>A ras de suelo, 50 mm</span><span>En foco: El hilo sobre los adoquines</span></p></figcaption></figure>
+<figure id="k22"><img src="img/kf_22.jpg" alt="Keyframe 22: El hilo como ruta sobre el mapa" loading="lazy" width="1600" height="900"><figcaption><span class="num">22</span><p class="vo">El hilo rojo ha dejado su rastro en cuadernos repletos de versos, en partituras, en viejas melodías.</p><p class="meta"><span>Cenital</span><span>En foco: El hilo como ruta sobre el mapa</span></p></figcaption></figure>
+<figure id="k23"><img src="img/kf_23.jpg" alt="Keyframe 23: Él al micrófono; el hilo en el clavijero" loading="lazy" width="1600" height="900"><figcaption><span class="num">23</span><p class="vo">Treinta años después, Serrano sigue cantando. Y defiende la canción como un ejercicio de resistencia.</p><p class="meta"><span>Medio, 50 mm, contraluz</span><span>En foco: Él al micrófono; el hilo en el clavijero</span></p></figcaption></figure>
+</div></section>
+<section class="chapter red"><header class="card"><p class="eyebrow">Epílogo</p><h2>Caminas a mi lado</h2><p class="note">Último paso de página. Cartela de gira en montaje sobre el plano final.</p></header><div class="frames">
+<figure id="k24"><img src="img/kf_24.jpg" alt="Keyframe 24: Dos personas de espaldas, el hilo entre ellas" loading="lazy" width="1600" height="900"><figcaption><span class="num">24</span><p class="vo">Y ¿sabes qué? Que de todos los universos posibles, a pesar de los pesares, a pesar de todo…</p><p class="meta"><span>General, 50 mm, seguimiento</span><span>En foco: Dos personas de espaldas, el hilo entre ellas</span></p></figcaption></figure>
+<figure id="k25"><img src="img/kf_25.jpg" alt="Keyframe 25: El hilo atado entre las dos manos" loading="lazy" width="1600" height="900"><figcaption><span class="num">25</span><p class="vo">…este, sin duda, es el mejor, porque en este caminas a mi lado.</p><p class="meta"><span>Detalle, 100 mm</span><span>En foco: El hilo atado entre las dos manos</span></p></figcaption></figure>
+</div></section>
+<footer class="foot">
+  <p>Formato de trabajo 16:9. En montaje, los universos alternativos se recortan a 1.37:1 y el cuadro se abre a 1.85:1 en el capítulo séptimo.</p>
+  <p>El desenfoque está aplicado en postproducción sobre cada keyframe y su intensidad se puede ajustar plano a plano.</p>
+</footer>
+</main>
+</body>
+</html>
