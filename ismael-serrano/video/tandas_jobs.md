@@ -33,3 +33,7 @@ Vídeos de referencia: concierto `85ec1635-3818-49fa-8d26-0c8b7c4a2c8c`, caminan
 - Cara demasiado nítida: 06 (relojero, administrativo, ministro), 03 (planos 1 y 10), 02 (plano 2). Se corrige con desenfoque en postproducción.
 - Vertical: en detalles de manos (01a planos 2, 3 y 5; 03 plano 2) hay que desplazar el recorte hacia la derecha.
 - Los carteles dentro de la ficción se generan en blanco y se componen después con el arte original.
+
+## Estado (18:35 UTC)
+
+Las 15 tandas están generadas y revisadas (hojas en `hojas/`). Todas con los planos pedidos y cortes al compás. Las de la segunda oleada traen franjas negras finas arriba y abajo: el montaje las recorta. Scripts de postproducción en `../montaje/scripts/` (desenfoque de cara por fotograma, mosaico del cartel, montaje con etalonaje y grano, recorte vertical).
