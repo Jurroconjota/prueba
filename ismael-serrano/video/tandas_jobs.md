@@ -100,3 +100,13 @@ Vertical: reencuadre automático por plano (`autooff.py` → `offsets_vertical.j
 - Vertical: cada clip reencuadrado entero siguiendo a la persona (`montaje/scripts/reframe.py`).
 - Efectos: 76 entradas ajustadas a cortes, unos 4 dB más bajos (`montaje/scripts/sfx8.py`, `sfx_cues.json`); 38 archivos nuevos de Epidemic Sound en `davinci/v8/audio/sfx/`.
 - Paquete DaVinci: `davinci/v8/` (ver `LEEME.md`).
+
+## v9 (16-12-2026)
+
+- Cartel con fecha (19 marzo 2028, Madrid, Movistar Arena) en la ficción: marquesina y cartón por composición (`montaje/scripts/marq2.py`, `poster_comp.py`); pared regenerada con Seedance, job `b89fcf06`. El cartel final sigue siendo el de «Entradas ya a la venta», sin fecha.
+- Papel de «Papá, cuéntame» animado con Seedance (mano escribiendo), job `6fbbd119`; en vertical, manuscrito fijo con movimiento de cámara.
+- Quitado el plano del clavijero; eliminados dos fotogramas colados (0:37 y 3:39); final del primer bloque ralentizado para acabar antes de que la cara se deforme (`p_final01`).
+- Fundido a negro en 3:11. Música +3 dB en los huecos sin voz (`mezcla_v2_musica_arriba.wav`).
+- Efectos: 88 entradas colocadas al fotograma (`montaje/scripts/sfx9.py`).
+- Vertical: reencuadre manual de cinco planos (`montaje/scripts/refix.py`).
+- Paquete DaVinci: `davinci/v9/`. La v8 quedó importada en el Mac mini del usuario (carpeta `Downloads/ese_cuento_v8_davinci/`).
