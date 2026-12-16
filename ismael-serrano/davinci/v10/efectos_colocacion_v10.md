@@ -1,11 +1,10 @@
-# Efectos de sonido: colocación propuesta (v8, 24 fps)
+# Efectos de sonido: colocación propuesta (v10, 24 fps)
 
 Entradas ajustadas a los cortes de plano. El nivel es la ganancia aplicada a cada archivo en la premezcla `audio/efectos_sfx.wav`.
 
 | Entrada | Duración | Archivo (audio/sfx/) | Desde el segundo del archivo | Nivel orientativo | Pista |
 |---|---|---|---|---|---|
 | 00:00:06:17 | 1.00 s | page.mp3 | 0.00 | -8.5 dB | E1 |
-| 00:00:08:16 | 2.08 s | chalk.mp3 | 0.21 | -5.5 dB | E1 |
 | 00:00:15:14 | 2.42 s | rain.mp3 | 10.00 | +1.0 dB | E1 |
 | 00:00:18:00 | 6.00 s | train.mp3 | 6.00 | -12.7 dB | E1 |
 | 00:00:19:00 | 3.00 s | steps.mp3 | 2.00 | +11.7 dB | E2 |
@@ -13,14 +12,13 @@ Entradas ajustadas a los cortes de plano. El nivel es la ganancia aplicada a cad
 | 00:00:27:00 | 1.00 s | llave_sobre_madera.mp3 | 0.46 | -4.0 dB | E1 |
 | 00:00:28:00 | 2.00 s | puerta_madera_chirrido.mp3 | 1.29 | -2.0 dB | E1 |
 | 00:00:30:00 | 3.00 s | steps.mp3 | 8.00 | +11.7 dB | E1 |
-| 00:00:37:06 | 7.54 s | grillos_noche.mp3 | 5.00 | -7.2 dB | E1 |
+| 00:00:37:06 | 7.54 s | grillos_noche.mp3 | 5.00 | -13.2 dB | E1 |
 | 00:00:38:20 | 2.08 s | motor_cupula_telescopio.mp3 | 3.00 | -7.0 dB | E2 |
 | 00:00:44:19 | 1.79 s | lapiz_dibujando.mp3 | 2.00 | -0.9 dB | E1 |
-| 00:00:46:14 | 1.21 s | chalk.mp3 | 1.58 | -6.1 dB | E1 |
 | 00:00:47:19 | 2.00 s | aplauso_sala_concierto_nobel.mp3 | 2.00 | +2.2 dB | E1 |
 | 00:00:49:19 | 1.50 s | medalla_metal.mp3 | 0.58 | -5.0 dB | E1 |
-| 00:00:55:00 | 1.79 s | timbre_colegio.mp3 | 0.00 | -3.5 dB | E1 |
-| 00:00:55:00 | 8.92 s | clase.mp3 | 10.00 | +5.7 dB | E2 |
+| 00:00:55:00 | 1.79 s | timbre_colegio.mp3 | 0.00 | -6.5 dB | E1 |
+| 00:00:55:00 | 8.92 s | clase.mp3 | 10.00 | -0.3 dB | E2 |
 | 00:00:56:19 | 1.04 s | papeles_documentos.mp3 | 2.00 | -7.0 dB | E1 |
 | 00:00:58:00 | 0.50 s | pasos_escenario_madera.mp3 | 0.00 | -4.5 dB | E1 |
 | 00:00:58:12 | 0.79 s | pasos_escenario_madera.mp3 | 0.71 | -5.5 dB | E1 |
@@ -30,8 +28,9 @@ Entradas ajustadas a los cortes de plano. El nivel es la ganancia aplicada a cad
 | 00:01:16:00 | 12.00 s | stadium.mp3 | 4.00 | -4.2 dB | E3 |
 | 00:01:23:00 | 1.00 s | rotulador_firma_autografo.mp3 | 1.42 | +8.0 dB | E1 |
 | 00:01:24:00 | 2.00 s | canon_confeti.mp3 | 2.12 | -1.8 dB | E1 |
-| 00:01:28:00 | 9.00 s | club.mp3 | 20.00 | -20.6 dB | E1 |
-| 00:01:32:07 | 0.71 s | scratch_vinilo_dj.mp3 | 0.00 | -10.1 dB | E2 |
+| 00:01:28:00 | 9.00 s | bombo_club_sintetizado.mp3 | 0.00 | +0.0 dB | E1 |
+| 00:01:28:00 | 9.00 s | club.mp3 | 20.00 | -20.6 dB | E2 |
+| 00:01:32:07 | 0.71 s | scratch_vinilo_dj.mp3 | 0.00 | -10.1 dB | E3 |
 | 00:01:37:00 | 6.00 s | murmur.mp3 | 10.00 | -21.6 dB | E1 |
 | 00:01:40:00 | 1.00 s | papeles_documentos.mp3 | 10.58 | -7.0 dB | E2 |
 | 00:01:43:00 | 2.00 s | shaker.mp3 | 0.42 | -3.4 dB | E1 |
@@ -42,7 +41,7 @@ Entradas ajustadas a los cortes de plano. El nivel es la ganancia aplicada a cad
 | 00:01:54:07 | 0.71 s | page.mp3 | 0.00 | -8.5 dB | E1 |
 | 00:01:55:00 | 0.67 s | libro_estanteria.mp3 | 0.00 | -7.8 dB | E1 |
 | 00:01:56:00 | 3.00 s | ambiente_nave_espacial.mp3 | 10.00 | -14.4 dB | E1 |
-| 00:01:59:06 | 0.21 s | stamp.mp3 | 0.00 | -2.6 dB | E1 |
+| 00:01:59:05 | 0.21 s | stamp.mp3 | 0.00 | -2.6 dB | E1 |
 | 00:01:59:17 | 1.29 s | pen.mp3 | 10.00 | +2.5 dB | E1 |
 | 00:02:01:00 | 2.71 s | murmur.mp3 | 30.00 | -18.6 dB | E1 |
 | 00:02:02:02 | 0.29 s | flashes.mp3 | 0.12 | -5.7 dB | E2 |
@@ -62,14 +61,14 @@ Entradas ajustadas a los cortes de plano. El nivel es la ganancia aplicada a cad
 | 00:02:26:20 | 1.96 s | encierro_canticos_protesta.mp3 | 3.00 | -10.0 dB | E1 |
 | 00:02:28:19 | 2.00 s | ambiente_parque_pajaros.mp3 | 20.00 | -1.6 dB | E1 |
 | 00:02:30:19 | 1.96 s | ambiente_cafe_tazas.mp3 | 30.00 | +0.8 dB | E1 |
-| 00:02:36:19 | 1.00 s | chalk.mp3 | 0.29 | -7.1 dB | E1 |
 | 00:02:37:19 | 0.79 s | servir_copa_hielo.mp3 | 1.21 | -9.0 dB | E1 |
 | 00:02:47:01 | 0.62 s | switch.mp3 | 0.21 | -6.0 dB | E1 |
 | 00:02:47:02 | 1.92 s | zumbido_bombilla.mp3 | 5.00 | +18.4 dB | E2 |
 | 00:02:49:00 | 8.00 s | teatro_vacio_room_tone.mp3 | 10.00 | -8.8 dB | E1 |
-| 00:02:49:05 | 3.79 s | pasos_escenario_madera.mp3 | 0.29 | -6.5 dB | E2 |
 | 00:02:55:00 | 2.00 s | murmur.mp3 | 40.00 | -19.6 dB | E2 |
-| 00:02:57:00 | 9.00 s | applause.mp3 | 0.00 | -12.2 dB | E1 |
+| 00:02:55:07 | 1.71 s | pasos_escenario_madera.mp3 | 0.71 | -8.5 dB | E3 |
+| 00:02:57:00 | 2.21 s | pasos_escenario_madera.mp3 | 2.04 | -3.5 dB | E1 |
+| 00:02:57:00 | 9.00 s | applause.mp3 | 0.00 | -12.2 dB | E2 |
 | 00:03:06:00 | 4.79 s | viento_suave_campo.mp3 | 10.00 | -3.1 dB | E1 |
 | 00:03:11:05 | 5.79 s | ambiente_estacion_anden.mp3 | 8.00 | -12.6 dB | E1 |
 | 00:03:13:00 | 3.00 s | steps.mp3 | 20.00 | +11.7 dB | E2 |
@@ -88,9 +87,9 @@ Entradas ajustadas a los cortes de plano. El nivel es la ganancia aplicada a cad
 | 00:03:47:00 | 4.00 s | publico_gran_concierto_ovacion.mp3 | 3.00 | -3.9 dB | E2 |
 | 00:03:52:00 | 8.00 s | pasos_adoquines.mp3 | 2.00 | +1.0 dB | E1 |
 | 00:03:52:00 | 15.00 s | street.mp3 | 70.00 | -1.3 dB | E2 |
-| 00:04:01:00 | 3.00 s | hilo_cuerda_tension.mp3 | 3.00 | +0.7 dB | E1 |
+| 00:03:55:20 | 0.92 s | arrugar_papel_mano.mp3 | 0.00 | -6.0 dB | E3 |
 | 00:04:07:00 | 11.42 s | street.mp3 | 60.00 | +2.7 dB | E1 |
 | 00:04:08:00 | 4.00 s | pasos_adoquines.mp3 | 6.00 | +1.0 dB | E2 |
 | 00:04:14:14 | 4.00 s | riser_whoosh_cartel_final.mp3 | 0.00 | -17.7 dB | E2 |
 
-Archivos de la carpeta que no están colocados (alternativas): afinar_guitarra_cuerda, clock
+Archivos de la carpeta que no están colocados (alternativas): afinar_guitarra_cuerda, chalk, clock, hilo_cuerda_tension

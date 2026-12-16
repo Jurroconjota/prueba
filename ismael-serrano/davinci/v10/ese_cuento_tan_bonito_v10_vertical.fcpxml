@@ -36,7 +36,7 @@
 <asset id="r40" name="p_match.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/p_match.mp4"/></asset>
 <asset id="r41" name="p_metralleta.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/p_metralleta.mp4"/></asset>
 <asset id="r42" name="p_palmas.mp4" start="0s" duration="43/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/p_palmas.mp4"/></asset>
-<asset id="r43" name="p_pared.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/p_pared.mp4"/></asset>
+<asset id="r43" name="p_pared.mp4" start="0s" duration="47/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/p_pared.mp4"/></asset>
 <asset id="r44" name="p_pareja_zoom.mp4" start="0s" duration="44/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/p_pareja_zoom.mp4"/></asset>
 <asset id="r45" name="p_partitura2.mp4" start="0s" duration="31/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/p_partitura2.mp4"/></asset>
 <asset id="r46" name="p_teatro_slow.mp4" start="0s" duration="55/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/p_teatro_slow.mp4"/></asset>
@@ -59,13 +59,13 @@
 <asset id="r63" name="tanda_09b.mp4" start="0s" duration="385/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/tanda_09b.mp4"/></asset>
 <asset id="r64" name="tanda_10a.mp4" start="0s" duration="409/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/tanda_10a.mp4"/></asset>
 <asset id="r65" name="tanda_10b.mp4" start="0s" duration="409/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/tanda_10b.mp4"/></asset>
-<asset id="r900" name="cartel_final_vertical.mp4" start="0s" duration="165/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/cartel_final_vertical.mp4"/></asset>
+<asset id="r900" name="cartel_final_vertical.mp4" start="0s" duration="148/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media_vertical/cartel_final_vertical.mp4"/></asset>
 <asset id="r901" name="mezcla_v2_musica_arriba.wav" start="0s" duration="6348/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/mezcla_v2_musica_arriba.wav"/></asset>
 <asset id="r902" name="efectos_sfx.wav" start="0s" duration="6348/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/efectos_sfx.wav"/></asset>
 </resources>
 <library>
 <event name="Ese cuento tan bonito">
-<project name="Ese cuento tan bonito - v9 vertical">
+<project name="Ese cuento tan bonito - v10 vertical">
 <sequence format="r1" duration="6360/24s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
 <spine>
 <asset-clip ref="r48" offset="0/24s" name="001 t01a r_libro.mp4" start="5/24s" duration="161/24s" format="r1" tcFormat="NDF"><asset-clip ref="r901" lane="-1" offset="5/24s" name="Mezcla v2 (voz + musica)" start="0s" duration="6348/24s" audioRole="dialogue"/><asset-clip ref="r902" lane="-2" offset="5/24s" name="Efectos" start="0s" duration="6348/24s" audioRole="effects"/></asset-clip>
@@ -181,7 +181,7 @@
 <asset-clip ref="r64" offset="5591/24s" name="111 t10a tanda_10a.mp4" start="47/24s" duration="45/24s" format="r1" tcFormat="NDF"></asset-clip>
 <asset-clip ref="r64" offset="5636/24s" name="112 t10a tanda_10a.mp4" start="92/24s" duration="23/24s" format="r1" tcFormat="NDF"></asset-clip>
 <asset-clip ref="r64" offset="5659/24s" name="113 t10a tanda_10a.mp4" start="115/24s" duration="27/24s" format="r1" tcFormat="NDF"></asset-clip>
-<asset-clip ref="r43" offset="5686/24s" name="114 t10a p_pared.mp4" start="48/24s" duration="47/24s" format="r1" tcFormat="NDF"></asset-clip>
+<asset-clip ref="r43" offset="5686/24s" name="114 t10a p_pared.mp4" start="0/24s" duration="47/24s" format="r1" tcFormat="NDF"></asset-clip>
 <asset-clip ref="r64" offset="5733/24s" name="115 t10a tanda_10a.mp4" start="189/24s" duration="3/24s" format="r1" tcFormat="NDF"></asset-clip>
 <asset-clip ref="r28" offset="5736/24s" name="116 t10a p_10a.mp4" start="0/24s" duration="48/24s" format="r1" tcFormat="NDF"></asset-clip>
 <asset-clip ref="r10" offset="5784/24s" name="117 t10a a_calle.mp4" start="0/24s" duration="72/24s" format="r1" tcFormat="NDF"></asset-clip>
@@ -189,7 +189,7 @@
 <asset-clip ref="r44" offset="5952/24s" name="119 t10b p_pareja_zoom.mp4" start="0/24s" duration="43/24s" format="r1" tcFormat="NDF"></asset-clip>
 <asset-clip ref="r65" offset="5995/24s" name="120 t10b tanda_10b.mp4" start="43/24s" duration="29/24s" format="r1" tcFormat="NDF"></asset-clip>
 <asset-clip ref="r29" offset="6024/24s" name="121 t10b p_10b.mp4" start="0/24s" duration="91/24s" format="r1" tcFormat="NDF"></asset-clip>
-<asset-clip ref="r65" offset="6115/24s" name="122 t10b tanda_10b.mp4" start="163/24s" duration="89/24s" format="r1" tcFormat="NDF"><asset-clip ref="r900" lane="1" offset="250/24s" name="Cartel final" start="0s" duration="158/24s"/></asset-clip>
+<asset-clip ref="r65" offset="6115/24s" name="122 t10b tanda_10b.mp4" start="163/24s" duration="89/24s" format="r1" tcFormat="NDF"><asset-clip ref="r900" lane="1" offset="250/24s" name="Cartel final" start="0s" duration="148/24s"/></asset-clip>
 <asset-clip ref="r29" offset="6204/24s" name="123 t10b p_10b.mp4" start="96/24s" duration="48/24s" format="r1" tcFormat="NDF"></asset-clip>
 <asset-clip ref="r29" offset="6252/24s" name="124 t10b p_10b.mp4" start="144/24s" duration="31/24s" format="r1" tcFormat="NDF"></asset-clip>
 <asset-clip ref="r65" offset="6283/24s" name="125 t10b tanda_10b.mp4" start="331/24s" duration="77/24s" format="r1" tcFormat="NDF"></asset-clip>

@@ -3,7 +3,7 @@ from xml.sax.saxutils import quoteattr
 S='/tmp/claude-0/s/228860451349/scratchpad'; sys.path.insert(0,S)
 from compose import PATCH
 from montaje import ORD,bars,AUD,GRADE
-OUT='/home/user/prueba/ismael-serrano/davinci/v9'
+OUT='/home/user/prueba/ismael-serrano/davinci/v10'
 FPS=24; fr=lambda s:int(round(s*FPS)); T=lambda f:f'{f}/{FPS}s'
 SH=json.load(open(f'{S}/shots.json'))
 cuts={}
@@ -70,7 +70,7 @@ def build(mode):
 </resources>
 <library>
 <event name="Ese cuento tan bonito">
-<project name="Ese cuento tan bonito - v9 {nmode}">
+<project name="Ese cuento tan bonito - v10 {nmode}">
 <sequence format="r1" duration="{T(TOT)}" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
 <spine>
 {chr(10).join(spine)}
@@ -81,14 +81,14 @@ def build(mode):
 </library>
 </fcpxml>
 '''
-    open(f'{OUT}/ese_cuento_tan_bonito_v9_{nmode}.fcpxml','w').write(x)
+    open(f'{OUT}/ese_cuento_tan_bonito_v10_{nmode}.fcpxml','w').write(x)
     E=[f'TITLE: ESE CUENTO TAN BONITO V9 {nmode.upper()}','FCM: NON-DROP FRAME','']
     L=['| # | Entrada | Dur. en montaje | Archivo | Entra en (s) | Duración total del clip (s) |','|---|---|---|---|---|---|']
     for i,(tl,du,si,n,k) in enumerate(rows):
         E+=[f'{i+1:03d}  AX       V     C        {tc(si)} {tc(si+du)} {tc(tl+86400)} {tc(tl+du+86400)}',f'* FROM CLIP NAME: {n}','']
         L.append(f'| {i+1} | {tc(tl)} | {du/24:.2f} s | {n} | {si/24:.2f} | {k/24:.2f} |')
-    open(f'{OUT}/ese_cuento_tan_bonito_v9_{nmode}.edl','w').write('\n'.join(E))
-    if mode=='h': open(f'{OUT}/minutaje_v9.md','w').write('# Minutaje v9 (24 fps)\n\n'+'\n'.join(L)+'\n')
+    open(f'{OUT}/ese_cuento_tan_bonito_v10_{nmode}.edl','w').write('\n'.join(E))
+    if mode=='h': open(f'{OUT}/minutaje_v10.md','w').write('# Minutaje v10 (24 fps)\n\n'+'\n'.join(L)+'\n')
     print(mode,len(clips),'clips',len(files),'archivos',TOT/24)
 def lut():
     N=33; g=np.linspace(0,1,N)
@@ -100,8 +100,8 @@ def lut():
     subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',f'{S}/lut_in.png','-vf',f'scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv444p16,{gr},scale=in_range=tv:out_range=pc:in_color_matrix=bt709,format=rgb48','-pix_fmt','rgb48be',f'{S}/lut_out.png'],check=True)
     o=cv2.imread(f'{S}/lut_out.png',-1).astype(np.float64)/65535
     o=o.reshape(N*N,8,N,8,3).mean((1,3)).reshape(-1,3)[:,::-1]
-    with open(f'{OUT}/etalonaje_cine_espanol_v9.cube','w') as f:
-        f.write(f'TITLE "Ese cuento tan bonito v9"\nLUT_3D_SIZE {N}\n')
+    with open(f'{OUT}/etalonaje_cine_espanol_v10.cube','w') as f:
+        f.write(f'TITLE "Ese cuento tan bonito v10"\nLUT_3D_SIZE {N}\n')
         for r in o: f.write('%.6f %.6f %.6f\n'%tuple(r))
     print('lut gris medio ->',o[(N**3)//2], 'blanco ->',o[-1],'negro ->',o[0])
 def sfx():
@@ -137,7 +137,7 @@ def sfx():
 </resources>
 <library>
 <event name="Ese cuento tan bonito">
-<project name="Ese cuento tan bonito - v9 efectos sueltos">
+<project name="Ese cuento tan bonito - v10 efectos sueltos">
 <sequence format="r1" duration="{T(TOT)}" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
 <spine>
 <gap name="Gap" offset="0s" start="0s" duration="{T(TOT)}">
@@ -150,10 +150,10 @@ def sfx():
 </library>
 </fcpxml>
 '''
-    open(f'{OUT}/ese_cuento_tan_bonito_v9_efectos_sueltos.fcpxml','w').write(x)
+    open(f'{OUT}/ese_cuento_tan_bonito_v10_efectos_sueltos.fcpxml','w').write(x)
     used={c[2] for c in cues}
     L+=['','Archivos de la carpeta que no están colocados (alternativas): '+', '.join(sorted(set(names)-used))]
-    open(f'{OUT}/efectos_colocacion_v9.md','w').write('# Efectos de sonido: colocación propuesta (v8, 24 fps)\n\nEntradas ajustadas a los cortes de plano. El nivel es la ganancia aplicada a cada archivo en la premezcla `audio/efectos_sfx.wav`.\n\n'+'\n'.join(L)+'\n')
+    open(f'{OUT}/efectos_colocacion_v10.md','w').write('# Efectos de sonido: colocación propuesta (v10, 24 fps)\n\nEntradas ajustadas a los cortes de plano. El nivel es la ganancia aplicada a cada archivo en la premezcla `audio/efectos_sfx.wav`.\n\n'+'\n'.join(L)+'\n')
     print('sfx',len(cues),'entradas',len(names),'archivos',len(lanes),'pistas')
 if __name__=='__main__':
     for m in sys.argv[1:]:

@@ -110,3 +110,11 @@ Vertical: reencuadre automático por plano (`autooff.py` → `offsets_vertical.j
 - Efectos: 88 entradas colocadas al fotograma (`montaje/scripts/sfx9.py`).
 - Vertical: reencuadre manual de cinco planos (`montaje/scripts/refix.py`).
 - Paquete DaVinci: `davinci/v9/`. La v8 quedó importada en el Mac mini del usuario (carpeta `Downloads/ese_cuento_v8_davinci/`).
+
+## v10
+
+- Cartel final horizontal con fecha: Seedance 2.5 omni_reference, job `ebdd4e7a-f633-4930-ad22-c392804ac64d` (96 créditos) → `cartel/cartel_horizontal_con_fecha_seedance.mp4`.
+- Cartel final vertical: el cartel con fecha a pantalla completa con entrada en mosaico (hecho en local) → `cartel/cartel_vertical_con_fecha_mosaico.mp4`.
+- Pared de carteles: se usa solo el tramo final del clip de Seedance (carteles ya pegados) a media velocidad, con el fondo de la pared algo oscurecido.
+- Sonido (`montaje/scripts/sfx10.py`): fuera tiza (×3) e hilo tenso; grillos y aula −6 dB; sello con el pico en 119,25 s; pasos de escenario en 175,3–179,2 s; papel arrugado (Epidemic, `arrugar_papel_mano`) en 235,83 s; bombo de club sintetizado en 88–97 s.
+- Vertical: recentrados con `refix2.py` y `refix3.py`.
