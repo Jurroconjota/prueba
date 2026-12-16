@@ -1,0 +1,18 @@
+# Notas de revisión sobre el montaje v6 / v6b
+- 0:50 es otra persona, no Ismael.
+- Letra de «La canción de nuestra vida»: buscarla en internet para el cuaderno.
+- Cena: difuminar las caras; y los que no parezcan él (p. ej. el chico del café).
+- Efectos de sonido sin ajustar: falta mucho, hacerlo mejor.
+- El título de Ciencias Físicas aparece dos veces.
+- Salto de color al principio cuando se levanta.
+- El Serrano de la música que se mira al espejo no es muy él.
+- Afinación de guitarra: la clavija gira en dirección incorrecta.
+- Se ha colado una cara en la cena (un frame rápido).
+- Café / habitación solitaria: aparece otra persona que no es Ismael joven.
+- Teatro: plano o aplausos un poco más lentos.
+- Teatro, plano de lejos donde canta de fondo: no se parece a él.
+- La señora que canta: cambiarla por la señora de las fotos aportadas, cantando «Papá cuéntame otra vez».
+- 3:14 tiene barba blanca, no parece él.
+- Cuaderno «La canción de nuestra vida» y la partitura siguiente, más nítidos.
+- Final raro: dar los materiales a Seedance para que recree el cartel (sin fechas).
+- Entregar esta versión y, aparte, una prueba desenfocando las caras de Ismael; antes probar en un par de planos para el visto bueno.

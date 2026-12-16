@@ -77,3 +77,16 @@ Cartel horizontal: `cartel/cartel_horizontal_v1.jpg`, recompuesto con `montaje/s
 ## Planos con referencias reales (v6)
 Seedance omni_reference 1080p: ebe8110e (encierro, Ismael joven), 2c3581b7 (parque, joven), 601db23f (escenario, adulto + vídeo concierto), bfaf805c (calle, adulto + vídeo caminando). Referencias de joven: fotos de archivo de Drive (media 5c7c6b4d, d57128e6, 030827eb).
 Etalonaje elegido: «natural cine español» con un punto de lavado; sin bandas, sin grano, sin desenfoque añadido.
+
+## v7 (revisión de la v6)
+
+Clips Seedance nuevos (1080p, referencias de foto y vídeo de Ismael; joven con fotos reales de archivo):
+- Nobel de espaldas/perfil `cbb2f232-3171-4b47-bd0e-3b9f22e00b3c`
+- Espejo estrella pop `91ae4220`, café joven `cc7dfffd`, habitación joven `1cb46c62`, estación `44cc150a`
+- Señora cantando (fotos de referencia en `referencias/senora/`) `28fd5997`
+- Teatro, canta de lejos `8a42c46f-bcb0-4aff-9153-4f3e3987ef06`
+- Cartel final horizontal compuesto por Seedance solo a partir del cartel vertical, sin animar el hilo `2819c147-220d-4ed1-a35e-e3754dc858e0` (`cartel/cartel_horizontal_seedance.mp4`)
+- Imágenes: cuaderno "La canción de nuestra vida" horizontal `25129bc5`, vertical `33f55909-0198-4858-aa1a-35800c20bf1f`
+
+Postproducción v7: diploma sin repetir (ralentizado), sin salto de brillo al levantarse, clavija invertida, caras de invitados de la cena y alumnos desenfocadas (`multiblur.py`), aplausos ralentizados, partitura y cuaderno más nítidos, pista de efectos nueva (`sfx7.py`, 21 efectos de Epidemic Sound; hay que volver a descargarlos para cada versión que se entregue fuera).
+Vertical: reencuadre automático por plano (`autooff.py` → `offsets_vertical.json`, corregido a mano) y cuaderno/partitura nativos en vertical.
