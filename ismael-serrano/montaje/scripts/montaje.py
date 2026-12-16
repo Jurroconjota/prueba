@@ -47,7 +47,11 @@ def build(mode,out,only=None):
         ins+=['-i',f'{S}/patch/{vf}.mp4']
         fc.append(f"[{n}:v]trim=0:{b-a},scale=1080:1920,setsar=1,format=yuv420p,setpts=PTS-STARTPTS+{a}/TB[vi{k}];[cc{k}][vi{k}]overlay=enable='between(t,{a},{b-0.001})':eof_action=pass[cc{k+1}]")
         n+=1
-    fc.append(f'[cc{len(VINS)}]{GRADE},{FIN}[g]')
+    sz='1080x1920' if mode=='v' else '1920x1080'
+    if only: fc.append(f'[cc{len(VINS)}]{GRADE},{FIN}[g]')
+    else:
+        fc.append(f'[cc{len(VINS)}]{GRADE},{FIN}[g0]')
+        fc.append(f"color=c=black:s={sz}:r=24:d=192,format=yuva420p,fade=t=in:st=190.5:d=0.5:alpha=1,fade=t=out:st=191.0:d=0.42:alpha=1[blk];[g0][blk]overlay=eof_action=pass[g]")
     last='[g]'
     if not only:
         T0=258.4
@@ -63,7 +67,7 @@ def build(mode,out,only=None):
             fc.append(f"color=c=0x0b1830:s={'1920x1080' if mode=='h' else '1080x1920'}:r=24:d=265,format=yuva420p,fade=t=in:st={T0+1.2}:d=1.8:alpha=1[nv];[g][nv]overlay=eof_action=pass[gb]")
             fc.append(f"[gb][p]overlay=(W-w)/2:(H-h)/2:eof_action=repeat,fade=t=out:st=264.1:d=0.45[o]"); last='[o]'
             n+=1
-        ins+=['-i',AUD,'-i',f'{S}/sfx.wav']; fc.append(f'[{n+1}:a][{n+2}:a]amix=inputs=2:normalize=0:duration=first[am]'); amap=['-map','[am]','-c:a','aac','-b:a','256k','-t','264.57']
+        ins+=['-i',f'{S}/mezcla_v2_musica_arriba.wav','-i',f'{S}/sfx.wav']; fc.append(f'[{n+1}:a][{n+2}:a]amix=inputs=2:normalize=0:duration=first[am]'); amap=['-map','[am]','-c:a','aac','-b:a','256k','-t','264.57']
     else: amap=['-an']
     cmd=['ffmpeg','-v','error','-y']+ins+['-filter_complex',';'.join(fc),'-map',last]+amap+['-c:v','libx264','-crf','21','-preset','medium','-pix_fmt','yuv420p','-movflags','+faststart',out]
     r=subprocess.run(cmd,capture_output=True,text=True); print(r.stderr[-1500:]) if r.returncode else None; assert r.returncode==0
