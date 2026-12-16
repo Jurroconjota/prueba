@@ -73,3 +73,7 @@ Seedance: e25ca2e5, e8aed0b3, 1cad6106, eccaab2c, f94b654f.
 Imágenes GPT: ebb40257 (letra «Papá cuéntame otra vez»), 4708c8d3 (cuaderno «La canción de nuestra vida», solo título legible).
 Material real de Drive (CONTENIDO ISMAEL SERRANO): partitura «Hay algo en mí» (3 DIC.png) usada tal cual en 3:27; fotos de archivo de FOTOS Y VIDEOS en `referencias/archivo_drive/` (r2 usada en 2:30).
 Cartel horizontal: `cartel/cartel_horizontal_v1.jpg`, recompuesto con `montaje/scripts/mosaico_h.py` a partir del cartel oficial (mosaico de fotos reales).
+
+## Planos con referencias reales (v6)
+Seedance omni_reference 1080p: ebe8110e (encierro, Ismael joven), 2c3581b7 (parque, joven), 601db23f (escenario, adulto + vídeo concierto), bfaf805c (calle, adulto + vídeo caminando). Referencias de joven: fotos de archivo de Drive (media 5c7c6b4d, d57128e6, 030827eb).
+Etalonaje elegido: «natural cine español» con un punto de lavado; sin bandas, sin grano, sin desenfoque añadido.
