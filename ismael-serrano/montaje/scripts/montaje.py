@@ -1,6 +1,6 @@
 import subprocess,os,sys,json
 S='/tmp/claude-0/s/228860451349/scratchpad'
-AUD='/mnt/user-data/uploads/6625dba7-4322-4087-b599-726372f9c739/ismael - mezcla nueva.wav'
+AUD='/mnt/user-data/uploads/9cf9e34b-e140-46eb-ad68-0ade578ab8db/ismael - mezcla v2 (mas musica).wav'
 POSTER='/home/user/prueba/ismael-serrano/cartel/cartel_gira.jpg'
 ORD=[('01a',16),('01b',17),('02',22),('03',21),('04',21),('05',15),('06',16),('07a',16),('07b',23),('08a',12),('08b',12),('09a',24),('09b',16),('10a',17),('10b',17)]
 # per-clip vertical crop x offsets: {tanda:[(t0,t1,dx_pixels_at_1920)]}
