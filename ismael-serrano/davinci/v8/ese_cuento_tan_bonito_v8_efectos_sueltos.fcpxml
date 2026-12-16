@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.9">
+<resources>
+<format id="r1" name="FFVideoFormat1920x1080p24" frameDuration="1/24s" width="1920" height="1080"/>
+<asset id="r10" name="afinar_guitarra_cuerda.mp3" start="0s" duration="352/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/afinar_guitarra_cuerda.mp3"/></asset>
+<asset id="r11" name="aguja_vinilo_crepitar.mp3" start="0s" duration="133/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/aguja_vinilo_crepitar.mp3"/></asset>
+<asset id="r12" name="alarma_banco_timbre.mp3" start="0s" duration="733/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/alarma_banco_timbre.mp3"/></asset>
+<asset id="r13" name="ambiente_bar_pub.mp3" start="0s" duration="4728/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/ambiente_bar_pub.mp3"/></asset>
+<asset id="r14" name="ambiente_cafe_tazas.mp3" start="0s" duration="4428/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/ambiente_cafe_tazas.mp3"/></asset>
+<asset id="r15" name="ambiente_estacion_anden.mp3" start="0s" duration="1271/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/ambiente_estacion_anden.mp3"/></asset>
+<asset id="r16" name="ambiente_nave_espacial.mp3" start="0s" duration="4320/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/ambiente_nave_espacial.mp3"/></asset>
+<asset id="r17" name="ambiente_parque_pajaros.mp3" start="0s" duration="3365/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/ambiente_parque_pajaros.mp3"/></asset>
+<asset id="r18" name="aplauso_sala_concierto_nobel.mp3" start="0s" duration="517/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/aplauso_sala_concierto_nobel.mp3"/></asset>
+<asset id="r19" name="applause.mp3" start="0s" duration="261/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/applause.mp3"/></asset>
+<asset id="r20" name="brindis_copas.mp3" start="0s" duration="288/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/brindis_copas.mp3"/></asset>
+<asset id="r21" name="canon_confeti.mp3" start="0s" duration="99/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/canon_confeti.mp3"/></asset>
+<asset id="r22" name="chalk.mp3" start="0s" duration="89/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/chalk.mp3"/></asset>
+<asset id="r23" name="clase.mp3" start="0s" duration="3540/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/clase.mp3"/></asset>
+<asset id="r24" name="clock.mp3" start="0s" duration="1219/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/clock.mp3"/></asset>
+<asset id="r25" name="club.mp3" start="0s" duration="3127/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/club.mp3"/></asset>
+<asset id="r26" name="cremallera_bolsa.mp3" start="0s" duration="42/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/cremallera_bolsa.mp3"/></asset>
+<asset id="r27" name="dinner.mp3" start="0s" duration="2032/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/dinner.mp3"/></asset>
+<asset id="r28" name="encierro_canticos_protesta.mp3" start="0s" duration="478/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/encierro_canticos_protesta.mp3"/></asset>
+<asset id="r29" name="flashes.mp3" start="0s" duration="199/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/flashes.mp3"/></asset>
+<asset id="r30" name="grillos_noche.mp3" start="0s" duration="1611/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/grillos_noche.mp3"/></asset>
+<asset id="r31" name="hilo_cuerda_tension.mp3" start="0s" duration="674/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/hilo_cuerda_tension.mp3"/></asset>
+<asset id="r32" name="interior_coche_noche.mp3" start="0s" duration="4693/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/interior_coche_noche.mp3"/></asset>
+<asset id="r33" name="jovenes_risas_vitores.mp3" start="0s" duration="1449/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/jovenes_risas_vitores.mp3"/></asset>
+<asset id="r34" name="lapiz_dibujando.mp3" start="0s" duration="1008/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/lapiz_dibujando.mp3"/></asset>
+<asset id="r35" name="libro_estanteria.mp3" start="0s" duration="16/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/libro_estanteria.mp3"/></asset>
+<asset id="r36" name="llave_sobre_madera.mp3" start="0s" duration="36/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/llave_sobre_madera.mp3"/></asset>
+<asset id="r37" name="mapa_papel_desplegar.mp3" start="0s" duration="105/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/mapa_papel_desplegar.mp3"/></asset>
+<asset id="r38" name="maquina_escribir.mp3" start="0s" duration="232/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/maquina_escribir.mp3"/></asset>
+<asset id="r39" name="medalla_metal.mp3" start="0s" duration="55/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/medalla_metal.mp3"/></asset>
+<asset id="r40" name="motor_cupula_telescopio.mp3" start="0s" duration="1583/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/motor_cupula_telescopio.mp3"/></asset>
+<asset id="r41" name="murmur.mp3" start="0s" duration="1605/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/murmur.mp3"/></asset>
+<asset id="r42" name="page.mp3" start="0s" duration="24/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/page.mp3"/></asset>
+<asset id="r43" name="papeles_documentos.mp3" start="0s" duration="1059/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/papeles_documentos.mp3"/></asset>
+<asset id="r44" name="pasos_adoquines.mp3" start="0s" duration="364/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/pasos_adoquines.mp3"/></asset>
+<asset id="r45" name="pasos_escenario_madera.mp3" start="0s" duration="180/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/pasos_escenario_madera.mp3"/></asset>
+<asset id="r46" name="pen.mp3" start="0s" duration="1090/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/pen.mp3"/></asset>
+<asset id="r47" name="pigeons.mp3" start="0s" duration="217/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/pigeons.mp3"/></asset>
+<asset id="r48" name="plane.mp3" start="0s" duration="1294/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/plane.mp3"/></asset>
+<asset id="r49" name="publico_gran_concierto_ovacion.mp3" start="0s" duration="1039/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/publico_gran_concierto_ovacion.mp3"/></asset>
+<asset id="r50" name="puerta_madera_chirrido.mp3" start="0s" duration="167/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/puerta_madera_chirrido.mp3"/></asset>
+<asset id="r51" name="rain.mp3" start="0s" duration="1543/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/rain.mp3"/></asset>
+<asset id="r52" name="reloj_bolsillo_dar_cuerda.mp3" start="0s" duration="664/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/reloj_bolsillo_dar_cuerda.mp3"/></asset>
+<asset id="r53" name="riser_whoosh_cartel_final.mp3" start="0s" duration="237/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/riser_whoosh_cartel_final.mp3"/></asset>
+<asset id="r54" name="rotulador_firma_autografo.mp3" start="0s" duration="811/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/rotulador_firma_autografo.mp3"/></asset>
+<asset id="r55" name="scratch_vinilo_dj.mp3" start="0s" duration="41/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/scratch_vinilo_dj.mp3"/></asset>
+<asset id="r56" name="servir_copa_hielo.mp3" start="0s" duration="67/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/servir_copa_hielo.mp3"/></asset>
+<asset id="r57" name="shaker.mp3" start="0s" duration="211/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/shaker.mp3"/></asset>
+<asset id="r58" name="stadium.mp3" start="0s" duration="1039/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/stadium.mp3"/></asset>
+<asset id="r59" name="stamp.mp3" start="0s" duration="5/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/stamp.mp3"/></asset>
+<asset id="r60" name="steps.mp3" start="0s" duration="713/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/steps.mp3"/></asset>
+<asset id="r61" name="street.mp3" start="0s" duration="3635/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/street.mp3"/></asset>
+<asset id="r62" name="switch.mp3" start="0s" duration="43/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/switch.mp3"/></asset>
+<asset id="r63" name="teatro_vacio_room_tone.mp3" start="0s" duration="2880/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/teatro_vacio_room_tone.mp3"/></asset>
+<asset id="r64" name="timbre_colegio.mp3" start="0s" duration="84/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/timbre_colegio.mp3"/></asset>
+<asset id="r65" name="train.mp3" start="0s" duration="2264/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/train.mp3"/></asset>
+<asset id="r66" name="viento_suave_campo.mp3" start="0s" duration="1617/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/viento_suave_campo.mp3"/></asset>
+<asset id="r67" name="whoosh.mp3" start="0s" duration="92/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/whoosh.mp3"/></asset>
+<asset id="r68" name="zumbido_bombilla.mp3" start="0s" duration="1169/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/sfx/zumbido_bombilla.mp3"/></asset>
+</resources>
+<library>
+<event name="Ese cuento tan bonito">
+<project name="Ese cuento tan bonito - v8 efectos sueltos">
+<sequence format="r1" duration="6360/24s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+<spine>
+<gap name="Gap" offset="0s" start="0s" duration="6360/24s">
+<asset-clip ref="r42" lane="-1" offset="161/24s" name="page" start="0/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-9.5dB"/></asset-clip>
+<asset-clip ref="r22" lane="-1" offset="208/24s" name="chalk" start="5/24s" duration="50/24s" audioRole="effects"><adjust-volume amount="-6.5dB"/></asset-clip>
+<asset-clip ref="r51" lane="-1" offset="384/24s" name="rain" start="240/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="+0.0dB"/></asset-clip>
+<asset-clip ref="r65" lane="-1" offset="432/24s" name="train" start="144/24s" duration="144/24s" audioRole="effects"><adjust-volume amount="-10.2dB"/></asset-clip>
+<asset-clip ref="r60" lane="-2" offset="456/24s" name="steps" start="48/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="+10.7dB"/></asset-clip>
+<asset-clip ref="r51" lane="-2" offset="552/24s" name="rain" start="480/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="-0.7dB"/></asset-clip>
+<asset-clip ref="r36" lane="-1" offset="648/24s" name="llave_sobre_madera" start="0/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-5.0dB"/></asset-clip>
+<asset-clip ref="r50" lane="-1" offset="672/24s" name="puerta_madera_chirrido" start="7/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="-2.2dB"/></asset-clip>
+<asset-clip ref="r60" lane="-2" offset="672/24s" name="steps" start="192/24s" duration="120/24s" audioRole="effects"><adjust-volume amount="+10.7dB"/></asset-clip>
+<asset-clip ref="r30" lane="-1" offset="893/24s" name="grillos_noche" start="120/24s" duration="182/24s" audioRole="effects"><adjust-volume amount="-5.7dB"/></asset-clip>
+<asset-clip ref="r40" lane="-2" offset="932/24s" name="motor_cupula_telescopio" start="72/24s" duration="49/24s" audioRole="effects"><adjust-volume amount="-8.0dB"/></asset-clip>
+<asset-clip ref="r34" lane="-1" offset="1075/24s" name="lapiz_dibujando" start="48/24s" duration="44/24s" audioRole="effects"><adjust-volume amount="-1.9dB"/></asset-clip>
+<asset-clip ref="r22" lane="-1" offset="1119/24s" name="chalk" start="38/24s" duration="28/24s" audioRole="effects"><adjust-volume amount="-6.5dB"/></asset-clip>
+<asset-clip ref="r18" lane="-1" offset="1147/24s" name="aplauso_sala_concierto_nobel" start="48/24s" duration="47/24s" audioRole="effects"><adjust-volume amount="+3.7dB"/></asset-clip>
+<asset-clip ref="r39" lane="-1" offset="1194/24s" name="medalla_metal" start="0/24s" duration="50/24s" audioRole="effects"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r64" lane="-1" offset="1320/24s" name="timbre_colegio" start="0/24s" duration="43/24s" audioRole="effects"><adjust-volume amount="-1.0dB"/></asset-clip>
+<asset-clip ref="r23" lane="-2" offset="1320/24s" name="clase" start="240/24s" duration="213/24s" audioRole="effects"><adjust-volume amount="+8.2dB"/></asset-clip>
+<asset-clip ref="r60" lane="-1" offset="1388/24s" name="steps" start="288/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="+10.7dB"/></asset-clip>
+<asset-clip ref="r33" lane="-1" offset="1533/24s" name="jovenes_risas_vitores" start="144/24s" duration="191/24s" audioRole="effects"><adjust-volume amount="-2.7dB"/></asset-clip>
+<asset-clip ref="r67" lane="-1" offset="1824/24s" name="whoosh" start="0/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-19.2dB"/></asset-clip>
+<asset-clip ref="r58" lane="-2" offset="1824/24s" name="stadium" start="96/24s" duration="288/24s" audioRole="effects"><adjust-volume amount="-4.8dB"/></asset-clip>
+<asset-clip ref="r21" lane="-1" offset="1872/24s" name="canon_confeti" start="0/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="-1.5dB"/></asset-clip>
+<asset-clip ref="r54" lane="-1" offset="1992/24s" name="rotulador_firma_autografo" start="48/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="+7.0dB"/></asset-clip>
+<asset-clip ref="r25" lane="-1" offset="2112/24s" name="club" start="480/24s" duration="216/24s" audioRole="effects"><adjust-volume amount="-19.1dB"/></asset-clip>
+<asset-clip ref="r55" lane="-2" offset="2208/24s" name="scratch_vinilo_dj" start="0/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-8.6dB"/></asset-clip>
+<asset-clip ref="r41" lane="-1" offset="2328/24s" name="murmur" start="240/24s" duration="144/24s" audioRole="effects"><adjust-volume amount="-20.1dB"/></asset-clip>
+<asset-clip ref="r57" lane="-1" offset="2472/24s" name="shaker" start="10/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-4.4dB"/></asset-clip>
+<asset-clip ref="r13" lane="-2" offset="2472/24s" name="ambiente_bar_pub" start="480/24s" duration="168/24s" audioRole="effects"><adjust-volume amount="-6.2dB"/></asset-clip>
+<asset-clip ref="r56" lane="-1" offset="2520/24s" name="servir_copa_hielo" start="0/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-10.0dB"/></asset-clip>
+<asset-clip ref="r38" lane="-1" offset="2640/24s" name="maquina_escribir" start="12/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-0.4dB"/></asset-clip>
+<asset-clip ref="r52" lane="-1" offset="2688/24s" name="reloj_bolsillo_dar_cuerda" start="48/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-7.7dB"/></asset-clip>
+<asset-clip ref="r35" lane="-1" offset="2736/24s" name="libro_estanteria" start="0/24s" duration="16/24s" audioRole="effects"><adjust-volume amount="-8.8dB"/></asset-clip>
+<asset-clip ref="r42" lane="-1" offset="2760/24s" name="page" start="0/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-9.5dB"/></asset-clip>
+<asset-clip ref="r16" lane="-1" offset="2784/24s" name="ambiente_nave_espacial" start="240/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="-12.9dB"/></asset-clip>
+<asset-clip ref="r43" lane="-1" offset="2856/24s" name="papeles_documentos" start="72/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-8.0dB"/></asset-clip>
+<asset-clip ref="r59" lane="-1" offset="2880/24s" name="stamp" start="0/24s" duration="5/24s" audioRole="effects"><adjust-volume amount="-3.6dB"/></asset-clip>
+<asset-clip ref="r59" lane="-1" offset="2904/24s" name="stamp" start="0/24s" duration="5/24s" audioRole="effects"><adjust-volume amount="-3.6dB"/></asset-clip>
+<asset-clip ref="r29" lane="-2" offset="2904/24s" name="flashes" start="24/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="-6.7dB"/></asset-clip>
+<asset-clip ref="r12" lane="-1" offset="2976/24s" name="alarma_banco_timbre" start="24/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="-4.9dB"/></asset-clip>
+<asset-clip ref="r26" lane="-2" offset="3025/24s" name="cremallera_bolsa" start="0/24s" duration="23/24s" audioRole="effects"><adjust-volume amount="-8.8dB"/></asset-clip>
+<asset-clip ref="r67" lane="-1" offset="3072/24s" name="whoosh" start="5/24s" duration="25/24s" audioRole="effects"><adjust-volume amount="-21.2dB"/></asset-clip>
+<asset-clip ref="r67" lane="-1" offset="3097/24s" name="whoosh" start="7/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-23.2dB"/></asset-clip>
+<asset-clip ref="r67" lane="-1" offset="3121/24s" name="whoosh" start="7/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-23.2dB"/></asset-clip>
+<asset-clip ref="r67" lane="-1" offset="3145/24s" name="whoosh" start="7/24s" duration="23/24s" audioRole="effects"><adjust-volume amount="-23.2dB"/></asset-clip>
+<asset-clip ref="r27" lane="-1" offset="3168/24s" name="dinner" start="960/24s" duration="288/24s" audioRole="effects"><adjust-volume amount="-9.6dB"/></asset-clip>
+<asset-clip ref="r10" lane="-2" offset="3237/24s" name="afinar_guitarra_cuerda" start="24/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-7.9dB"/></asset-clip>
+<asset-clip ref="r20" lane="-2" offset="3354/24s" name="brindis_copas" start="12/24s" duration="52/24s" audioRole="effects"><adjust-volume amount="-2.3dB"/></asset-clip>
+<asset-clip ref="r28" lane="-1" offset="3524/24s" name="encierro_canticos_protesta" start="72/24s" duration="47/24s" audioRole="effects"><adjust-volume amount="-8.5dB"/></asset-clip>
+<asset-clip ref="r17" lane="-1" offset="3571/24s" name="ambiente_parque_pajaros" start="480/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-2.4dB"/></asset-clip>
+<asset-clip ref="r14" lane="-1" offset="3619/24s" name="ambiente_cafe_tazas" start="720/24s" duration="47/24s" audioRole="effects"><adjust-volume amount="-0.2dB"/></asset-clip>
+<asset-clip ref="r22" lane="-1" offset="3764/24s" name="chalk" start="7/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-6.6dB"/></asset-clip>
+<asset-clip ref="r62" lane="-1" offset="4008/24s" name="switch" start="0/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-7.0dB"/></asset-clip>
+<asset-clip ref="r68" lane="-2" offset="4008/24s" name="zumbido_bombilla" start="120/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="+19.9dB"/></asset-clip>
+<asset-clip ref="r45" lane="-1" offset="4056/24s" name="pasos_escenario_madera" start="7/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="-5.0dB"/></asset-clip>
+<asset-clip ref="r63" lane="-2" offset="4056/24s" name="teatro_vacio_room_tone" start="240/24s" duration="192/24s" audioRole="effects"><adjust-volume amount="-7.3dB"/></asset-clip>
+<asset-clip ref="r41" lane="-1" offset="4200/24s" name="murmur" start="960/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-18.1dB"/></asset-clip>
+<asset-clip ref="r19" lane="-1" offset="4248/24s" name="applause" start="0/24s" duration="216/24s" audioRole="effects"><adjust-volume amount="-10.7dB"/></asset-clip>
+<asset-clip ref="r66" lane="-1" offset="4464/24s" name="viento_suave_campo" start="240/24s" duration="120/24s" audioRole="effects"><adjust-volume amount="-4.1dB"/></asset-clip>
+<asset-clip ref="r15" lane="-1" offset="4584/24s" name="ambiente_estacion_anden" start="192/24s" duration="144/24s" audioRole="effects"><adjust-volume amount="-11.1dB"/></asset-clip>
+<asset-clip ref="r60" lane="-2" offset="4632/24s" name="steps" start="480/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="+10.7dB"/></asset-clip>
+<asset-clip ref="r47" lane="-1" offset="4752/24s" name="pigeons" start="12/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-9.0dB"/></asset-clip>
+<asset-clip ref="r37" lane="-2" offset="4776/24s" name="mapa_papel_desplegar" start="0/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="-8.9dB"/></asset-clip>
+<asset-clip ref="r48" lane="-1" offset="4872/24s" name="plane" start="480/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-3.5dB"/></asset-clip>
+<asset-clip ref="r46" lane="-1" offset="4992/24s" name="pen" start="240/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="+1.5dB"/></asset-clip>
+<asset-clip ref="r32" lane="-1" offset="5064/24s" name="interior_coche_noche" start="720/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-11.7dB"/></asset-clip>
+<asset-clip ref="r61" lane="-1" offset="5112/24s" name="street" start="720/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="+2.2dB"/></asset-clip>
+<asset-clip ref="r11" lane="-1" offset="5160/24s" name="aguja_vinilo_crepitar" start="0/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-10.0dB"/></asset-clip>
+<asset-clip ref="r41" lane="-1" offset="5208/24s" name="murmur" start="1200/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="-19.1dB"/></asset-clip>
+<asset-clip ref="r19" lane="-1" offset="5280/24s" name="applause" start="0/24s" duration="168/24s" audioRole="effects"><adjust-volume amount="-9.4dB"/></asset-clip>
+<asset-clip ref="r49" lane="-1" offset="5448/24s" name="publico_gran_concierto_ovacion" start="72/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="-4.9dB"/></asset-clip>
+<asset-clip ref="r44" lane="-1" offset="5568/24s" name="pasos_adoquines" start="48/24s" duration="192/24s" audioRole="effects"><adjust-volume amount="+0.0dB"/></asset-clip>
+<asset-clip ref="r61" lane="-2" offset="5568/24s" name="street" start="1680/24s" duration="360/24s" audioRole="effects"><adjust-volume amount="+0.2dB"/></asset-clip>
+<asset-clip ref="r31" lane="-1" offset="5784/24s" name="hilo_cuerda_tension" start="72/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="-0.3dB"/></asset-clip>
+<asset-clip ref="r61" lane="-1" offset="5928/24s" name="street" start="1440/24s" duration="276/24s" audioRole="effects"><adjust-volume amount="+5.2dB"/></asset-clip>
+<asset-clip ref="r44" lane="-2" offset="5952/24s" name="pasos_adoquines" start="144/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="+0.0dB"/></asset-clip>
+<asset-clip ref="r53" lane="-2" offset="6115/24s" name="riser_whoosh_cartel_final" start="0/24s" duration="89/24s" audioRole="effects"><adjust-volume amount="-15.2dB"/></asset-clip>
+</gap>
+</spine>
+</sequence>
+</project>
+</event>
+</library>
+</fcpxml>

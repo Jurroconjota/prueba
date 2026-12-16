@@ -6,6 +6,7 @@ ORD=[('01a',16),('01b',17),('02',22),('03',21),('04',21),('05',15),('06',16),('0
 # per-clip vertical crop x offsets: {tanda:[(t0,t1,dx_pixels_at_1920)]}
 OFF=json.load(open(f'{S}/offsets.json')) if os.path.exists(f'{S}/offsets.json') else {}
 GRADE="curves=all='0/0 0.35/0.3 0.6/0.5 0.8/0.66 1/0.8':enable='lt(t,6.7)',eq=saturation=0.81,colorbalance=rs=-0.012:gs=0.0:bs=0.018:rm=0.012:gm=0.004:bm=-0.012:rh=0.018:gh=0.006:bh=-0.028,curves=all='0/0.055 0.14/0.15 0.5/0.508 0.8/0.783 1/0.935'"
+MODE='h'
 FIN="vignette=PI/9"
 def bars(p):
     import re,collections
@@ -16,11 +17,12 @@ def bars(p):
     h=max(x[1] for x in hs); ys=[x[3] for x in hs if x[1]==h]; y=min(ys)
     return (h,y) if h<1070 else None
 def src(t):
-    for d in ('comp',):
+    for d in (('compv',) if MODE=='v' else ('comp',)):
         p=f'{S}/{d}/t{t}.mp4'
         if os.path.exists(p): return p
     return None
 def build(mode,out,only=None):
+    global MODE; MODE=mode
     ins=[];fc=[];n=0;tot=0
     for t,d in ORD:
         p=src(t)
@@ -32,13 +34,14 @@ def build(mode,out,only=None):
             b=None
             if b: print(t,'bars',b)
             f=f'[{n}:v]trim=0:{d},setpts=PTS-STARTPTS,fps=24,'+(f'crop=iw:{b[0]}:0:{b[1]},crop=ih*16/9:ih,' if b else '')+'scale=1920:1080,scale=1920:1126:flags=lanczos,crop=1920:1080,setsar=1'
-            if mode=='v':
+            if mode=='v': f=f'[{n}:v]trim=0:{d},setpts=PTS-STARTPTS,fps=24,scale=1080:1920,setsar=1'
+            if False:
                 ex='0'
                 for a,b,dx in OFF.get(t,[]): ex=f"if(between(t,{a},{b}),{dx},{ex})"
                 f+=f",crop=608:1080:'656+{ex}':0,scale=1080:1920:flags=lanczos"
             fc.append(f+f',format=yuv420p[c{n}]')
         n+=1; tot+=d
-    VINS=[('v_cuaderno',205.0,207.0),('v_partitura',207.0,208.0)] if (mode=='v' and not only) else []
+    VINS=[]
     fc.append(''.join(f'[c{i}]' for i in range(n))+f'concat=n={n}:v=1:a=0[cc0]')
     for k,(vf,a,b) in enumerate(VINS):
         ins+=['-i',f'{S}/patch/{vf}.mp4']
@@ -48,9 +51,9 @@ def build(mode,out,only=None):
     last='[g]'
     if not only:
         T0=258.4
-        if mode=='h':
-            ins+=['-i',f'{S}/patch/c_cartel.mp4']
-            fc.append(f"[{n}:v]scale=1920:1080:flags=lanczos,tpad=stop_mode=clone:stop_duration=3,format=yuva420p,fade=t=in:st=0:d=1.0:alpha=1,setpts=PTS-STARTPTS+{T0}/TB[p]")
+        if True:
+            ins+=['-i',f'{S}/patch/c_cartel'+('_v' if mode=='v' else '')+'.mp4']
+            fc.append(f"[{n}:v]scale={'1080:1920' if mode=='v' else '1920:1080'}:flags=lanczos,tpad=stop_mode=clone:stop_duration=3,format=yuva420p,fade=t=in:st=0:d=1.0:alpha=1,setpts=PTS-STARTPTS+{T0}/TB[p]")
             fc.append(f"[g][p]overlay=eof_action=repeat,fade=t=out:st=264.1:d=0.45[o]"); last='[o]'
         else:
             sx='_h' if mode=='h' else ''; ins+=['-i',f'{S}/mos_c{sx}.mp4','-i',f'{S}/mos_a{sx}.mp4']

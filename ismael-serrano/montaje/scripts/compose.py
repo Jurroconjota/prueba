@@ -19,19 +19,19 @@ PATCH={'01a':[(0.00000,6.70833,'r_libro',0.2),(8.66667,10.75000,'r_tiza',0.6)],
 def seg(p,a,b):
     bb=bars(p)
     return f"trim={a}:{b},setpts=PTS-STARTPTS,fps=24,"+(f"crop=iw:{bb[0]}:0:{bb[1]},crop=ih*16/9:ih," if bb else '')+"scale=1920:1080:flags=lanczos,setsar=1,format=yuv420p"
-def compose(t,d):
-    base=f'{S}/vid/t{t}.mp4'; segs=[]; cur=0
+def compose(t,d,V=False):
+    base=(f'{S}/vsrc/t{t}.mp4' if V else f'{S}/vid/t{t}.mp4'); segs=[]; cur=0
     for a,b,f,o in sorted(PATCH.get(t,[])):
-        pf=base if f=='BASE' else f'{S}/patch/{f}.mp4'
+        pf=base if f=='BASE' else (f'{S}/vsrc/{f}.mp4' if V else f'{S}/patch/{f}.mp4')
         if not os.path.exists(pf): print('  falta',f); continue
         if a>cur: segs.append((base,cur,a))
         segs.append((pf,o,o+(b-a))); cur=b
     if cur<d: segs.append((base,cur,d))
     ins=[];fc=[]
-    for i,(p,a,b) in enumerate(segs): ins+=['-i',p]; fc.append(f'[{i}:v]{seg(p,a,b)}[s{i}]')
+    for i,(p,a,b) in enumerate(segs): ins+=['-i',p]; fc.append(f'[{i}:v]'+(f'trim={a}:{b},setpts=PTS-STARTPTS,fps=24,scale=1080:1920,setsar=1,format=yuv420p' if V else seg(p,a,b))+f'[s{i}]')
     fc.append(''.join(f'[s{i}]' for i in range(len(segs)))+f'concat=n={len(segs)}:v=1:a=0[o]')
-    r=subprocess.run(['ffmpeg','-v','error','-y']+ins+['-filter_complex',';'.join(fc),'-map','[o]','-c:v','libx264','-crf','12','-preset','fast','-pix_fmt','yuv420p',f'{S}/comp/t{t}.mp4'],capture_output=True,text=True)
+    r=subprocess.run(['ffmpeg','-v','error','-y']+ins+['-filter_complex',';'.join(fc),'-map','[o]','-c:v','libx264','-crf','12','-preset','fast','-pix_fmt','yuv420p',f'{S}/'+('compv' if V else 'comp')+f'/t{t}.mp4'],capture_output=True,text=True)
     print(t,len(segs),'seg',r.stderr[-300:])
 if __name__=='__main__':
     for t,d in ORD:
-        if len(sys.argv)<2 or t in sys.argv[1].split(','): compose(t,d)
+        if len(sys.argv)<2 or sys.argv[1]=='all' or t in sys.argv[1].split(','): compose(t,d,'v' in sys.argv[2:])
