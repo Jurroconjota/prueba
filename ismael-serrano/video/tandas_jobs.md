@@ -90,3 +90,13 @@ Clips Seedance nuevos (1080p, referencias de foto y vídeo de Ismael; joven con 
 
 Postproducción v7: diploma sin repetir (ralentizado), sin salto de brillo al levantarse, clavija invertida, caras de invitados de la cena y alumnos desenfocadas (`multiblur.py`), aplausos ralentizados, partitura y cuaderno más nítidos, pista de efectos nueva (`sfx7.py`, 21 efectos de Epidemic Sound; hay que volver a descargarlos para cada versión que se entregue fuera).
 Vertical: reencuadre automático por plano (`autooff.py` → `offsets_vertical.json`, corregido a mano) y cuaderno/partitura nativos en vertical.
+
+## v8 (16-12-2026)
+
+- Sin desenfoques en ningún plano.
+- Cartel final horizontal compuesto por Seedance: job `2819c147`. Cartel final vertical a pantalla completa: recomposición propia (`cartel/cartel_vertical_pantalla_completa.mp4`).
+- Manuscritos nuevos (imagen): jobs `d1b009e7`, `62e5b4ec`, `7168f157`, `14cc9859` → `atrezzo/manuscrito_*`.
+- Cartel de la gira dentro de la ficción: marquesina del teatro (tanda 09a, 22–24 s) y cartón en el suelo (tanda 10a, 3,8–4,8 s) por composición; pared de carteles regenerada con Seedance, job `c990914d` (`video/pared_carteles_seedance.mp4`). El papel en la mano (10a, 4,8–5,9 s) no se ha tocado.
+- Vertical: cada clip reencuadrado entero siguiendo a la persona (`montaje/scripts/reframe.py`).
+- Efectos: 76 entradas ajustadas a cortes, unos 4 dB más bajos (`montaje/scripts/sfx8.py`, `sfx_cues.json`); 38 archivos nuevos de Epidemic Sound en `davinci/v8/audio/sfx/`.
+- Paquete DaVinci: `davinci/v8/` (ver `LEEME.md`).
