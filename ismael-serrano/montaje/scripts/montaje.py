@@ -67,7 +67,7 @@ def build(mode,out,only=None):
             fc.append(f"color=c=0x0b1830:s={'1920x1080' if mode=='h' else '1080x1920'}:r=24:d=265,format=yuva420p,fade=t=in:st={T0+1.2}:d=1.8:alpha=1[nv];[g][nv]overlay=eof_action=pass[gb]")
             fc.append(f"[gb][p]overlay=(W-w)/2:(H-h)/2:eof_action=repeat,fade=t=out:st=264.1:d=0.45[o]"); last='[o]'
             n+=1
-        ins+=['-i',f'{S}/mezcla_v2_musica_arriba.wav','-i',f'{S}/sfx.wav']; fc.append(f'[{n+1}:a][{n+2}:a]amix=inputs=2:normalize=0:duration=first[am]'); amap=['-map','[am]','-c:a','aac','-b:a','256k','-t','264.57']
+        ins+=['-i',f'{S}/mezcla_v3_musica_mas.wav','-i',f'{S}/sfx.wav']; fc.append(f'[{n+1}:a][{n+2}:a]amix=inputs=2:normalize=0:duration=first[am]'); amap=['-map','[am]','-c:a','aac','-b:a','256k','-t','264.57']
     else: amap=['-an']
     cmd=['ffmpeg','-v','error','-y']+ins+['-filter_complex',';'.join(fc),'-map',last]+amap+['-c:v','libx264','-crf','21','-preset','medium','-pix_fmt','yuv420p','-movflags','+faststart',out]
     r=subprocess.run(cmd,capture_output=True,text=True); print(r.stderr[-1500:]) if r.returncode else None; assert r.returncode==0

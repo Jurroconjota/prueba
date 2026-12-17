@@ -67,7 +67,7 @@
 </resources>
 <library>
 <event name="Ese cuento tan bonito">
-<project name="Ese cuento tan bonito - v10 efectos sueltos">
+<project name="Ese cuento tan bonito - v11 efectos sueltos">
 <sequence format="r1" duration="6360/24s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
 <spine>
 <gap name="Gap" offset="0s" start="0s" duration="6360/24s">
@@ -75,11 +75,9 @@
 <asset-clip ref="r53" lane="-1" offset="374/24s" name="rain" start="240/24s" duration="58/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
 <asset-clip ref="r67" lane="-1" offset="432/24s" name="train" start="144/24s" duration="144/24s" audioRole="effects"><adjust-volume amount="-12.7dB"/></asset-clip>
 <asset-clip ref="r62" lane="-2" offset="456/24s" name="steps" start="48/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="+11.7dB"/></asset-clip>
-<asset-clip ref="r53" lane="-2" offset="552/24s" name="rain" start="480/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="-2.2dB"/></asset-clip>
-<asset-clip ref="r38" lane="-1" offset="648/24s" name="llave_sobre_madera" start="11/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-4.0dB"/></asset-clip>
-<asset-clip ref="r52" lane="-1" offset="672/24s" name="puerta_madera_chirrido" start="31/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-2.0dB"/></asset-clip>
-<asset-clip ref="r62" lane="-1" offset="720/24s" name="steps" start="192/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="+11.7dB"/></asset-clip>
-<asset-clip ref="r32" lane="-1" offset="894/24s" name="grillos_noche" start="120/24s" duration="181/24s" audioRole="effects"><adjust-volume amount="-13.2dB"/></asset-clip>
+<asset-clip ref="r52" lane="-1" offset="729/24s" name="puerta_madera_chirrido" start="36/24s" duration="27/24s" audioRole="effects"><adjust-volume amount="-2.0dB"/></asset-clip>
+<asset-clip ref="r62" lane="-2" offset="751/24s" name="steps" start="206/24s" duration="41/24s" audioRole="effects"><adjust-volume amount="+11.7dB"/></asset-clip>
+<asset-clip ref="r32" lane="-1" offset="894/24s" name="grillos_noche" start="120/24s" duration="181/24s" audioRole="effects"><adjust-volume amount="-20.2dB"/></asset-clip>
 <asset-clip ref="r42" lane="-2" offset="932/24s" name="motor_cupula_telescopio" start="72/24s" duration="50/24s" audioRole="effects"><adjust-volume amount="-7.0dB"/></asset-clip>
 <asset-clip ref="r36" lane="-1" offset="1075/24s" name="lapiz_dibujando" start="48/24s" duration="43/24s" audioRole="effects"><adjust-volume amount="-0.9dB"/></asset-clip>
 <asset-clip ref="r18" lane="-1" offset="1147/24s" name="aplauso_sala_concierto_nobel" start="48/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="+2.2dB"/></asset-clip>
@@ -89,7 +87,7 @@
 <asset-clip ref="r45" lane="-1" offset="1363/24s" name="papeles_documentos" start="48/24s" duration="25/24s" audioRole="effects"><adjust-volume amount="-7.0dB"/></asset-clip>
 <asset-clip ref="r47" lane="-1" offset="1392/24s" name="pasos_escenario_madera" start="0/24s" duration="12/24s" audioRole="effects"><adjust-volume amount="-4.5dB"/></asset-clip>
 <asset-clip ref="r47" lane="-1" offset="1404/24s" name="pasos_escenario_madera" start="17/24s" duration="19/24s" audioRole="effects"><adjust-volume amount="-5.5dB"/></asset-clip>
-<asset-clip ref="r35" lane="-1" offset="1534/24s" name="jovenes_risas_vitores" start="144/24s" duration="190/24s" audioRole="effects"><adjust-volume amount="-2.7dB"/></asset-clip>
+<asset-clip ref="r35" lane="-1" offset="1534/24s" name="jovenes_risas_vitores" start="144/24s" duration="190/24s" audioRole="effects"><adjust-volume amount="-9.7dB"/></asset-clip>
 <asset-clip ref="r69" lane="-1" offset="1812/24s" name="whoosh" start="0/24s" duration="36/24s" audioRole="effects"><adjust-volume amount="-21.7dB"/></asset-clip>
 <asset-clip ref="r23" lane="-2" offset="1824/24s" name="canon_confeti" start="51/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-0.5dB"/></asset-clip>
 <asset-clip ref="r60" lane="-3" offset="1824/24s" name="stadium" start="96/24s" duration="288/24s" audioRole="effects"><adjust-volume amount="-4.2dB"/></asset-clip>
@@ -105,10 +103,9 @@
 <asset-clip ref="r58" lane="-1" offset="2520/24s" name="servir_copa_hielo" start="4/24s" duration="25/24s" audioRole="effects"><adjust-volume amount="-9.0dB"/></asset-clip>
 <asset-clip ref="r40" lane="-1" offset="2640/24s" name="maquina_escribir" start="2/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="+0.6dB"/></asset-clip>
 <asset-clip ref="r54" lane="-1" offset="2688/24s" name="reloj_bolsillo_dar_cuerda" start="48/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-6.7dB"/></asset-clip>
-<asset-clip ref="r44" lane="-1" offset="2743/24s" name="page" start="0/24s" duration="17/24s" audioRole="effects"><adjust-volume amount="-8.5dB"/></asset-clip>
-<asset-clip ref="r37" lane="-1" offset="2760/24s" name="libro_estanteria" start="0/24s" duration="16/24s" audioRole="effects"><adjust-volume amount="-7.8dB"/></asset-clip>
+<asset-clip ref="r37" lane="-1" offset="2760/24s" name="libro_estanteria" start="0/24s" duration="16/24s" audioRole="effects"><adjust-volume amount="-9.2dB"/></asset-clip>
 <asset-clip ref="r16" lane="-1" offset="2784/24s" name="ambiente_nave_espacial" start="240/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="-14.4dB"/></asset-clip>
-<asset-clip ref="r61" lane="-1" offset="2861/24s" name="stamp" start="0/24s" duration="5/24s" audioRole="effects"><adjust-volume amount="-2.6dB"/></asset-clip>
+<asset-clip ref="r61" lane="-1" offset="2860/24s" name="stamp" start="0/24s" duration="5/24s" audioRole="effects"><adjust-volume amount="+2.4dB"/></asset-clip>
 <asset-clip ref="r48" lane="-1" offset="2873/24s" name="pen" start="240/24s" duration="31/24s" audioRole="effects"><adjust-volume amount="+2.5dB"/></asset-clip>
 <asset-clip ref="r43" lane="-1" offset="2904/24s" name="murmur" start="720/24s" duration="65/24s" audioRole="effects"><adjust-volume amount="-18.6dB"/></asset-clip>
 <asset-clip ref="r31" lane="-2" offset="2930/24s" name="flashes" start="3/24s" duration="7/24s" audioRole="effects"><adjust-volume amount="-5.7dB"/></asset-clip>
@@ -123,7 +120,7 @@
 <asset-clip ref="r69" lane="-1" offset="3115/24s" name="whoosh" start="7/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-24.7dB"/></asset-clip>
 <asset-clip ref="r69" lane="-1" offset="3139/24s" name="whoosh" start="7/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-24.7dB"/></asset-clip>
 <asset-clip ref="r29" lane="-1" offset="3168/24s" name="dinner" start="960/24s" duration="288/24s" audioRole="effects"><adjust-volume amount="-11.1dB"/></asset-clip>
-<asset-clip ref="r22" lane="-2" offset="3371/24s" name="brindis_copas" start="0/24s" duration="37/24s" audioRole="effects"><adjust-volume amount="-1.3dB"/></asset-clip>
+<asset-clip ref="r22" lane="-2" offset="3371/24s" name="brindis_copas" start="0/24s" duration="37/24s" audioRole="effects"><adjust-volume amount="-6.9dB"/></asset-clip>
 <asset-clip ref="r48" lane="-1" offset="3499/24s" name="pen" start="288/24s" duration="25/24s" audioRole="effects"><adjust-volume amount="+2.5dB"/></asset-clip>
 <asset-clip ref="r30" lane="-1" offset="3524/24s" name="encierro_canticos_protesta" start="72/24s" duration="47/24s" audioRole="effects"><adjust-volume amount="-10.0dB"/></asset-clip>
 <asset-clip ref="r17" lane="-1" offset="3571/24s" name="ambiente_parque_pajaros" start="480/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-1.6dB"/></asset-clip>
@@ -135,7 +132,7 @@
 <asset-clip ref="r43" lane="-2" offset="4200/24s" name="murmur" start="960/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-19.6dB"/></asset-clip>
 <asset-clip ref="r47" lane="-3" offset="4207/24s" name="pasos_escenario_madera" start="17/24s" duration="41/24s" audioRole="effects"><adjust-volume amount="-8.5dB"/></asset-clip>
 <asset-clip ref="r47" lane="-1" offset="4248/24s" name="pasos_escenario_madera" start="49/24s" duration="53/24s" audioRole="effects"><adjust-volume amount="-3.5dB"/></asset-clip>
-<asset-clip ref="r19" lane="-2" offset="4248/24s" name="applause" start="0/24s" duration="216/24s" audioRole="effects"><adjust-volume amount="-12.2dB"/></asset-clip>
+<asset-clip ref="r19" lane="-2" offset="4248/24s" name="applause" start="0/24s" duration="216/24s" audioRole="effects"><adjust-volume amount="-18.2dB"/></asset-clip>
 <asset-clip ref="r68" lane="-1" offset="4464/24s" name="viento_suave_campo" start="240/24s" duration="115/24s" audioRole="effects"><adjust-volume amount="-3.1dB"/></asset-clip>
 <asset-clip ref="r15" lane="-1" offset="4589/24s" name="ambiente_estacion_anden" start="192/24s" duration="139/24s" audioRole="effects"><adjust-volume amount="-12.6dB"/></asset-clip>
 <asset-clip ref="r62" lane="-2" offset="4632/24s" name="steps" start="480/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="+11.7dB"/></asset-clip>
@@ -149,14 +146,22 @@
 <asset-clip ref="r63" lane="-1" offset="5112/24s" name="street" start="720/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="+0.7dB"/></asset-clip>
 <asset-clip ref="r11" lane="-1" offset="5160/24s" name="aguja_vinilo_crepitar" start="0/24s" duration="48/24s" audioRole="effects"><adjust-volume amount="-9.0dB"/></asset-clip>
 <asset-clip ref="r43" lane="-1" offset="5208/24s" name="murmur" start="1200/24s" duration="72/24s" audioRole="effects"><adjust-volume amount="-20.6dB"/></asset-clip>
-<asset-clip ref="r19" lane="-1" offset="5280/24s" name="applause" start="0/24s" duration="168/24s" audioRole="effects"><adjust-volume amount="-11.2dB"/></asset-clip>
-<asset-clip ref="r47" lane="-1" offset="5448/24s" name="pasos_escenario_madera" start="17/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-4.5dB"/></asset-clip>
-<asset-clip ref="r51" lane="-2" offset="5448/24s" name="publico_gran_concierto_ovacion" start="72/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="-3.9dB"/></asset-clip>
-<asset-clip ref="r46" lane="-1" offset="5568/24s" name="pasos_adoquines" start="48/24s" duration="192/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
-<asset-clip ref="r63" lane="-2" offset="5568/24s" name="street" start="1680/24s" duration="360/24s" audioRole="effects"><adjust-volume amount="-1.3dB"/></asset-clip>
-<asset-clip ref="r20" lane="-3" offset="5660/24s" name="arrugar_papel_mano" start="0/24s" duration="22/24s" audioRole="effects"><adjust-volume amount="-6.0dB"/></asset-clip>
-<asset-clip ref="r63" lane="-1" offset="5928/24s" name="street" start="1440/24s" duration="274/24s" audioRole="effects"><adjust-volume amount="+2.7dB"/></asset-clip>
-<asset-clip ref="r46" lane="-2" offset="5952/24s" name="pasos_adoquines" start="144/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
+<asset-clip ref="r19" lane="-1" offset="5280/24s" name="applause" start="0/24s" duration="168/24s" audioRole="effects"><adjust-volume amount="-17.2dB"/></asset-clip>
+<asset-clip ref="r47" lane="-1" offset="5448/24s" name="pasos_escenario_madera" start="17/24s" duration="24/24s" audioRole="effects"><adjust-volume amount="-8.5dB"/></asset-clip>
+<asset-clip ref="r51" lane="-2" offset="5448/24s" name="publico_gran_concierto_ovacion" start="72/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="-14.6dB"/></asset-clip>
+<asset-clip ref="r63" lane="-1" offset="5568/24s" name="street" start="1680/24s" duration="384/24s" audioRole="effects"><adjust-volume amount="-3.3dB"/></asset-clip>
+<asset-clip ref="r46" lane="-2" offset="5592/24s" name="pasos_adoquines" start="67/24s" duration="44/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
+<asset-clip ref="r20" lane="-2" offset="5660/24s" name="arrugar_papel_mano" start="0/24s" duration="22/24s" audioRole="effects"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r46" lane="-2" offset="5686/24s" name="pasos_adoquines" start="67/24s" duration="47/24s" audioRole="effects"><adjust-volume amount="-3.0dB"/></asset-clip>
+<asset-clip ref="r46" lane="-2" offset="5739/24s" name="pasos_adoquines" start="108/24s" duration="8/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
+<asset-clip ref="r46" lane="-2" offset="5749/24s" name="pasos_adoquines" start="108/24s" duration="8/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
+<asset-clip ref="r46" lane="-2" offset="5762/24s" name="pasos_adoquines" start="108/24s" duration="8/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
+<asset-clip ref="r63" lane="-1" offset="5952/24s" name="street" start="1440/24s" duration="250/24s" audioRole="effects"><adjust-volume amount="-2.3dB"/></asset-clip>
+<asset-clip ref="r46" lane="-2" offset="5998/24s" name="pasos_adoquines" start="108/24s" duration="8/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
+<asset-clip ref="r46" lane="-3" offset="6002/24s" name="pasos_adoquines" start="108/24s" duration="8/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
+<asset-clip ref="r46" lane="-2" offset="6009/24s" name="pasos_adoquines" start="108/24s" duration="8/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
+<asset-clip ref="r46" lane="-3" offset="6014/24s" name="pasos_adoquines" start="108/24s" duration="8/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
+<asset-clip ref="r46" lane="-2" offset="6020/24s" name="pasos_adoquines" start="108/24s" duration="8/24s" audioRole="effects"><adjust-volume amount="+1.0dB"/></asset-clip>
 <asset-clip ref="r55" lane="-2" offset="6110/24s" name="riser_whoosh_cartel_final" start="0/24s" duration="96/24s" audioRole="effects"><adjust-volume amount="-17.7dB"/></asset-clip>
 </gap>
 </spine>

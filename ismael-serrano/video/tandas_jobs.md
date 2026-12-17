@@ -118,3 +118,7 @@ Vertical: reencuadre automático por plano (`autooff.py` → `offsets_vertical.j
 - Pared de carteles: se usa solo el tramo final del clip de Seedance (carteles ya pegados) a media velocidad, con el fondo de la pared algo oscurecido.
 - Sonido (`montaje/scripts/sfx10.py`): fuera tiza (×3) e hilo tenso; grillos y aula −6 dB; sello con el pico en 119,25 s; pasos de escenario en 175,3–179,2 s; papel arrugado (Epidemic, `arrugar_papel_mano`) en 235,83 s; bombo de club sintetizado en 88–97 s.
 - Vertical: recentrados con `refix2.py` y `refix3.py`.
+
+## v11
+
+Solo sonido y un corte (sin generaciones nuevas): `montaje/scripts/sfx11.py`, mezcla `mezcla_v3_musica_mas.wav` (+1 dB general, +2 dB más en huecos sin voz), `p_10a` entra en 7,875 s de la tanda 10a para tapar tres fotogramas colados.
