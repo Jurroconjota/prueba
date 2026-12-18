@@ -20,15 +20,15 @@ Cortados el 18-12-2026 de material ya existente en el archivo de proyectos de Is
 
 | Clip | Archivo de origen | Entrada | Salida | Duración | Derechos |
 |---|---|---|---|---|---|
-| `ref_01_andando.mp4` | `Ismael Serrano - Papa cuentame x3/fuentes/20anos.mp4` | 0:57.90 | 1:05.10 | 7,21 s | Pendiente de confirmar |
-| `ref_02_guitarra_sentado.mp4` | `Ismael Serrano - Lucia/Ismael Serrano - Lucia (discurso + cancion) v1.mp4` | 6:40.00 | 6:49.00 | 9,00 s | Pendiente de confirmar |
-| `ref_03_guitarra_de_pie.mp4` | `Ismael Serrano - Hace 10 20 30/Archivo/vertigo20.mp4` | 1:10.50 | 1:19.50 | 9,00 s | Pendiente de confirmar |
-| `ref_04_hablando.mp4` | `Ismael Serrano - Lucia/Ismael Serrano - Lucia (discurso + cancion) v1.mp4` | 1:54.00 | 2:03.00 | 9,00 s | Pendiente de confirmar |
-| `ref_05_frontal.mp4` | `Ismael Serrano - Mensajes amigos/norm/ISMAEL.mov` | 0:05.55 | 0:09.95 | 4,42 s | Pendiente de confirmar |
+| `ref_01_andando.mp4` | `Ismael Serrano - Papa cuentame x3/fuentes/20anos.mp4` | 0:57.90 | 1:05.10 | 7,21 s | Jurroconjota (confirmado el 18-12-2026) |
+| `ref_02_guitarra_sentado.mp4` | `Ismael Serrano - Lucia/Ismael Serrano - Lucia (discurso + cancion) v1.mp4` | 6:40.00 | 6:49.00 | 9,00 s | Jurroconjota (confirmado el 18-12-2026) |
+| `ref_03_guitarra_de_pie.mp4` | `Ismael Serrano - Hace 10 20 30/Archivo/vertigo20.mp4` | 1:10.50 | 1:19.50 | 9,00 s | Jurroconjota (confirmado el 18-12-2026) |
+| `ref_04_hablando.mp4` | `Ismael Serrano - Lucia/Ismael Serrano - Lucia (discurso + cancion) v1.mp4` | 1:54.00 | 2:03.00 | 9,00 s | Jurroconjota (confirmado el 18-12-2026) |
+| `ref_05_frontal.mp4` | `Ismael Serrano - Mensajes amigos/norm/ISMAEL.mov` | 0:05.55 | 0:09.95 | 4,42 s | Jurroconjota (confirmado el 18-12-2026) |
 
 **Total de los cinco: 38,63 s** (límite de Happy Wan: 10 clips y 45 s en total).
 
-- Derechos: los archivos de origen no llevan metadatos de procedencia, así que el titular de cada uno está **sin confirmar**. Hasta que se confirme, uso solo como referencia interna; no se montan ni se publican.
+- Derechos: el titular del repositorio (Jurroconjota) confirmó el 18-12-2026 que tiene los derechos de los cuatro archivos de origen. Los archivos no llevan metadatos de procedencia, así que consta solo por esa confirmación.
 - Épocas: `ref_01` y `ref_03` son de la gira de los 20 años (hacia 2017: más delgado, menos barba). `ref_02`, `ref_04` y `ref_05` son recientes.
 - Formato: `ref_02`, `ref_04` y `ref_05` son verticales de móvil y llevan bandas laterales anchas.
 - `ref_03` es un perfil cerrado, no cuerpo entero. `ref_04` habla a cámara, no a un público. `ref_05` dura 4,4 s porque es el tramo sin saltos de montaje más largo de ese vídeo.
