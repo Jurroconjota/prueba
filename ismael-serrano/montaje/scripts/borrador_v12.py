@@ -52,20 +52,20 @@ E = [
  (155, 157, AS62, 0.5, 2.5, None, 0), (157, 159, N('93_aula_canta'), 1.5, 3.5, None, 0), (159, 161, BARC, 1.5, 3.5, None, 0),
  (169, 173, V11, 169, 173, SLIM, 0), (175, 177, BOMB, 4, 6, None, 0),
  # público real: cantan, la señora, alguien levanta la mirada
- (185, 187, CC, 44.6, 46.6, SH, 0),
+ (185, 187, CA, 22.0, 24.0, SH, 0),
  (193, 195, AND, 0, 2, None, 0),
- # imágenes reales de su carrera (fotos del Drive, sin terceros)
- (195, 197, R('joven_micro'), 0.5, 2.5, None, 0), (197, 199, R('estadio'), 0.5, 2.5, None, 0),
- (199, 201, CA, 24.5, 26.5, SH, 0), (201, 203, TEA, 8, 10, None, 0),
- (209, 211, ENS, 2, 4, None, 0), (228, 230.5, R('silueta_b'), 0.5, 3.0, None, 0),
- # sigue cantando: concierto y público reales
- (217, 219, CA, 14.7, 16.7, SH, 0), (219, 221, CA, 22.0, 24.0, SH, 0), (221, 224, CB, 22.4, 25.4, SH, 0),
- (224, 225.5, CB, 57.6, 59.05, SH, 0), (225.5, 227, CB, 25.7, 27.1, SH, 0), (227, 228, CB, 17.8, 18.8, SH, 0),
- # los Ismaeles se van saliendo; el hilo pasa de quien ayuda a quien es ayudado
- (231, 233, I52, 0.2, 2.2, None, .5), (233, 234.5, N('94_hilo_ayuda'), 0.6, 2.1, None, .5), (234.5, 236.5, I52, 3.0, 5.0, None, .5),
- (236.5, 238, N('94_hilo_ayuda'), 4.1, 5.6, None, .5), (238, 239.5, N('94_hilo_ayuda'), 6.6, 8.1, None, .5), (239.5, 241, N('94_hilo_ayuda'), 10.2, 11.7, None, .5),
+ # vídeos reales recientes y público real; sin fotos y sin planos de él cantando de lejos
+ (201, 203, TEA, 8, 10, None, 0), (209, 211, ENS, 2, 4, None, 0),
+ (217, 219.5, V11, 217, 219.5, SLIM, 0), (219.5, 221, CB, 25.7, 27.1, SH, 0), (221, 224, V11, 221, 224, SLIM, 0),
+ (224, 225.5, CB, 57.6, 59.05, SH, 0), (225.5, 227, CONC, 0.2, 1.7, 'hflip', 0), (227, 228, CB, 0.2, 1.2, SH, 0),
+ (228, 230.5, TEA, 32, 34.5, None, 0),
+ # primero las imágenes sociales; después uno le da el hilo a otro para que lo siga
+ (231, 233, I52, 0.2, 2.2, None, .5),
+ (233, 234.25, N('94_hilo_ayuda'), 0.2, 1.45, None, .5), (234.25, 235.5, N('94_hilo_ayuda'), 3.6, 4.85, None, .5),
+ (235.5, 236.75, N('94_hilo_ayuda'), 6.1, 7.35, None, .5), (236.75, 238, N('94_hilo_ayuda'), 9.7, 10.95, None, .5),
+ (238, 239.5, H40, 3.2, 4.7, None, .4), (239.5, 241, H40, 5.6, 7.1, None, .4),
  (241, 243, I52, 5.0, 7.0, None, .5),
- # él coge el hilo (v11), plano americano nítido, la gente se lo pasa, sale a escena, todos los hilos se juntan (v11)
+ # recoge el hilo, camina de espaldas (real), camina con otra persona junto al hilo (v11), sube al escenario (real), los hilos se juntan (v11)
  (243, 245.5, N('97_recoge_hilo'), 1.3, 3.8, None, .5), (245.5, 248, CALLE_R, 0.1, 2.6, CROPC, 0),
  (248, 251, V11, 248, 251, None, 0),
  (251, 253, CA, 40.7, 42.7, SH, 0), (253, 255, V11, 251.5, 253.5, None, 0),
