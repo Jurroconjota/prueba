@@ -63,8 +63,7 @@ E = [
  (231, 233, I52, 0.2, 2.2, None, .5),
  (233, 234.25, N('94_hilo_ayuda'), 0.2, 1.45, None, .5), (234.25, 235.5, N('94_hilo_ayuda'), 3.6, 4.85, None, .5),
  (235.5, 236.75, N('94_hilo_ayuda'), 6.1, 7.35, None, .5), (236.75, 238, N('94_hilo_ayuda'), 9.7, 10.95, None, .5),
- (238, 239.5, H40, 3.2, 4.7, None, .4), (239.5, 241, H40, 5.6, 7.1, None, .4),
- (241, 243, I52, 5.0, 7.0, None, .5),
+ (238, 243, N('98_riada_hilo'), 0.5, 5.9, None, 0),
  # recoge el hilo, camina de espaldas (real), camina con otra persona junto al hilo (v11), sube al escenario (real), los hilos se juntan (v11)
  (243, 245.5, N('97_recoge_hilo'), 1.3, 3.8, None, .5), (245.5, 248, CALLE_R, 0.1, 2.6, CROPC, 0),
  (248, 251, V11, 248, 251, None, 0),
