@@ -14,40 +14,52 @@ L31, P32, G33, N35, D36, A37 = c('t5_31_libro'), c('t5_32_profesor'), c('t5_33_g
 C38, PU39, H40, DJ41 = c('t5_38_cantando'), c('t5_39_publico'), c('t5_40_hilo'), c('t6_41_identidad')
 AME, PERR, BARC, GUIC, I52, S53 = c('t11_46_andando'), c('t11_48_perreo'), c('t11_49_barman_canta'), c('t11_51_guitarreada_canta'), c('t11_52_ismaeles'), c('t11_53_sale_escenario')
 BARS = 'crop=iw:ih*0.96:0:ih*0.02'           # quita las bandas finas del clip del profesor
+N = lambda n: c('t12_' + n)
+L60, M61, AS62, N63, P64, DJ65, CA66, BA67 = N('60_libro'), N('61_madre'), N('62_astronomo_canta'), N('63_nobel'), N('64_profesor'), N('65_dj'), N('66_casting'), N('67_bar')
+RE68, AD69, MI70, GU71, AM72, ES73 = N('68_relojero'), N('69_administrativo'), N('70_ministro'), N('71_guitarreada'), N('72_americano'), N('73_escenario')
+SE74, MR75, FI76, EN77, RI78, EC79, AL80, PU81, BU82 = N('74_senora'), N('75_mirada'), N('76_fila'), N('77_enfermera'), N('78_riada'), N('79_escalera'), N('80_alimentos'), N('81_puerto'), N('82_butacas')
 # (inicio, fin, fuente, entrada, salida_fuente, filtro extra, volumen del sonido del clip)
 E = [
- # 4) inicio: elige un libro
- (0, 2.2, L31, 0.1, 2.3, None, .5), (2.2, 4.7, L31, 2.7, 5.2, None, .5), (4.7, 6.708, L31, 5.9, 7.9, None, 0),
+ # inicio: elige un libro (un solo libro, un solo sitio)
+ (0, 4.7, N('83_libro'), 0.2, 4.9, None, .5), (4.7, 8.667, N('83_libro'), 5.6, 9.6, None, .5),
  (11, 13, L31, 8.1, 10.0, None, .4), (13, 16, BOMB, 3.4, 6.0, None, 0),
  (21, 25, V11, 21, 23, None, 0), (30, 33, V11, 30, 33, SLIM, 0),
- # 8) premio Nobel
- (47.792, 49.75, N35, 0.3, 2.3, None, .5), (49.75, 51, N35, 3.3, 4.55, None, .5), (51, 52, N35, 8.0, 9.0, None, .5),
- # 9) profesor subido al pupitre, misma americana, sin móvil
- (59.833, 61.9, P32, 0.3, 2.37, BARS, .4), (61.9, 63.875, P32, 7.7, 9.67, BARS, .5), (71.833, 76, PROF, 0, 2.0, None, 0),
+ # Nobel
+ (47.792, 52, N('84_nobel'), 0.4, 4.6, None, .5),
+ # profesor subido al pupitre, sin móvil
+ (59.833, 63.875, P64, 0.6, 4.6, None, .45),
+ (71.833, 73.9, P32, 0.3, 2.37, BARS, .4), (73.9, 76, P32, 7.6, 9.7, BARS, .4),
  (78, 80, V11, 78, 80, SLIM, 0), (80, 83, GB, 2.4, 5.2, None, 0), (84, 88, GB, 5.6, 9.6, None, 0),
- # 10-11) DJ de perfil y perreo
- (88, 90.5, DJ41, 2.6, 5.0, None, .35), (90.5, 92, D36, 5.2, 6.7, None, .35), (93, 95, PERR, 2.6, 4.6, None, .35),
- # 13-14) actor borroso y bar misterioso
- (101, 103, A37, 0.2, 2.2, None, 0), (103, 105, A37, 2.7, 4.7, None, .5),
- (106.042, 108, A37, 5.1, 7.0, None, .5), (108, 110, A37, 8.0, 10.0, None, .3),
- # 18-19) guitarreada: le pasan la guitarra y canta
- (132, 133, G33, 0, 0.9, None, 0), (133, 135, G33, 1.0, 3.0, None, 0),
- (135, 137.5, GUIC, 1.5, 4.0, None, 0), (137.5, 140, G33, 7.5, 10.0, None, 0),
- # 21-22) cantando en cada universo, mismo vestuario
- (155, 157, C38, 0.3, 2.3, None, 0), (157, 159, C38, 2.7, 4.7, None, 0), (159, 161, BARC, 1.5, 3.5, None, 0),
+ # DJ de perfil y perreo (misma sudadera blanca)
+ (88, 90.5, DJ65, 0.3, 2.8, None, .35), (90.5, 92, DJ65, 3.3, 4.8, None, .35), (93, 95, N('85_perreo'), 1.5, 3.5, None, .35),
+ # casting, actor y bar (dando la vuelta como bailando)
+ (98, 100, CA66, 0.5, 2.5, None, .4),
+ (101, 103, N('86_actor'), 1.0, 3.0, None, .4), (103, 105, BA67, 0.2, 2.2, None, .5),
+ (106.042, 108, BA67, 2.9, 4.85, None, .5), (108, 110, A37, 8.0, 10.0, None, .3),
+ # oficios
+ (112, 114, RE68, 0.5, 2.5, None, .4), (120, 121, AD69, 2.0, 3.0, None, .4),
+ # guitarreada: una sola cena, le pasan la guitarra y canta
+ (132, 135, GU71, 0.3, 3.3, None, .5), (135, 137.5, GU71, 5.3, 7.8, None, .5), (137.5, 140, GUIC, 1.5, 4.0, None, 0),
+ # cantando en cada universo
+ (155, 157, AS62, 0.5, 2.5, None, 0), (157, 159, C38, 2.7, 4.7, None, 0), (159, 161, BARC, 1.5, 3.5, None, 0),
  (169, 173, V11, 169, 173, SLIM, 0), (175, 177, BOMB, 4, 6, None, 0),
- # 23) el público: la señora canta y alguien levanta la mirada
- (179, 181, PU39, 5.2, 7.2, None, .4), (181, 184, PU39, 0.1, 2.5, None, .4), (184, 186.917, PU39, 2.6, 5.0, None, .4),
- (193, 195, AND, 0, 2, None, 0), (203, 205, GB, 0.1, 2.1, None, 0),
+ # público real: cantan, la señora, alguien levanta la mirada
+ (179, 181, FI76, 2.6, 4.6, None, .4), (181, 184, SE74, 0.4, 3.4, None, .5), (184, 186.917, MR75, 1.9, 4.8, None, .4),
+ (193, 195, AND, 0, 2, None, 0),
  (217, 224, V11, 217, 224, SLIM, 0), (225, 227, CONC, 0.2, 2.2, 'hflip', 0),
- # 25) fuera la imagen de "contra el tedio y el olvido"
- (228, 231, PU39, 7.6, 10.0, None, .4),
- # 26-27) los Ismaeles se salen del grupo y la gente se pasa el hilo
- (231, 233.5, I52, 0.2, 2.7, None, .5), (233.5, 235.5, H40, 0.3, 2.3, None, .5), (235.5, 237.5, I52, 3.0, 5.0, None, .5),
- (237.5, 239.5, H40, 5.4, 7.4, None, .5), (239.5, 241.5, H40, 2.95, 4.95, None, .5), (241.5, 243.5, H40, 8.0, 10.0, None, .5),
- (243.5, 246, I52, 6.3, 8.8, None, .5), (246, 249.5, AME, 0.5, 4.0, None, .5),
- # 2-3) final: solo uno sale al teatro; la gente se pasa el hilo
- (249.5, 251, H40, 10.8, 12.3, None, .5), (251, 253, HILO, 0, 2, None, 0), (253, 255, S53, 2.5, 4.5, None, .6),
+ (228, 231, FI76, 0.0, 2.6, None, .4),
+ # los Ismaeles se van saliendo; el hilo pasa de quien ayuda a quien es ayudado
+ (231, 233, I52, 0.2, 2.2, None, .5), (233, 234.5, EN77, 2.0, 3.5, None, .5), (234.5, 236.5, I52, 3.0, 5.0, None, .5),
+ (236.5, 238, RI78, 1.8, 3.3, None, .5), (238, 239.5, AL80, 1.5, 3.0, None, .5), (239.5, 241, PU81, 3.2, 4.7, None, .5),
+ (241, 243, I52, 6.3, 8.3, None, .5),
+ # él coge el hilo (v11), plano americano nítido, la gente se lo pasa, sale a escena, todos los hilos se juntan (v11)
+ (243, 245, V11, 244.5, 246.5, None, 0), (245, 248.5, AM72, 0.8, 4.3, None, .5),
+ (248.5, 249.75, EC79, 3.4, 4.65, None, .5), (249.75, 251, BU82, 1.8, 3.05, None, .5),
+ (251, 253, ES73, 2.9, 4.9, None, .6), (253, 255, V11, 251.5, 253.5, None, 0),
+ # el cartel de la fachada ya está puesto desde el primer fotograma
+ (213, 215, V11, 213.1, 215, None, 0),
+ # funda de guitarra reconocible en el avión
+ (203, 205, N('87_funda_avion'), 1.5, 3.5, None, .4),
 ]
 E.sort()
 dur = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',V11]))
@@ -80,6 +92,6 @@ for k, (t, d, src, i, o, vol) in enumerate(amb):
     r = (o - i) / d
     fc.append(f"[{k+2}:a]atrim={i}:{o},asetpts=PTS-STARTPTS,atempo={r:.4f},afade=t=in:d=0.08,afade=t=out:st={d-0.12:.3f}:d=0.12,volume={vol},adelay={int(t*1000)}:all=1[a{k}]")
     lab.append(f'[a{k}]')
-fc.append(''.join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=first[mix]")
+fc.append(''.join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=first,alimiter=limit=0.89:level=false[mix]")
 cmd += ['-filter_complex', ';'.join(fc), '-map','0:v','-map','[mix]','-c:v','copy','-c:a','aac','-b:a','256k','-shortest',OUT]
 subprocess.run(cmd, check=True)
