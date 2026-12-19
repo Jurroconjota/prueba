@@ -36,10 +36,10 @@ E = [
  (47.792, 49.75, N('84_nobel'), 0.3, 2.26, None, .5),
  # profesor subido al pupitre, sin móvil
  (59.833, 63.875, N('91_profesor'), 0.5, 4.54, None, .18),
- (71.833, 76, N('96_aula_contraplano'), 0.4, 4.57, None, .3),
+ (64, 76, V11, 64, 71.833, None, 0),
  (78, 80, V11, 78, 80, SLIM, 0), (80, 83, GB, 2.4, 5.2, None, 0), (84, 88, GB, 5.6, 9.6, None, 0),
  # DJ de perfil y perreo (misma sudadera blanca)
- (88, 90.5, DJ65, 0.3, 2.8, None, .35), (90.5, 92, DJ65, 3.3, 4.8, None, .35), (93, 95, N('85_perreo'), 1.5, 3.5, None, .35),
+ (88, 90.5, DJ65, 0.3, 2.8, None, .35), (90.5, 92, DJ65, 3.3, 4.8, None, .35), (93, 95, PERR, 0.0, 1.0, None, 0),
  # casting, actor y bar (dando la vuelta como bailando)
  (98, 100, CA66, 0.5, 2.5, None, .4),
  (101, 103, N('86_actor'), 1.0, 3.0, None, .4), (103, 105, BA67, 0.2, 2.2, None, .5),
@@ -50,28 +50,30 @@ E = [
  (132, 135, GU71, 0.3, 3.3, None, .5), (135, 137.5, GU71, 5.3, 7.8, None, .5), (137.5, 140, GUIC, 1.5, 4.0, None, 0),
  # cantando en cada universo
  (155, 157, AS62, 0.5, 2.5, None, 0), (157, 159, N('93_aula_canta'), 1.5, 3.5, None, 0), (159, 161, BARC, 1.5, 3.5, None, 0),
- (169, 173, V11, 169, 173, SLIM, 0), (175, 177, BOMB, 4, 6, None, 0),
+ (169, 173, V11, 169, 173, SLIM, 0), (175, 177, BOMB, 4, 6, None, 0), (177, 181, V11, 177, 179, None, 0),
  # público real: cantan, la señora, alguien levanta la mirada
- (185, 187, CA, 22.0, 24.0, SH, 0),
- (193, 195, AND, 0, 2, None, 0),
- # vídeos reales recientes y público real; sin fotos y sin planos de él cantando de lejos
- (201, 203, TEA, 8, 10, None, 0), (209, 211, ENS, 2, 4, None, 0),
+ # levantar la mirada: la cena, sin imagen real
+ (185, 187, VEL2, 2.2, 4.2, None, 0),
+ # contra todo pronóstico: andén, viaje, y después escenarios, cafés, teatros, plazas, cada uno en su palabra
+ (193, 196, AND, 0, 3, None, 0), (196, 199.417, N('87_funda_avion'), 1.0, 4.4, None, .4),
+ (199.417, 200.917, V11, 196, 197, None, 0), (200.917, 202, c('../../davinci/v11/media_horizontal/b_cafe'), 2.0, 3.08, None, 0),
+ (202, 203, V11, 177.5, 178.5, None, 0), (203, 204.417, V11, 198, 199, None, 0), (204.417, 206, V11, 200.4, 202, None, 0),
+ (209, 211, ENS, 2, 4, None, 0),
  (217, 219.5, V11, 217, 219.5, SLIM, 0), (219.5, 221, CB, 25.7, 27.1, SH, 0), (221, 224, V11, 221, 224, SLIM, 0),
  (224, 225.5, CB, 57.6, 59.05, SH, 0), (225.5, 227, CONC, 0.2, 1.7, 'hflip', 0), (227, 228, CB, 0.2, 1.2, SH, 0),
- (228, 230.5, TEA, 32, 34.5, None, 0),
+ (228, 230.5, CA, 21.8, 24.2, SH, 0),
  # primero las imágenes sociales; después uno le da el hilo a otro para que lo siga
- (231, 233, I52, 0.2, 2.2, None, .5),
+ (230.5, 233, N('97_recoge_hilo'), 0.3, 2.8, None, .5),   # «¿y sabes qué?»: Serrano encuentra el hilo
  (233, 234.25, N('94_hilo_ayuda'), 0.2, 1.45, None, .5), (234.25, 235.5, N('94_hilo_ayuda'), 3.6, 4.85, None, .5),
  (235.5, 236.75, N('94_hilo_ayuda'), 6.1, 7.35, None, .5), (236.75, 238, N('94_hilo_ayuda'), 9.7, 10.95, None, .5),
  (238, 243, N('98_riada_hilo'), 0.5, 5.9, None, 0),
  # recoge el hilo, camina de espaldas (real), camina con otra persona junto al hilo (v11), sube al escenario (real), los hilos se juntan (v11)
- (243, 245.5, N('97_recoge_hilo'), 1.3, 3.8, None, .5), (245.5, 248, CALLE_R, 0.1, 2.6, CROPC, 0),
+ (243, 245.5, I52, 4.5, 7.0, None, .5), (245.5, 248, CALLE_R, 0.1, 2.6, CROPC, 0),
  (248, 251, V11, 248, 251, None, 0),
  (251, 253, CA, 40.7, 42.7, SH, 0), (253, 255, V11, 251.5, 253.5, None, 0),
  # el cartel de la fachada ya está puesto desde el primer fotograma
  (213, 215, V11, 213.1, 215, None, 0),
  # funda de guitarra reconocible en el avión
- (203, 205, N('87_funda_avion'), 1.5, 3.5, None, .4),
 ]
 E.sort()
 dur = float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',V11]))
