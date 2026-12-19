@@ -21,40 +21,38 @@ SE74, MR75, FI76, EN77, RI78, EC79, AL80, PU81, BU82 = N('74_senora'), N('75_mir
 # (inicio, fin, fuente, entrada, salida_fuente, filtro extra, volumen del sonido del clip)
 E = [
  # inicio: elige un libro (un solo libro, un solo sitio)
- (0, 4.7, N('83_libro'), 0.2, 4.9, None, .5), (4.7, 8.667, N('83_libro'), 5.6, 9.6, None, .5),
- (11, 13, L31, 8.1, 10.0, None, .4), (13, 16, BOMB, 3.4, 6.0, None, 0),
+ (0, 4.7, N('90_libro'), 0.2, 4.9, None, .5), (4.7, 8.667, N('90_libro'), 5.0, 8.967, None, .5),
+ (10.5, 13, L31, 7.5, 10.0, None, .4), (13, 16, BOMB, 3.4, 6.0, None, 0),
  (21, 25, V11, 21, 23, None, 0), (30, 33, V11, 30, 33, SLIM, 0),
  # Nobel
- (47.792, 52, N('84_nobel'), 0.4, 4.6, None, .5),
+ (47.792, 49.75, N('84_nobel'), 0.3, 2.26, None, .5),
  # profesor subido al pupitre, sin móvil
- (59.833, 63.875, P64, 0.6, 4.6, None, .45),
- (71.833, 73.9, P32, 0.3, 2.37, BARS, .4), (73.9, 76, P32, 7.6, 9.7, BARS, .4),
+ (59.833, 63.875, N('91_profesor'), 0.5, 4.54, None, .45),
+ (71.833, 76, N('91_profesor'), 0.4, 4.57, None, .4),
  (78, 80, V11, 78, 80, SLIM, 0), (80, 83, GB, 2.4, 5.2, None, 0), (84, 88, GB, 5.6, 9.6, None, 0),
  # DJ de perfil y perreo (misma sudadera blanca)
  (88, 90.5, DJ65, 0.3, 2.8, None, .35), (90.5, 92, DJ65, 3.3, 4.8, None, .35), (93, 95, N('85_perreo'), 1.5, 3.5, None, .35),
  # casting, actor y bar (dando la vuelta como bailando)
  (98, 100, CA66, 0.5, 2.5, None, .4),
  (101, 103, N('86_actor'), 1.0, 3.0, None, .4), (103, 105, BA67, 0.2, 2.2, None, .5),
- (106.042, 108, BA67, 2.9, 4.85, None, .5), (108, 110, A37, 8.0, 10.0, None, .3),
+ (106.042, 108, BA67, 2.9, 4.85, None, .5), (108, 110, N('92_ser_o_no_ser'), 1.5, 3.5, None, .4),
  # oficios
- (112, 114, RE68, 0.5, 2.5, None, .4), (120, 121, AD69, 2.0, 3.0, None, .4),
+ (112, 114, RE68, 0.5, 2.5, None, .4),
  # guitarreada: una sola cena, le pasan la guitarra y canta
  (132, 135, GU71, 0.3, 3.3, None, .5), (135, 137.5, GU71, 5.3, 7.8, None, .5), (137.5, 140, GUIC, 1.5, 4.0, None, 0),
  # cantando en cada universo
- (155, 157, AS62, 0.5, 2.5, None, 0), (157, 159, C38, 2.7, 4.7, None, 0), (159, 161, BARC, 1.5, 3.5, None, 0),
+ (155, 157, AS62, 0.5, 2.5, None, 0), (157, 159, N('93_aula_canta'), 1.5, 3.5, None, 0), (159, 161, BARC, 1.5, 3.5, None, 0),
  (169, 173, V11, 169, 173, SLIM, 0), (175, 177, BOMB, 4, 6, None, 0),
  # público real: cantan, la señora, alguien levanta la mirada
- (179, 181, FI76, 2.6, 4.6, None, .4), (181, 184, SE74, 0.4, 3.4, None, .5), (184, 186.917, MR75, 1.9, 4.8, None, .4),
  (193, 195, AND, 0, 2, None, 0),
  (217, 224, V11, 217, 224, SLIM, 0), (225, 227, CONC, 0.2, 2.2, 'hflip', 0),
- (228, 231, FI76, 0.0, 2.6, None, .4),
  # los Ismaeles se van saliendo; el hilo pasa de quien ayuda a quien es ayudado
- (231, 233, I52, 0.2, 2.2, None, .5), (233, 234.5, EN77, 2.0, 3.5, None, .5), (234.5, 236.5, I52, 3.0, 5.0, None, .5),
- (236.5, 238, RI78, 1.8, 3.3, None, .5), (238, 239.5, AL80, 1.5, 3.0, None, .5), (239.5, 241, PU81, 3.2, 4.7, None, .5),
+ (231, 233, I52, 0.2, 2.2, None, .5), (233, 234.5, N('94_hilo_ayuda'), 0.6, 2.1, None, .5), (234.5, 236.5, I52, 3.0, 5.0, None, .5),
+ (236.5, 238, N('94_hilo_ayuda'), 4.1, 5.6, None, .5), (238, 239.5, N('94_hilo_ayuda'), 6.6, 8.1, None, .5), (239.5, 241, N('94_hilo_ayuda'), 10.2, 11.7, None, .5),
  (241, 243, I52, 6.3, 8.3, None, .5),
  # él coge el hilo (v11), plano americano nítido, la gente se lo pasa, sale a escena, todos los hilos se juntan (v11)
  (243, 245, V11, 244.5, 246.5, None, 0), (245, 248.5, AM72, 0.8, 4.3, None, .5),
- (248.5, 249.75, EC79, 3.4, 4.65, None, .5), (249.75, 251, BU82, 1.8, 3.05, None, .5),
+ (248.5, 251, N('94_hilo_ayuda'), 12.3, 14.8, None, .5),
  (251, 253, ES73, 2.9, 4.9, None, .6), (253, 255, V11, 251.5, 253.5, None, 0),
  # el cartel de la fachada ya está puesto desde el primer fotograma
  (213, 215, V11, 213.1, 215, None, 0),
