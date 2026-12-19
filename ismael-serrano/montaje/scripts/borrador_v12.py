@@ -15,20 +15,25 @@ C38, PU39, H40, DJ41 = c('t5_38_cantando'), c('t5_39_publico'), c('t5_40_hilo'),
 AME, PERR, BARC, GUIC, I52, S53 = c('t11_46_andando'), c('t11_48_perreo'), c('t11_49_barman_canta'), c('t11_51_guitarreada_canta'), c('t11_52_ismaeles'), c('t11_53_sale_escenario')
 BARS = 'crop=iw:ih*0.96:0:ih*0.02'           # quita las bandas finas del clip del profesor
 N = lambda n: c('t12_' + n)
+R = lambda n: c('real_' + n)
+# etalonaje suave para igualar los planos nuevos con el v11 (cine español, un poco lavado)
+G12 = "eq=saturation=0.86,colorbalance=rs=-0.01:bs=0.015:rh=0.015:bh=-0.024,curves=all='0/0.045 0.14/0.15 0.5/0.506 0.8/0.785 1/0.945'"
+GREAL = "eq=saturation=0.9,curves=all='0/0.03 0.5/0.5 1/0.955'"
+BASE = os.environ.get('AUDIO_BASE', V11)   # locución + música + efectos
 L60, M61, AS62, N63, P64, DJ65, CA66, BA67 = N('60_libro'), N('61_madre'), N('62_astronomo_canta'), N('63_nobel'), N('64_profesor'), N('65_dj'), N('66_casting'), N('67_bar')
 RE68, AD69, MI70, GU71, AM72, ES73 = N('68_relojero'), N('69_administrativo'), N('70_ministro'), N('71_guitarreada'), N('72_americano'), N('73_escenario')
 SE74, MR75, FI76, EN77, RI78, EC79, AL80, PU81, BU82 = N('74_senora'), N('75_mirada'), N('76_fila'), N('77_enfermera'), N('78_riada'), N('79_escalera'), N('80_alimentos'), N('81_puerto'), N('82_butacas')
 # (inicio, fin, fuente, entrada, salida_fuente, filtro extra, volumen del sonido del clip)
 E = [
  # inicio: elige un libro (un solo libro, un solo sitio)
- (0, 4.7, N('90_libro'), 0.2, 4.9, None, .5), (4.7, 8.667, N('90_libro'), 5.0, 8.967, None, .5),
- (10.5, 13, L31, 7.5, 10.0, None, .4), (13, 16, BOMB, 3.4, 6.0, None, 0),
+ (0, 2.4, N('90_libro'), 0.1, 2.4, None, .5), (2.4, 6.25, N('95_portada'), 0.3, 4.15, None, .4),
+ (6.25, 11, N('90_libro'), 5.5, 10.0, None, .5), (11, 13, L31, 8.15, 10.0, None, .4), (13, 16, BOMB, 3.4, 6.0, None, 0),
  (21, 25, V11, 21, 23, None, 0), (30, 33, V11, 30, 33, SLIM, 0),
  # Nobel
  (47.792, 49.75, N('84_nobel'), 0.3, 2.26, None, .5),
  # profesor subido al pupitre, sin móvil
- (59.833, 63.875, N('91_profesor'), 0.5, 4.54, None, .45),
- (71.833, 76, N('91_profesor'), 0.4, 4.57, None, .4),
+ (59.833, 63.875, N('91_profesor'), 0.5, 4.54, None, .18),
+ (71.833, 76, N('96_aula_contraplano'), 0.4, 4.57, None, .3),
  (78, 80, V11, 78, 80, SLIM, 0), (80, 83, GB, 2.4, 5.2, None, 0), (84, 88, GB, 5.6, 9.6, None, 0),
  # DJ de perfil y perreo (misma sudadera blanca)
  (88, 90.5, DJ65, 0.3, 2.8, None, .35), (90.5, 92, DJ65, 3.3, 4.8, None, .35), (93, 95, N('85_perreo'), 1.5, 3.5, None, .35),
@@ -44,15 +49,20 @@ E = [
  (155, 157, AS62, 0.5, 2.5, None, 0), (157, 159, N('93_aula_canta'), 1.5, 3.5, None, 0), (159, 161, BARC, 1.5, 3.5, None, 0),
  (169, 173, V11, 169, 173, SLIM, 0), (175, 177, BOMB, 4, 6, None, 0),
  # público real: cantan, la señora, alguien levanta la mirada
+ (185, 187, R('prueba_sonido'), 0.5, 2.5, None, 0),
  (193, 195, AND, 0, 2, None, 0),
+ # imágenes reales de su carrera (fotos del Drive, sin terceros)
+ (195, 197, R('joven_micro'), 0.5, 2.5, None, 0), (197, 199, R('estadio'), 0.5, 2.5, None, 0),
+ (199, 201, R('concierto'), 0.5, 2.5, None, 0), (201, 203, V11, 201, 203, None, 0),
+ (209, 211, R('silueta_a'), 0.5, 2.5, None, 0), (228, 230.5, R('silueta_b'), 0.5, 3.0, None, 0),
  (217, 224, V11, 217, 224, SLIM, 0), (225, 227, CONC, 0.2, 2.2, 'hflip', 0),
  # los Ismaeles se van saliendo; el hilo pasa de quien ayuda a quien es ayudado
  (231, 233, I52, 0.2, 2.2, None, .5), (233, 234.5, N('94_hilo_ayuda'), 0.6, 2.1, None, .5), (234.5, 236.5, I52, 3.0, 5.0, None, .5),
  (236.5, 238, N('94_hilo_ayuda'), 4.1, 5.6, None, .5), (238, 239.5, N('94_hilo_ayuda'), 6.6, 8.1, None, .5), (239.5, 241, N('94_hilo_ayuda'), 10.2, 11.7, None, .5),
- (241, 243, I52, 6.3, 8.3, None, .5),
+ (241, 243, I52, 5.0, 7.0, None, .5),
  # él coge el hilo (v11), plano americano nítido, la gente se lo pasa, sale a escena, todos los hilos se juntan (v11)
- (243, 245, V11, 244.5, 246.5, None, 0), (245, 248.5, AM72, 0.8, 4.3, None, .5),
- (248.5, 251, N('94_hilo_ayuda'), 12.3, 14.8, None, .5),
+ (243, 245.5, N('97_recoge_hilo'), 1.3, 3.8, None, .5), (245.5, 248.5, I52, 7.0, 10.0, None, .5),
+ (248.5, 251, V11, 248.3, 250.8, None, 0),
  (251, 253, ES73, 2.9, 4.9, None, .6), (253, 255, V11, 251.5, 253.5, None, 0),
  # el cartel de la fachada ya está puesto desde el primer fotograma
  (213, 215, V11, 213.1, 215, None, 0),
@@ -78,18 +88,19 @@ with open(lst, 'w') as L:
         vf = f"trim={i}:{o},setpts=(PTS-STARTPTS)*{rate:.6f},scale=1280:720,"
         vf += f"minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1" if rate > 1.25 else f"fps={FPS}"
         if flt: vf += ',' + flt + ',scale=1280:720'
+        if src != V11: vf += ',' + (GREAL if 'real_' in src else G12)
         vf += ',format=yuv420p,tpad=stop_mode=clone:stop_duration=1'
         out = os.path.join(W, f's{k:03d}.mp4')
         subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',src,'-vf',vf,'-frames:v',str(n),'-an','-c:v','libx264','-crf','17','-preset','veryfast',out], check=True)
         L.write(f"file '{out}'\n")
 # sonido propio de los planos nuevos, por debajo de la locución y la música
-cmd = ['ffmpeg','-nostdin','-v','error','-y','-f','concat','-safe','0','-i',lst,'-i',V11]
+cmd = ['ffmpeg','-nostdin','-v','error','-y','-f','concat','-safe','0','-i',lst,'-i',BASE]
 fc, lab = [], ['[1:a]']
 for k, (t, d, src, i, o, vol) in enumerate(amb):
     cmd += ['-i', src]
     r = (o - i) / d
     fc.append(f"[{k+2}:a]atrim={i}:{o},asetpts=PTS-STARTPTS,atempo={r:.4f},afade=t=in:d=0.08,afade=t=out:st={d-0.12:.3f}:d=0.12,volume={vol},adelay={int(t*1000)}:all=1[a{k}]")
     lab.append(f'[a{k}]')
-fc.append(''.join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=first,alimiter=limit=0.89:level=false[mix]")
+fc.append(''.join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=first,alimiter=limit=0.92:attack=3:release=80:level=false[mix]")
 cmd += ['-filter_complex', ';'.join(fc), '-map','0:v','-map','[mix]','-c:v','copy','-c:a','aac','-b:a','256k','-shortest',OUT]
 subprocess.run(cmd, check=True)
