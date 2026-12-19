@@ -35,6 +35,8 @@ for s in st:
     g = (hi - lo) / max(s['p99'] - s['p1'], 1e-3); g = float(np.clip(g, 0.8, 1.15))
     da = float(np.clip(0.6 * (TA - s['a']), -6, 6)); db = float(np.clip(0.6 * (TB - s['b']), -8, 8))
     sat = float(np.clip((TC / max(s['c'], 1e-3)) ** 0.6, 0.72, 1.25))
+    if s['m'] < 10: da = db = 0.0; sat = 1.0                              # planos casi negros: no se tiñen
+    if s['p99'] < 8: lo, g = s['p1'], 1.0                                  # fotogramas en negro (fundidos)
     par.append((s['p1'], lo, g, da, db, sat))
 print('objetivo a,b,croma:', round(TA, 2), round(TB, 2), round(TC, 2))
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
@@ -43,15 +45,16 @@ VIG = (np.cos(np.arctan(r * np.tan(np.pi / 9))) ** 4)[..., None].astype(np.float
 
 ff = subprocess.Popen(['ffmpeg', '-nostdin', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgr24', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                        '-an', '-c:v', 'libx264', '-crf', '16', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', OUT], stdin=subprocess.PIPE)
-cap.set(cv2.CAP_PROP_POS_FRAMES, 0); idx = 0
+cap.set(cv2.CAP_PROP_POS_FRAMES, 0); idx = 0; CARTEL = round(258.4 * FPS)
 for n in range(N):
     ok, f = cap.read()
     if not ok: break
     while idx + 1 < len(shots) and n >= shots[idx + 1][0]: idx += 1
-    p1, lo, g, da, db, sat = par[idx]
+    p1, lo, g, da, db, sat = par[idx] if n < CARTEL else (0, 0, 1, 0, 0, 1)   # el cartel final no se toca
     l = lab(f)
     l[..., 0] = np.clip((l[..., 0] - p1) * g + lo, 0, 100)
-    l[..., 1] = l[..., 1] * sat + da; l[..., 2] = l[..., 2] * sat + db
+    wt = np.clip(l[..., 0] / 40, 0, 1)                                   # la corrección de dominante no toca los negros
+    l[..., 1] = l[..., 1] * sat + da * wt; l[..., 2] = l[..., 2] * sat + db * wt
     o = cv2.cvtColor(l, cv2.COLOR_Lab2BGR)
     if shots[idx][2]: o = o * VIG
     ff.stdin.write((np.clip(o, 0, 1) * 255 + 0.5).astype(np.uint8).tobytes())
