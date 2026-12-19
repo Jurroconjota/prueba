@@ -60,7 +60,7 @@ E = [
  (209, 211, ENS, 2, 4, None, 0), (228, 230.5, R('silueta_b'), 0.5, 3.0, None, 0),
  # sigue cantando: concierto y público reales
  (217, 219, CA, 14.7, 16.7, SH, 0), (219, 221, CA, 22.0, 24.0, SH, 0), (221, 224, CB, 22.4, 25.4, SH, 0),
- (224, 225.5, CB, 57.6, 59.05, SH, 0), (225.5, 227, CC, 55.1, 56.6, SH, 0), (227, 228, CB, 17.8, 18.8, SH, 0),
+ (224, 225.5, CB, 57.6, 59.05, SH, 0), (225.5, 227, CC, 55.35, 56.85, SH, 0), (227, 228, CB, 17.8, 18.8, SH, 0),
  # los Ismaeles se van saliendo; el hilo pasa de quien ayuda a quien es ayudado
  (231, 233, I52, 0.2, 2.2, None, .5), (233, 234.5, N('94_hilo_ayuda'), 0.6, 2.1, None, .5), (234.5, 236.5, I52, 3.0, 5.0, None, .5),
  (236.5, 238, N('94_hilo_ayuda'), 4.1, 5.6, None, .5), (238, 239.5, N('94_hilo_ayuda'), 6.6, 8.1, None, .5), (239.5, 241, N('94_hilo_ayuda'), 10.2, 11.7, None, .5),
