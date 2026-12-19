@@ -49,7 +49,7 @@ for p in sorted(glob.glob(f'{UP}/*.[mM][pPoO][4vV]')):      # resto de vídeos r
     if os.path.getsize(p) in {os.path.getsize(q) for q in glob.glob(f'{PR}/real_vid_*.mp4')}: continue
     shutil.copy(p, f'{M}/reales_video/{n}')
 for p in glob.glob(f'{FOTOS}/*.jpg'): shutil.copy(p, f'{M}/reales_foto/')
-for n in ('mezcla_voz_musica_v12.wav', 'efectos_sfx_v12.wav'): shutil.copy(f'{AUD}/{n}', f'{OUT}/audio/{n}')
+for n in ('locucion_v12.wav', 'musica_v12.wav', 'efectos_sfx_v12.wav', 'mezcla_voz_musica_v12.wav'): shutil.copy(f'{AUD}/{n}', f'{OUT}/audio/{n}')
 shutil.copy(f'{V11D}/etalonaje_cine_espanol_v11.cube', f'{OUT}/etalonaje_cine_espanol_v11.cube')
 
 def probe(p):
@@ -86,7 +86,7 @@ for k, n in enumerate(names):
 cart = 'cartel_final_horizontal.mp4'; cd, _ = probe(f'{M}/v11/{cart}')
 res.append(f'<asset id="r900" name="{cart}" start="0s" duration="{T(fr(cd))}" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/{cart}"/></asset>')
 ADUR = fr(264.5)
-for rid, n in (('r901', 'mezcla_voz_musica_v12.wav'), ('r902', 'efectos_sfx_v12.wav')):
+for rid, n in (('r901', 'locucion_v12.wav'), ('r902', 'musica_v12.wav'), ('r903', 'efectos_sfx_v12.wav')):
     res.append(f'<asset id="{rid}" name="{n}" start="0s" duration="{T(ADUR)}" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/{n}"/></asset>')
 import math
 sp_, rows, T0 = [], [], fr(258.4)
@@ -97,8 +97,9 @@ for k, (n, tl, du, i, speed, sx, sy, vol, lab) in enumerate(clips):
     if (sx, sy) != (1, 1): inner += f'<adjust-transform scale="{sx:.4f} {sy:.4f}"/>'
     if au: inner += f'<adjust-volume amount="{(20 * math.log10(vol) if vol else -96):.1f}dB"/>'
     if k == 0:
-        inner += f'<asset-clip ref="r901" lane="-1" offset="{T(start)}" name="Voz + musica v12" start="0s" duration="{T(ADUR)}" audioRole="dialogue"/>'
-        inner += f'<asset-clip ref="r902" lane="-2" offset="{T(start)}" name="Efectos v12" start="0s" duration="{T(ADUR)}" audioRole="effects"/>'
+        inner += f'<asset-clip ref="r901" lane="-1" offset="{T(start)}" name="Locucion" start="0s" duration="{T(ADUR)}" audioRole="dialogue"/>'
+        inner += f'<asset-clip ref="r902" lane="-2" offset="{T(start)}" name="Musica" start="0s" duration="{T(ADUR)}" audioRole="music"/>'
+        inner += f'<asset-clip ref="r903" lane="-3" offset="{T(start)}" name="Efectos (premezcla)" start="0s" duration="{T(ADUR)}" audioRole="effects"/>'
     if tl <= T0 < tl + du:
         inner += f'<asset-clip ref="r900" lane="1" offset="{T(start + T0 - tl)}" name="Cartel final" start="0s" duration="{T(min(fr(cd), TOT - T0))}"/>'
     sp_.append(f'<asset-clip ref="{ids[n]}" offset="{T(tl)}" name={quoteattr(f"{k + 1:03d} {lab} {n}")} start="{T(start)}" duration="{T(du)}" format="r1" tcFormat="NDF">{inner}</asset-clip>')
