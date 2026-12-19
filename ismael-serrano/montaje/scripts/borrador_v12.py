@@ -19,6 +19,9 @@ R = lambda n: c('real_' + n)
 # etalonaje suave para igualar los planos nuevos con el v11 (cine español, un poco lavado)
 G12 = "eq=saturation=0.86,colorbalance=rs=-0.01:bs=0.015:rh=0.015:bh=-0.024,curves=all='0/0.045 0.14/0.15 0.5/0.506 0.8/0.785 1/0.945'"
 GREAL = "eq=saturation=0.9,curves=all='0/0.03 0.5/0.5 1/0.955'"
+CA, CB, CC, TEA, ENS, CALLE_R = R('vid_concierto_a'), R('vid_concierto_b'), R('vid_concierto_c'), R('vid_teatro'), R('vid_ensayo'), R('vid_calle')
+SH = 'unsharp=5:5:0.5'                       # los vídeos reales vienen a 640x352
+CROPC = 'crop=iw*1576/1920:ih:iw*172/1920:0'  # quita las bandas de la grabación de pantalla
 BASE = os.environ.get('AUDIO_BASE', V11)   # locución + música + efectos
 L60, M61, AS62, N63, P64, DJ65, CA66, BA67 = N('60_libro'), N('61_madre'), N('62_astronomo_canta'), N('63_nobel'), N('64_profesor'), N('65_dj'), N('66_casting'), N('67_bar')
 RE68, AD69, MI70, GU71, AM72, ES73 = N('68_relojero'), N('69_administrativo'), N('70_ministro'), N('71_guitarreada'), N('72_americano'), N('73_escenario')
@@ -49,21 +52,23 @@ E = [
  (155, 157, AS62, 0.5, 2.5, None, 0), (157, 159, N('93_aula_canta'), 1.5, 3.5, None, 0), (159, 161, BARC, 1.5, 3.5, None, 0),
  (169, 173, V11, 169, 173, SLIM, 0), (175, 177, BOMB, 4, 6, None, 0),
  # público real: cantan, la señora, alguien levanta la mirada
- (185, 187, R('prueba_sonido'), 0.5, 2.5, None, 0),
+ (185, 187, CC, 44.6, 46.6, SH, 0),
  (193, 195, AND, 0, 2, None, 0),
  # imágenes reales de su carrera (fotos del Drive, sin terceros)
  (195, 197, R('joven_micro'), 0.5, 2.5, None, 0), (197, 199, R('estadio'), 0.5, 2.5, None, 0),
- (199, 201, R('concierto'), 0.5, 2.5, None, 0), (201, 203, V11, 201, 203, None, 0),
- (209, 211, R('silueta_a'), 0.5, 2.5, None, 0), (228, 230.5, R('silueta_b'), 0.5, 3.0, None, 0),
- (217, 224, V11, 217, 224, SLIM, 0), (225, 227, CONC, 0.2, 2.2, 'hflip', 0),
+ (199, 201, CA, 24.5, 26.5, SH, 0), (201, 203, TEA, 8, 10, None, 0),
+ (209, 211, ENS, 2, 4, None, 0), (228, 230.5, R('silueta_b'), 0.5, 3.0, None, 0),
+ # sigue cantando: concierto y público reales
+ (217, 219, CA, 14.7, 16.7, SH, 0), (219, 221, CA, 22.0, 24.0, SH, 0), (221, 224, CB, 22.4, 25.4, SH, 0),
+ (224, 225.5, CB, 57.6, 59.05, SH, 0), (225.5, 227, CC, 55.1, 56.6, SH, 0), (227, 228, CB, 17.8, 18.8, SH, 0),
  # los Ismaeles se van saliendo; el hilo pasa de quien ayuda a quien es ayudado
  (231, 233, I52, 0.2, 2.2, None, .5), (233, 234.5, N('94_hilo_ayuda'), 0.6, 2.1, None, .5), (234.5, 236.5, I52, 3.0, 5.0, None, .5),
  (236.5, 238, N('94_hilo_ayuda'), 4.1, 5.6, None, .5), (238, 239.5, N('94_hilo_ayuda'), 6.6, 8.1, None, .5), (239.5, 241, N('94_hilo_ayuda'), 10.2, 11.7, None, .5),
  (241, 243, I52, 5.0, 7.0, None, .5),
  # él coge el hilo (v11), plano americano nítido, la gente se lo pasa, sale a escena, todos los hilos se juntan (v11)
- (243, 245.5, N('97_recoge_hilo'), 1.3, 3.8, None, .5), (245.5, 248.5, I52, 7.0, 10.0, None, .5),
- (248.5, 251, V11, 248.3, 250.8, None, 0),
- (251, 253, ES73, 2.9, 4.9, None, .6), (253, 255, V11, 251.5, 253.5, None, 0),
+ (243, 245.5, N('97_recoge_hilo'), 1.3, 3.8, None, .5), (245.5, 248, CALLE_R, 0.1, 2.6, CROPC, 0),
+ (248, 251, V11, 248, 251, None, 0),
+ (251, 253, CA, 40.7, 42.7, SH, 0), (253, 255, V11, 251.5, 253.5, None, 0),
  # el cartel de la fachada ya está puesto desde el primer fotograma
  (213, 215, V11, 213.1, 215, None, 0),
  # funda de guitarra reconocible en el avión
