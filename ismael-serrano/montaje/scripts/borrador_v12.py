@@ -101,6 +101,6 @@ for k, (t, d, src, i, o, vol) in enumerate(amb):
     r = (o - i) / d
     fc.append(f"[{k+2}:a]atrim={i}:{o},asetpts=PTS-STARTPTS,atempo={r:.4f},afade=t=in:d=0.08,afade=t=out:st={d-0.12:.3f}:d=0.12,volume={vol},adelay={int(t*1000)}:all=1[a{k}]")
     lab.append(f'[a{k}]')
-fc.append(''.join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=first,alimiter=limit=0.92:attack=3:release=80:level=false[mix]")
+fc.append(''.join(lab) + f"amix=inputs={len(lab)}:normalize=0:duration=first,alimiter=limit=0.84:attack=3:release=80:level=false[mix]")
 cmd += ['-filter_complex', ';'.join(fc), '-map','0:v','-map','[mix]','-c:v','copy','-c:a','aac','-b:a','256k','-shortest',OUT]
 subprocess.run(cmd, check=True)
