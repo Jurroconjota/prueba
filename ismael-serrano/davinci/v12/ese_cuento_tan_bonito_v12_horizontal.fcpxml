@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.9">
+<resources>
+<format id="r1" name="FFVideoFormat1920x1080p24" frameDuration="1/24s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+<asset id="r10" name="b_cafe.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/b_cafe.mp4"/></asset>
+<asset id="r11" name="b_hab.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/b_hab.mp4"/></asset>
+<asset id="r12" name="b_senora.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/b_senora.mp4"/></asset>
+<asset id="r13" name="b_teatro.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/b_teatro.mp4"/></asset>
+<asset id="r14" name="j_encierro.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/j_encierro.mp4"/></asset>
+<asset id="r15" name="j_parque.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/j_parque.mp4"/></asset>
+<asset id="r16" name="p_10b.mp4" start="0s" duration="193/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_10b.mp4"/></asset>
+<asset id="r17" name="p_cena_zoom.mp4" start="0s" duration="55/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_cena_zoom.mp4"/></asset>
+<asset id="r18" name="p_cuaderno.mp4" start="0s" duration="73/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_cuaderno.mp4"/></asset>
+<asset id="r19" name="p_cuaderno2.mp4" start="0s" duration="55/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_cuaderno2.mp4"/></asset>
+<asset id="r20" name="p_dip_a.mp4" start="0s" duration="67/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_dip_a.mp4"/></asset>
+<asset id="r21" name="p_dip_b.mp4" start="0s" duration="45/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_dip_b.mp4"/></asset>
+<asset id="r22" name="p_funda_fija.mp4" start="0s" duration="48/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_funda_fija.mp4"/></asset>
+<asset id="r23" name="p_letra.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_letra.mp4"/></asset>
+<asset id="r24" name="p_margarita_fin.mp4" start="0s" duration="101/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_margarita_fin.mp4"/></asset>
+<asset id="r25" name="p_match.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_match.mp4"/></asset>
+<asset id="r26" name="p_metralleta.mp4" start="0s" duration="97/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_metralleta.mp4"/></asset>
+<asset id="r27" name="p_palmas.mp4" start="0s" duration="43/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_palmas.mp4"/></asset>
+<asset id="r28" name="p_pareja_zoom.mp4" start="0s" duration="44/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_pareja_zoom.mp4"/></asset>
+<asset id="r29" name="p_partitura2.mp4" start="0s" duration="31/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_partitura2.mp4"/></asset>
+<asset id="r30" name="p_teatro_slow.mp4" start="0s" duration="55/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_teatro_slow.mp4"/></asset>
+<asset id="r31" name="p_urbano.mp4" start="0s" duration="217/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/p_urbano.mp4"/></asset>
+<asset id="r32" name="r_vinilo.mp4" start="0s" duration="73/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/r_vinilo.mp4"/></asset>
+<asset id="r33" name="real_estadio.mp4" start="0s" duration="120/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/reales_foto/real_estadio.mp4"/></asset>
+<asset id="r34" name="real_joven_micro.mp4" start="0s" duration="120/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/reales_foto/real_joven_micro.mp4"/></asset>
+<asset id="r35" name="real_silueta_b.mp4" start="0s" duration="120/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/reales_foto/real_silueta_b.mp4"/></asset>
+<asset id="r36" name="real_vid_calle.mp4" start="0s" duration="129/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/reales_video/real_vid_calle.mp4"/></asset>
+<asset id="r37" name="real_vid_concierto_a.mp4" start="0s" duration="1254/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/reales_video/real_vid_concierto_a.mp4"/></asset>
+<asset id="r38" name="real_vid_concierto_b.mp4" start="0s" duration="1440/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/reales_video/real_vid_concierto_b.mp4"/></asset>
+<asset id="r39" name="real_vid_concierto_c.mp4" start="0s" duration="1440/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/reales_video/real_vid_concierto_c.mp4"/></asset>
+<asset id="r40" name="real_vid_ensayo.mp4" start="0s" duration="251/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/reales_video/real_vid_ensayo.mp4"/></asset>
+<asset id="r41" name="real_vid_teatro.mp4" start="0s" duration="942/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/reales_video/real_vid_teatro.mp4"/></asset>
+<asset id="r42" name="t11_49_barman_canta.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t11_49_barman_canta.mp4"/></asset>
+<asset id="r43" name="t11_51_guitarreada_canta.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t11_51_guitarreada_canta.mp4"/></asset>
+<asset id="r44" name="t11_52_ismaeles.mp4" start="0s" duration="241/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t11_52_ismaeles.mp4"/></asset>
+<asset id="r45" name="t12_62_astronomo_canta.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_62_astronomo_canta.mp4"/></asset>
+<asset id="r46" name="t12_65_dj.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_65_dj.mp4"/></asset>
+<asset id="r47" name="t12_66_casting.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_66_casting.mp4"/></asset>
+<asset id="r48" name="t12_67_bar.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_67_bar.mp4"/></asset>
+<asset id="r49" name="t12_68_relojero.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_68_relojero.mp4"/></asset>
+<asset id="r50" name="t12_71_guitarreada.mp4" start="0s" duration="241/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_71_guitarreada.mp4"/></asset>
+<asset id="r51" name="t12_84_nobel.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_84_nobel.mp4"/></asset>
+<asset id="r52" name="t12_85_perreo.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_85_perreo.mp4"/></asset>
+<asset id="r53" name="t12_86_actor.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_86_actor.mp4"/></asset>
+<asset id="r54" name="t12_87_funda_avion.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_87_funda_avion.mp4"/></asset>
+<asset id="r55" name="t12_90_libro.mp4" start="0s" duration="241/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_90_libro.mp4"/></asset>
+<asset id="r56" name="t12_91_profesor.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_91_profesor.mp4"/></asset>
+<asset id="r57" name="t12_92_ser_o_no_ser.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_92_ser_o_no_ser.mp4"/></asset>
+<asset id="r58" name="t12_93_aula_canta.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_93_aula_canta.mp4"/></asset>
+<asset id="r59" name="t12_94_hilo_ayuda.mp4" start="0s" duration="361/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_94_hilo_ayuda.mp4"/></asset>
+<asset id="r60" name="t12_95_portada.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_95_portada.mp4"/></asset>
+<asset id="r61" name="t12_96_aula_contraplano.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_96_aula_contraplano.mp4"/></asset>
+<asset id="r62" name="t12_97_recoge_hilo.mp4" start="0s" duration="121/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t12_97_recoge_hilo.mp4"/></asset>
+<asset id="r63" name="t2_1_bombilla.mp4" start="0s" duration="145/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/generados/t2_1_bombilla.mp4"/></asset>
+<asset id="r64" name="t3_12_anden.mp4" start="0s" duration="145/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/generados/t3_12_anden.mp4"/></asset>
+<asset id="r65" name="t4_22_guitarra_b.mp4" start="0s" duration="241/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/generados/t4_22_guitarra_b.mp4"/></asset>
+<asset id="r66" name="t5_31_libro.mp4" start="0s" duration="241/24s" hasVideo="1" format="r1" videoSources="1" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./media/generados/t5_31_libro.mp4"/></asset>
+<asset id="r67" name="tanda_01b.mp4" start="0s" duration="409/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_01b.mp4"/></asset>
+<asset id="r68" name="tanda_02.mp4" start="0s" duration="529/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_02.mp4"/></asset>
+<asset id="r69" name="tanda_03.mp4" start="0s" duration="505/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_03.mp4"/></asset>
+<asset id="r70" name="tanda_04.mp4" start="0s" duration="505/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_04.mp4"/></asset>
+<asset id="r71" name="tanda_05.mp4" start="0s" duration="361/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_05.mp4"/></asset>
+<asset id="r72" name="tanda_06.mp4" start="0s" duration="385/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_06.mp4"/></asset>
+<asset id="r73" name="tanda_07a.mp4" start="0s" duration="385/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_07a.mp4"/></asset>
+<asset id="r74" name="tanda_07b.mp4" start="0s" duration="553/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_07b.mp4"/></asset>
+<asset id="r75" name="tanda_08a.mp4" start="0s" duration="289/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_08a.mp4"/></asset>
+<asset id="r76" name="tanda_08b.mp4" start="0s" duration="289/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_08b.mp4"/></asset>
+<asset id="r77" name="tanda_09a.mp4" start="0s" duration="577/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_09a.mp4"/></asset>
+<asset id="r78" name="tanda_09b.mp4" start="0s" duration="385/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_09b.mp4"/></asset>
+<asset id="r79" name="tanda_10b.mp4" start="0s" duration="409/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/tanda_10b.mp4"/></asset>
+<asset id="r900" name="cartel_final_horizontal.mp4" start="0s" duration="145/24s" hasVideo="1" format="r1" videoSources="1"><media-rep kind="original-media" src="file://./media/v11/cartel_final_horizontal.mp4"/></asset>
+<asset id="r901" name="mezcla_voz_musica_v12.wav" start="0s" duration="6348/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/mezcla_voz_musica_v12.wav"/></asset>
+<asset id="r902" name="efectos_sfx_v12.wav" start="0s" duration="6348/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="48000"><media-rep kind="original-media" src="file://./audio/efectos_sfx_v12.wav"/></asset>
+</resources>
+<library>
+<event name="Ese cuento tan bonito">
+<project name="Ese cuento tan bonito - v12 horizontal">
+<sequence format="r1" duration="6360/24s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+<spine>
+<asset-clip ref="r55" offset="0/24s" name="001 v12 t12_90_libro.mp4" start="3/24s" duration="58/24s" format="r1" tcFormat="NDF"><timeMap><timept time="0s" value="0s" interp="linear"/><timept time="251/24s" value="241/24s" interp="linear"/></timeMap><adjust-volume amount="-6.0dB"/><asset-clip ref="r901" lane="-1" offset="3/24s" name="Voz + musica v12" start="0s" duration="6348/24s" audioRole="dialogue"/><asset-clip ref="r902" lane="-2" offset="3/24s" name="Efectos v12" start="0s" duration="6348/24s" audioRole="effects"/></asset-clip>
+<asset-clip ref="r60" offset="58/24s" name="002 v12 t12_95_portada.mp4" start="7/24s" duration="92/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-8.0dB"/></asset-clip>
+<asset-clip ref="r55" offset="150/24s" name="003 v12 t12_90_libro.mp4" start="139/24s" duration="114/24s" format="r1" tcFormat="NDF"><timeMap><timept time="0s" value="0s" interp="linear"/><timept time="254/24s" value="241/24s" interp="linear"/></timeMap><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r66" offset="264/24s" name="004 v12 t5_31_libro.mp4" start="211/24s" duration="48/24s" format="r1" tcFormat="NDF"><timeMap><timept time="0s" value="0s" interp="linear"/><timept time="261/24s" value="241/24s" interp="linear"/></timeMap><adjust-volume amount="-8.0dB"/></asset-clip>
+<asset-clip ref="r63" offset="312/24s" name="005 v12 t2_1_bombilla.mp4" start="94/24s" duration="72/24s" format="r1" tcFormat="NDF"><timeMap><timept time="0s" value="0s" interp="linear"/><timept time="167/24s" value="145/24s" interp="linear"/></timeMap></asset-clip>
+<asset-clip ref="r67" offset="384/24s" name="006 t01b tanda_01b.mp4" start="120/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0425 1.0869"/></asset-clip>
+<asset-clip ref="r67" offset="432/24s" name="007 t01b tanda_01b.mp4" start="0/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0425 1.0869"/></asset-clip>
+<asset-clip ref="r67" offset="480/24s" name="008 t01b tanda_01b.mp4" start="48/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0425 1.0869"/></asset-clip>
+<asset-clip ref="r67" offset="504/24s" name="009 t01b tanda_01b.mp4" start="144/24s" duration="96/24s" format="r1" tcFormat="NDF"><timeMap><timept time="0s" value="0s" interp="linear"/><timept time="818/24s" value="409/24s" interp="linear"/></timeMap><adjust-transform scale="1.0425 1.0869"/></asset-clip>
+<asset-clip ref="r67" offset="600/24s" name="010 t01b tanda_01b.mp4" start="216/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0425 1.0869"/></asset-clip>
+<asset-clip ref="r67" offset="648/24s" name="011 t01b tanda_01b.mp4" start="264/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0425 1.0869"/></asset-clip>
+<asset-clip ref="r67" offset="672/24s" name="012 t01b tanda_01b.mp4" start="288/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0425 1.0869"/></asset-clip>
+<asset-clip ref="r67" offset="720/24s" name="013 t01b tanda_01b.mp4" start="336/24s" duration="72/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0425 1.1739"/></asset-clip>
+<asset-clip ref="r20" offset="792/24s" name="014 t02 p_dip_a.mp4" start="0/24s" duration="61/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r21" offset="853/24s" name="015 t02 p_dip_b.mp4" start="0/24s" duration="41/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r68" offset="894/24s" name="016 t02 tanda_02.mp4" start="102/24s" duration="38/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r68" offset="932/24s" name="017 t02 tanda_02.mp4" start="140/24s" duration="25/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r68" offset="957/24s" name="018 t02 tanda_02.mp4" start="165/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r68" offset="981/24s" name="019 t02 tanda_02.mp4" start="189/24s" duration="94/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r18" offset="1075/24s" name="020 t02 p_cuaderno.mp4" start="14/24s" duration="44/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r68" offset="1119/24s" name="021 t02 tanda_02.mp4" start="327/24s" duration="28/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r51" offset="1147/24s" name="022 v12 t12_84_nobel.mp4" start="7/24s" duration="47/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r68" offset="1194/24s" name="023 t02 tanda_02.mp4" start="402/24s" duration="50/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r68" offset="1244/24s" name="024 t02 tanda_02.mp4" start="452/24s" duration="76/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r69" offset="1320/24s" name="025 t03 tanda_03.mp4" start="0/24s" duration="43/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0365 1.0806"/></asset-clip>
+<asset-clip ref="r69" offset="1363/24s" name="026 t03 tanda_03.mp4" start="43/24s" duration="25/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0365 1.0806"/></asset-clip>
+<asset-clip ref="r69" offset="1388/24s" name="027 t03 tanda_03.mp4" start="68/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0365 1.0806"/></asset-clip>
+<asset-clip ref="r56" offset="1436/24s" name="028 v12 t12_91_profesor.mp4" start="12/24s" duration="97/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-14.9dB"/></asset-clip>
+<asset-clip ref="r69" offset="1533/24s" name="029 t03 tanda_03.mp4" start="213/24s" duration="56/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0365 1.0806"/></asset-clip>
+<asset-clip ref="r69" offset="1589/24s" name="030 t03 tanda_03.mp4" start="269/24s" duration="41/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0365 1.0806"/></asset-clip>
+<asset-clip ref="r69" offset="1630/24s" name="031 t03 tanda_03.mp4" start="310/24s" duration="94/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0365 1.0806"/></asset-clip>
+<asset-clip ref="r61" offset="1724/24s" name="032 v12 t12_96_aula_contraplano.mp4" start="10/24s" duration="100/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-10.5dB"/></asset-clip>
+<asset-clip ref="r70" offset="1824/24s" name="033 t04 tanda_04.mp4" start="0/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0672 1.1127"/></asset-clip>
+<asset-clip ref="r70" offset="1872/24s" name="034 t04 tanda_04.mp4" start="48/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0672 1.2017"/></asset-clip>
+<asset-clip ref="r65" offset="1920/24s" name="035 v12 t4_22_guitarra_b.mp4" start="62/24s" duration="72/24s" format="r1" tcFormat="NDF"><timeMap><timept time="0s" value="0s" interp="linear"/><timept time="258/24s" value="241/24s" interp="linear"/></timeMap></asset-clip>
+<asset-clip ref="r70" offset="1992/24s" name="036 t04 tanda_04.mp4" start="168/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0672 1.1127"/></asset-clip>
+<asset-clip ref="r65" offset="2016/24s" name="037 v12 t4_22_guitarra_b.mp4" start="134/24s" duration="96/24s" format="r1" tcFormat="NDF"></asset-clip>
+<asset-clip ref="r46" offset="2112/24s" name="038 v12 t12_65_dj.mp4" start="7/24s" duration="60/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-9.1dB"/></asset-clip>
+<asset-clip ref="r46" offset="2172/24s" name="039 v12 t12_65_dj.mp4" start="79/24s" duration="36/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-9.1dB"/></asset-clip>
+<asset-clip ref="r31" offset="2208/24s" name="040 t04 p_urbano.mp4" start="96/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r52" offset="2232/24s" name="041 v12 t12_85_perreo.mp4" start="36/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-9.1dB"/></asset-clip>
+<asset-clip ref="r31" offset="2280/24s" name="042 t04 p_urbano.mp4" start="168/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r71" offset="2328/24s" name="043 t05 tanda_05.mp4" start="0/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0568 1.1018"/></asset-clip>
+<asset-clip ref="r47" offset="2352/24s" name="044 v12 t12_66_casting.mp4" start="12/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-8.0dB"/></asset-clip>
+<asset-clip ref="r71" offset="2400/24s" name="045 t05 tanda_05.mp4" start="72/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0568 1.1018"/></asset-clip>
+<asset-clip ref="r53" offset="2424/24s" name="046 v12 t12_86_actor.mp4" start="24/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-8.0dB"/></asset-clip>
+<asset-clip ref="r48" offset="2472/24s" name="047 v12 t12_67_bar.mp4" start="5/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r71" offset="2520/24s" name="048 t05 tanda_05.mp4" start="192/24s" duration="25/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0568 1.1018"/></asset-clip>
+<asset-clip ref="r48" offset="2545/24s" name="049 v12 t12_67_bar.mp4" start="70/24s" duration="47/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r57" offset="2592/24s" name="050 v12 t12_92_ser_o_no_ser.mp4" start="36/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-8.0dB"/></asset-clip>
+<asset-clip ref="r71" offset="2640/24s" name="051 t05 tanda_05.mp4" start="312/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0568 1.1018"/></asset-clip>
+<asset-clip ref="r71" offset="2664/24s" name="052 t05 tanda_05.mp4" start="336/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0568 1.1018"/></asset-clip>
+<asset-clip ref="r49" offset="2688/24s" name="053 v12 t12_68_relojero.mp4" start="12/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-8.0dB"/></asset-clip>
+<asset-clip ref="r72" offset="2736/24s" name="054 t06 tanda_06.mp4" start="48/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r72" offset="2760/24s" name="055 t06 tanda_06.mp4" start="72/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r72" offset="2784/24s" name="056 t06 tanda_06.mp4" start="120/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r72" offset="2832/24s" name="057 t06 tanda_06.mp4" start="96/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r72" offset="2856/24s" name="058 t06 tanda_06.mp4" start="168/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r72" offset="2880/24s" name="059 t06 tanda_06.mp4" start="192/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r72" offset="2904/24s" name="060 t06 tanda_06.mp4" start="216/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r72" offset="2928/24s" name="061 t06 tanda_06.mp4" start="240/24s" duration="8/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r72" offset="2936/24s" name="062 t06 tanda_06.mp4" start="248/24s" duration="22/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r72" offset="2958/24s" name="063 t06 tanda_06.mp4" start="270/24s" duration="18/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r26" offset="2976/24s" name="064 t06 p_metralleta.mp4" start="0/24s" duration="96/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r25" offset="3072/24s" name="065 t07a p_match.mp4" start="0/24s" duration="96/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r50" offset="3168/24s" name="066 v12 t12_71_guitarreada.mp4" start="7/24s" duration="72/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r50" offset="3240/24s" name="067 v12 t12_71_guitarreada.mp4" start="127/24s" duration="60/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r43" offset="3300/24s" name="068 v12 t11_51_guitarreada_canta.mp4" start="36/24s" duration="60/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r17" offset="3360/24s" name="069 t07a p_cena_zoom.mp4" start="6/24s" duration="46/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r73" offset="3406/24s" name="070 t07a tanda_07a.mp4" start="334/24s" duration="50/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0526 1.0975"/></asset-clip>
+<asset-clip ref="r74" offset="3456/24s" name="071 t07b tanda_07b.mp4" start="0/24s" duration="43/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0485 1.0932"/></asset-clip>
+<asset-clip ref="r23" offset="3499/24s" name="072 t07b p_letra.mp4" start="7/24s" duration="25/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r14" offset="3524/24s" name="073 t07b j_encierro.mp4" start="29/24s" duration="47/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r15" offset="3571/24s" name="074 t07b j_parque.mp4" start="38/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r10" offset="3619/24s" name="075 t07b b_cafe.mp4" start="41/24s" duration="47/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r74" offset="3666/24s" name="076 t07b tanda_07b.mp4" start="210/24s" duration="36/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0485 1.0932"/></asset-clip>
+<asset-clip ref="r11" offset="3702/24s" name="077 t07b b_hab.mp4" start="29/24s" duration="18/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r45" offset="3720/24s" name="078 v12 t12_62_astronomo_canta.mp4" start="12/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r58" offset="3768/24s" name="079 v12 t12_93_aula_canta.mp4" start="36/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r42" offset="3816/24s" name="080 v12 t11_49_barman_canta.mp4" start="36/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r74" offset="3864/24s" name="081 t07b tanda_07b.mp4" start="408/24s" duration="113/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0485 1.0932"/></asset-clip>
+<asset-clip ref="r74" offset="3977/24s" name="082 t07b tanda_07b.mp4" start="521/24s" duration="31/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0485 1.0932"/></asset-clip>
+<asset-clip ref="r75" offset="4008/24s" name="083 t08a tanda_08a.mp4" start="0/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r75" offset="4056/24s" name="084 t08a tanda_08a.mp4" start="48/24s" duration="96/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.1260"/></asset-clip>
+<asset-clip ref="r75" offset="4152/24s" name="085 t08a tanda_08a.mp4" start="144/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r63" offset="4200/24s" name="086 v12 t2_1_bombilla.mp4" start="96/24s" duration="48/24s" format="r1" tcFormat="NDF"></asset-clip>
+<asset-clip ref="r30" offset="4248/24s" name="087 t08a p_teatro_slow.mp4" start="0/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r13" offset="4296/24s" name="088 t08b b_teatro.mp4" start="14/24s" duration="43/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r27" offset="4339/24s" name="089 t08b p_palmas.mp4" start="0/24s" duration="37/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0485 1.0932"/></asset-clip>
+<asset-clip ref="r12" offset="4376/24s" name="090 t08b b_senora.mp4" start="26/24s" duration="40/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r76" offset="4416/24s" name="091 t08b tanda_08b.mp4" start="120/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0465 1.0911"/></asset-clip>
+<asset-clip ref="r39" offset="4440/24s" name="092 v12 real_vid_concierto_c.mp4" start="1070/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r24" offset="4488/24s" name="093 t08b p_margarita_fin.mp4" start="2/24s" duration="96/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r22" offset="4584/24s" name="094 t09a p_funda_fija.mp4" start="0/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0266 1.0703"/></asset-clip>
+<asset-clip ref="r64" offset="4632/24s" name="095 v12 t3_12_anden.mp4" start="0/24s" duration="48/24s" format="r1" tcFormat="NDF"></asset-clip>
+<asset-clip ref="r34" offset="4680/24s" name="096 v12 real_joven_micro.mp4" start="12/24s" duration="48/24s" format="r1" tcFormat="NDF"></asset-clip>
+<asset-clip ref="r33" offset="4728/24s" name="097 v12 real_estadio.mp4" start="12/24s" duration="48/24s" format="r1" tcFormat="NDF"></asset-clip>
+<asset-clip ref="r37" offset="4776/24s" name="098 v12 real_vid_concierto_a.mp4" start="588/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r41" offset="4824/24s" name="099 v12 real_vid_teatro.mp4" start="192/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r54" offset="4872/24s" name="100 v12 t12_87_funda_avion.mp4" start="36/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-8.0dB"/></asset-clip>
+<asset-clip ref="r19" offset="4920/24s" name="101 t09a p_cuaderno2.mp4" start="0/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r29" offset="4968/24s" name="102 t09a p_partitura2.mp4" start="0/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r77" offset="4992/24s" name="103 t09a tanda_09a.mp4" start="408/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0630 1.1083"/></asset-clip>
+<asset-clip ref="r40" offset="5016/24s" name="104 v12 real_vid_ensayo.mp4" start="48/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r77" offset="5064/24s" name="105 t09a tanda_09a.mp4" start="480/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0630 1.1083"/></asset-clip>
+<asset-clip ref="r77" offset="5112/24s" name="106 t09a tanda_09a.mp4" start="553/24s" duration="48/24s" format="r1" tcFormat="NDF"><timeMap><timept time="0s" value="0s" interp="linear"/><timept time="602/24s" value="577/24s" interp="linear"/></timeMap><adjust-transform scale="1.0630 1.1083"/></asset-clip>
+<asset-clip ref="r32" offset="5160/24s" name="107 t09b r_vinilo.mp4" start="14/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r37" offset="5208/24s" name="108 v12 real_vid_concierto_a.mp4" start="353/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r37" offset="5256/24s" name="109 v12 real_vid_concierto_a.mp4" start="528/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r38" offset="5304/24s" name="110 v12 real_vid_concierto_b.mp4" start="538/24s" duration="72/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r38" offset="5376/24s" name="111 v12 real_vid_concierto_b.mp4" start="1430/24s" duration="36/24s" format="r1" tcFormat="NDF"><timeMap><timept time="0s" value="0s" interp="linear"/><timept time="1490/24s" value="1440/24s" interp="linear"/></timeMap><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r38" offset="5412/24s" name="112 v12 real_vid_concierto_b.mp4" start="661/24s" duration="36/24s" format="r1" tcFormat="NDF"><timeMap><timept time="0s" value="0s" interp="linear"/><timept time="1543/24s" value="1440/24s" interp="linear"/></timeMap><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r38" offset="5448/24s" name="113 v12 real_vid_concierto_b.mp4" start="427/24s" duration="24/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r35" offset="5472/24s" name="114 v12 real_silueta_b.mp4" start="12/24s" duration="60/24s" format="r1" tcFormat="NDF"></asset-clip>
+<asset-clip ref="r78" offset="5532/24s" name="115 t09b tanda_09b.mp4" start="372/24s" duration="12/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0445 1.0890"/></asset-clip>
+<asset-clip ref="r44" offset="5544/24s" name="116 v12 t11_52_ismaeles.mp4" start="5/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r59" offset="5592/24s" name="117 v12 t12_94_hilo_ayuda.mp4" start="14/24s" duration="36/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r44" offset="5628/24s" name="118 v12 t11_52_ismaeles.mp4" start="72/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r59" offset="5676/24s" name="119 v12 t12_94_hilo_ayuda.mp4" start="98/24s" duration="36/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r59" offset="5712/24s" name="120 v12 t12_94_hilo_ayuda.mp4" start="158/24s" duration="36/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r59" offset="5748/24s" name="121 v12 t12_94_hilo_ayuda.mp4" start="245/24s" duration="36/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r44" offset="5784/24s" name="122 v12 t11_52_ismaeles.mp4" start="120/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r62" offset="5832/24s" name="123 v12 t12_97_recoge_hilo.mp4" start="31/24s" duration="60/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-6.0dB"/></asset-clip>
+<asset-clip ref="r36" offset="5892/24s" name="124 v12 real_vid_calle.mp4" start="2/24s" duration="60/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r28" offset="5952/24s" name="125 t10b p_pareja_zoom.mp4" start="0/24s" duration="43/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r79" offset="5995/24s" name="126 t10b tanda_10b.mp4" start="43/24s" duration="29/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0568 1.1018"/></asset-clip>
+<asset-clip ref="r37" offset="6024/24s" name="127 v12 real_vid_concierto_a.mp4" start="977/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-volume amount="-96.0dB"/></asset-clip>
+<asset-clip ref="r16" offset="6072/24s" name="128 t10b p_10b.mp4" start="12/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r79" offset="6120/24s" name="129 t10b tanda_10b.mp4" start="168/24s" duration="84/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0568 1.1018"/><asset-clip ref="r900" lane="1" offset="250/24s" name="Cartel final" start="0s" duration="145/24s"/></asset-clip>
+<asset-clip ref="r16" offset="6204/24s" name="130 t10b p_10b.mp4" start="96/24s" duration="48/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r16" offset="6252/24s" name="131 t10b p_10b.mp4" start="144/24s" duration="31/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0000 1.0426"/></asset-clip>
+<asset-clip ref="r79" offset="6283/24s" name="132 t10b tanda_10b.mp4" start="331/24s" duration="77/24s" format="r1" tcFormat="NDF"><adjust-transform scale="1.0568 1.1018"/></asset-clip>
+</spine>
+</sequence>
+</project>
+</event>
+</library>
+</fcpxml>
