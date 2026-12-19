@@ -39,7 +39,7 @@ E = [
  (64, 76, V11, 64, 71.833, None, 0),
  (78, 80, V11, 78, 80, SLIM, 0), (80, 83, GB, 2.4, 5.2, None, 0), (84, 88, GB, 5.6, 9.6, None, 0),
  # DJ de perfil y perreo (misma sudadera blanca)
- (88, 90.5, DJ65, 0.3, 2.8, None, .35), (90.5, 92, DJ65, 3.3, 4.8, None, .35), (93, 95, PERR, 0.0, 1.0, None, 0),
+ (88, 90.5, DJ65, 0.3, 2.8, None, .35), (90.5, 92, DJ65, 3.3, 4.8, None, .35), (93, 97, V11, 95, 97, None, 0),
  # casting, actor y bar (dando la vuelta como bailando)
  (98, 100, CA66, 0.5, 2.5, None, .4),
  (101, 103, N('86_actor'), 1.0, 3.0, None, .4), (103, 105, BA67, 0.2, 2.2, None, .5),
@@ -68,7 +68,7 @@ E = [
  (235.5, 236.75, N('94_hilo_ayuda'), 6.1, 7.35, None, .5), (236.75, 238, N('94_hilo_ayuda'), 9.7, 10.95, None, .5),
  (238, 243, N('98_riada_hilo'), 0.5, 5.9, None, 0),
  # recoge el hilo, camina de espaldas (real), camina con otra persona junto al hilo (v11), sube al escenario (real), los hilos se juntan (v11)
- (243, 245.5, I52, 4.5, 7.0, None, .5), (245.5, 248, CALLE_R, 0.1, 2.6, CROPC, 0),
+ (243, 245.5, I52, 7.2, 9.7, None, .5), (245.5, 248, CALLE_R, 0.1, 2.6, CROPC, 0),
  (248, 251, V11, 248, 251, None, 0),
  (251, 253, CA, 40.7, 42.7, SH, 0), (253, 255, V11, 251.5, 253.5, None, 0),
  # el cartel de la fachada ya está puesto desde el primer fotograma
