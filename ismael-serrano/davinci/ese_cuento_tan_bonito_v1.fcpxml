@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE fcpxml>
+<fcpxml version="1.9">
+<resources>
+<format id="r1" name="FFVideoFormat1080p24" frameDuration="1/24s" width="1920" height="1080" colorSpace="1-1-1 (Rec. 709)"/>
+<format id="r2" name="FFVideoFormatRateUndefined" width="1920" height="1080"/>
+<asset id="r3" name="ismael - master final_1" start="0s" duration="6350/24s" hasAudio="1" audioSources="1" audioChannels="2" audioRate="44100"><media-rep kind="original-media" src="file://./media/ismael%20-%20master%20final_1.wav"/></asset>
+<asset id="r10" name="cartela_01.png" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/cartela_01.png"/></asset>
+<asset id="r11" name="cartela_02.png" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/cartela_02.png"/></asset>
+<asset id="r12" name="cartela_03.png" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/cartela_03.png"/></asset>
+<asset id="r13" name="cartela_04.png" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/cartela_04.png"/></asset>
+<asset id="r14" name="cartela_05.png" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/cartela_05.png"/></asset>
+<asset id="r15" name="cartela_06.png" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/cartela_06.png"/></asset>
+<asset id="r16" name="cartela_07.png" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/cartela_07.png"/></asset>
+<asset id="r17" name="cartela_08.png" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/cartela_08.png"/></asset>
+<asset id="r18" name="cartela_09.png" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/cartela_09.png"/></asset>
+<asset id="r19" name="kf_01.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_01.jpg"/></asset>
+<asset id="r20" name="kf_02.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_02.jpg"/></asset>
+<asset id="r21" name="kf_03.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_03.jpg"/></asset>
+<asset id="r22" name="kf_04.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_04.jpg"/></asset>
+<asset id="r23" name="kf_05.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_05.jpg"/></asset>
+<asset id="r24" name="kf_06.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_06.jpg"/></asset>
+<asset id="r25" name="kf_07.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_07.jpg"/></asset>
+<asset id="r26" name="kf_08.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_08.jpg"/></asset>
+<asset id="r27" name="kf_09.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_09.jpg"/></asset>
+<asset id="r28" name="kf_10.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_10.jpg"/></asset>
+<asset id="r29" name="kf_11.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_11.jpg"/></asset>
+<asset id="r30" name="kf_12a.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_12a.jpg"/></asset>
+<asset id="r31" name="kf_12b.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_12b.jpg"/></asset>
+<asset id="r32" name="kf_12c.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_12c.jpg"/></asset>
+<asset id="r33" name="kf_12d.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_12d.jpg"/></asset>
+<asset id="r34" name="kf_12e.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_12e.jpg"/></asset>
+<asset id="r35" name="kf_12f.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_12f.jpg"/></asset>
+<asset id="r36" name="kf_13.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_13.jpg"/></asset>
+<asset id="r37" name="kf_14.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_14.jpg"/></asset>
+<asset id="r38" name="kf_15.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_15.jpg"/></asset>
+<asset id="r39" name="kf_16.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_16.jpg"/></asset>
+<asset id="r40" name="kf_17.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_17.jpg"/></asset>
+<asset id="r41" name="kf_18.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_18.jpg"/></asset>
+<asset id="r42" name="kf_19.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_19.jpg"/></asset>
+<asset id="r43" name="kf_20.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_20.jpg"/></asset>
+<asset id="r44" name="kf_21a.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_21a.jpg"/></asset>
+<asset id="r45" name="kf_21b.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_21b.jpg"/></asset>
+<asset id="r46" name="kf_22.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_22.jpg"/></asset>
+<asset id="r47" name="kf_23.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_23.jpg"/></asset>
+<asset id="r48" name="kf_24.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_24.jpg"/></asset>
+<asset id="r49" name="kf_25.jpg" start="0s" duration="0s" hasVideo="1" format="r2" videoSources="1"><media-rep kind="original-media" src="file://./media/kf_25.jpg"/></asset>
+</resources>
+<library>
+<event name="Ese cuento tan bonito">
+<project name="Ese cuento tan bonito - animatica v1">
+<sequence format="r1" duration="6350/24s" tcStart="0s" tcFormat="NDF" audioLayout="stereo" audioRate="48k">
+<spine>
+<video ref="r10" offset="0/24s" name="Cartela 01" start="0s" duration="48/24s"><asset-clip ref="r3" lane="-1" offset="0s" name="Voz en off" start="0s" duration="6350/24s" audioRole="dialogue"/></video>
+<video ref="r19" offset="48/24s" name="Plano 01" start="0s" duration="216/24s"></video>
+<video ref="r20" offset="264/24s" name="Plano 02" start="0s" duration="374/24s"></video>
+<video ref="r11" offset="638/24s" name="Cartela 02" start="0s" duration="144/24s"></video>
+<video ref="r21" offset="782/24s" name="Plano 03" start="0s" duration="216/24s"></video>
+<video ref="r22" offset="998/24s" name="Plano 04" start="0s" duration="144/24s"></video>
+<video ref="r23" offset="1142/24s" name="Plano 05" start="0s" duration="164/24s"></video>
+<video ref="r12" offset="1306/24s" name="Cartela 03" start="0s" duration="72/24s"></video>
+<video ref="r24" offset="1378/24s" name="Plano 06" start="0s" duration="172/24s"></video>
+<video ref="r25" offset="1550/24s" name="Plano 07" start="0s" duration="264/24s"></video>
+<video ref="r13" offset="1814/24s" name="Cartela 04" start="0s" duration="48/24s"></video>
+<video ref="r26" offset="1862/24s" name="Plano 08" start="0s" duration="308/24s"></video>
+<video ref="r27" offset="2170/24s" name="Plano 09" start="0s" duration="144/24s"></video>
+<video ref="r14" offset="2314/24s" name="Cartela 05" start="0s" duration="45/24s"></video>
+<video ref="r28" offset="2359/24s" name="Plano 10" start="0s" duration="171/24s"></video>
+<video ref="r29" offset="2530/24s" name="Plano 11" start="0s" duration="134/24s"></video>
+<video ref="r15" offset="2664/24s" name="Cartela 06" start="0s" duration="38/24s"></video>
+<video ref="r30" offset="2702/24s" name="Plano 12a" start="0s" duration="53/24s"></video>
+<video ref="r31" offset="2755/24s" name="Plano 12b" start="0s" duration="43/24s"></video>
+<video ref="r32" offset="2798/24s" name="Plano 12c" start="0s" duration="44/24s"></video>
+<video ref="r33" offset="2842/24s" name="Plano 12d" start="0s" duration="62/24s"></video>
+<video ref="r34" offset="2904/24s" name="Plano 12e" start="0s" duration="72/24s"></video>
+<video ref="r35" offset="2976/24s" name="Plano 12f" start="0s" duration="67/24s"></video>
+<video ref="r16" offset="3043/24s" name="Cartela 07" start="0s" duration="58/24s"></video>
+<video ref="r36" offset="3101/24s" name="Plano 13" start="0s" duration="139/24s"></video>
+<video ref="r37" offset="3240/24s" name="Plano 14" start="0s" duration="194/24s"></video>
+<video ref="r38" offset="3434/24s" name="Plano 15" start="0s" duration="276/24s"></video>
+<video ref="r39" offset="3710/24s" name="Plano 16" start="0s" duration="274/24s"></video>
+<video ref="r40" offset="3984/24s" name="Plano 17" start="0s" duration="108/24s"></video>
+<video ref="r41" offset="4092/24s" name="Plano 18" start="0s" duration="310/24s"></video>
+<video ref="r42" offset="4402/24s" name="Plano 19" start="0s" duration="163/24s"></video>
+<video ref="r17" offset="4565/24s" name="Cartela 08" start="0s" duration="62/24s"></video>
+<video ref="r43" offset="4627/24s" name="Plano 20" start="0s" duration="159/24s"></video>
+<video ref="r44" offset="4786/24s" name="Plano 21a" start="0s" duration="74/24s"></video>
+<video ref="r45" offset="4860/24s" name="Plano 21b" start="0s" duration="84/24s"></video>
+<video ref="r46" offset="4944/24s" name="Plano 22" start="0s" duration="206/24s"></video>
+<video ref="r47" offset="5150/24s" name="Plano 23" start="0s" duration="375/24s"></video>
+<video ref="r48" offset="5525/24s" name="Plano 24" start="0s" duration="393/24s"></video>
+<video ref="r49" offset="5918/24s" name="Plano 25" start="0s" duration="312/24s"></video>
+<video ref="r18" offset="6230/24s" name="Cartela 09" start="0s" duration="120/24s"></video>
+</spine>
+</sequence>
+</project>
+</event>
+</library>
+</fcpxml>
