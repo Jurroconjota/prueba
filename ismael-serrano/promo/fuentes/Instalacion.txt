@@ -1,0 +1,1 @@
+Instala las cuatro fuentes TTF de esta carpeta antes de abrir el PowerPoint. El peso 350 es una instancia de la versión variable de Alumni Sans para reproducir el título del cartel de Madrid. La licencia, incluido el aviso original de autoría, se adjunta en OFL.txt.
